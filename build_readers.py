@@ -45,7 +45,7 @@ mit den Seitenzahlen des Originals
 \end{center}
 \clearpage
 \noindent Transkribiert vom Scan \url{https://archive.org/details/%(scan)s} (Internet Archive).
-Der deutsche Text wurde von KI-Modellen (Anthropic Claude und OpenAI Codex) vom Scan transkribiert und am Scan
+Der deutsche Text wurde von KI-Modellen (Anthropic Claude mit effort max und OpenAI Codex mit reasoning effort ultra) vom Scan transkribiert und am Scan
 geprüft.%(extra_de)s Webers Text ist gemeinfrei; Transkription und Satz sind nach CC0~1.0 gemeinfrei gestellt
 (\url{%(cc0)s}). Quelldateien: \url{%(repo)s}.
 \clearpage
@@ -61,8 +61,8 @@ with the page numbers of the original
 \end{center}
 \clearpage
 \noindent Translated from the scan \url{https://archive.org/details/%(scan)s} (Internet Archive).
-The German text was transcribed from the scan and translated into English by AI models (Anthropic Claude and
-OpenAI Codex), and both were checked against the scan by AI.%(extra_en)s Weber's text is in the public domain; the
+The German text was transcribed from the scan and translated into English by AI models (Anthropic Claude at effort max and
+OpenAI Codex at reasoning effort ultra), and both were checked against the scan by AI.%(extra_en)s Weber's text is in the public domain; the
 transcription, translation and typesetting are dedicated to the public domain under CC0~1.0 (\url{%(cc0)s}).
 Source files: \url{%(repo)s}.
 \clearpage

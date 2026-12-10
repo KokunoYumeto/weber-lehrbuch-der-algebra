@@ -16,7 +16,7 @@ The German text was transcribed from the Internet Archive scans
 [lehrbuchderalgeb01weberich](https://archive.org/details/lehrbuchderalgeb01weberich),
 [lehrbuchderalgeb02weberich](https://archive.org/details/lehrbuchderalgeb02weberich) and
 [lehrbuchderalgeb03webe_0](https://archive.org/details/lehrbuchderalgeb03webe_0), and translated into English, by
-AI models (Anthropic Claude and OpenAI Codex). Both were checked against the scans by AI. Misprints in Weber's text
+AI models (Anthropic Claude at effort max and OpenAI Codex at reasoning effort ultra). Both were checked against the scans by AI. Misprints in Weber's text
 are kept as printed and marked in the sources with `% [sic]` comments.
 
 Maxim Leyenson contributed tables of contents of Volume III; they were used to check the transcribed contents.
