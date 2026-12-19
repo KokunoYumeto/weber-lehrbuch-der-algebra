@@ -26,6 +26,10 @@ Maxim Leyenson contributed tables of contents of Volume III; they were used to c
 All three volumes are complete in German and in English. No human reader has checked the whole text, and errors may
 remain.
 
+## Other readings of Volume I
+
+[Three early German transcriptions](working-texts/weber.zip) overlap the text of the first volume. A file arranged by section has groups 1–6 and 8. Two other files are labelled by source ranges 1–400 and 1–686. They are useful for comparing an individual passage. For reading the book and following its pagination, use the German and English editions above. See the [catalogue of early texts](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/early) for related sources.
+
 ## Sources
 
 - `sources/de/` and `sources/en/`: one LaTeX file per printed page; `% !PRINTED n` gives the page of the original.
