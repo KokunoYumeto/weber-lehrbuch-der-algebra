@@ -26,9 +26,11 @@ Maxim Leyenson contributed tables of contents of Volume III; they were used to c
 All three volumes are complete in German and in English. No human reader has checked the whole text, and errors may
 remain.
 
-## Other readings of Volume I
+## Other readings
 
 [Three early German transcriptions](working-texts/weber.zip) overlap the text of the first volume. A file arranged by section has groups 1–6 and 8. Two other files are labelled by source ranges 1–400 and 1–686. They are useful for comparing an individual passage. For reading the book and following its pagination, use the German and English editions above. See the [catalogue of early texts](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/early) for related sources.
+
+[An earlier English text of Volume II](working-texts/weber-II.zip) starts with the preface and reaches material labelled §194. It abridges some arguments. Compare the examples on reciprocal groups, the Lagrange resolvents and the passage from the tetrahedral to the icosahedral group with the German text.
 
 ## Sources
 
