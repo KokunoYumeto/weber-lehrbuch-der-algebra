@@ -21,7 +21,7 @@ The German text was transcribed from the Internet Archive scans
 
 OpenAI GPT-5.6 Sol, working in Codex at reasoning effort ultra, and Anthropic Claude Fable 5 at effort max transcribed the text and translated it into English in August 2026. Claude Opus 5.5 at effort max added Volume III from p. 609 on and the front matter in October 2026. On 22 December 2026 Claude Opus 5.6 read and corrected the texts and made the figures, the glossary, the notation guide and the reader (efforts and scope in the [record of the proofreading](proofreading/README.md)).
 
-Maxim Leyenson contributed tables of contents of Volume III; they were used to check the transcribed contents.
+**Maxim Leyenson** wrote out the German and English tables of contents of Volume III, all 201 sections with their pages, and sent them to this project ([issue #263](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues/263)). The transcribed contents were checked against them.
 
 ## Earlier files
 
