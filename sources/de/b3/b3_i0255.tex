@@ -4,23 +4,20 @@
 \weq{10}{\begin{aligned}
 \mu &\equiv \alpha = a\alpha' + c\beta'\\
 \mu' &\equiv \beta = \partial\beta'
-\end{aligned}\ (\mathrm{mod}\ n),}
-
+\end{aligned} \pmod{n},}
 worin $\beta'$ eine beliebige, zu $a$ teilerfremde Zahl bedeutet und
 $\alpha'$ so bestimmt wird, daß $\alpha$, $\beta$ relativ prim werden, und
-es ist auch leicht [nach §\,65, (3)] einzusehen, daß, so lange $a$,
+es ist auch leicht [nach \S\,65, (3)] einzusehen, daß, so lange $a$,
 $\partial$, $c$ dieselben bleiben, die nach (10) bestimmten Zahlenpaare
 $\mu$, $\mu'$ derselben Reihe angehören.
 
-Wir nennen die Zahlen $a$, $c$, $\partial$ (wie in §\,27) die
+Wir nennen die Zahlen $a$, $c$, $\partial$ (wie in \S\,27) die
 \gesperrt{Transformationszahlen} und $n$ den \gesperrt{Transformationsgrad}.
 
 \gesperrt{Das Zahlensystem $a$, $c$, $\partial$ ist also vollständig charakteristisch
 für eine Reihe}, und die Anzahl der Reihen ist gleich der Anzahl dieser
-Zahlensysteme, woraus für die Zahl $\psi(n)$, (§\,63) folgt:
-
-\weq{11}{\psi(n) = \Sigma \frac{a}{e}\varphi(e),}
-
+Zahlensysteme, woraus für die Zahl $\psi(n)$, (\S\,63) folgt:
+\weq{11}{\psi(n) = \sum \frac{a}{e}\varphi(e),}
 wenn die Summe auf alle Divisoren $a$ von $n$ erstreckt wird.
 
 Es ist von Interesse, diese Relation auch direkt zu beweisen, wobei die
@@ -36,8 +33,9 @@ $e$ gleich dem kleineren der beiden Divisoren $a$, $\partial$, und wenn
 $a=\partial$ ist, $e=a$. Wenn wir also das erste und letzte Glied der Summe
 $\psi(n)$ absondern, so erhalten wir
 \[
-\psi(p^\pi) = 1 + p^\pi + \sum_{1<a\leqq\sqrt{n}}\varphi(a) + \sum_{\sqrt{n}<a<n}\frac{a}{\partial}\varphi(\partial).
+\psi(p^\pi) = 1 + p^\pi + \sum\limits_{1<a\leqq\sqrt{n}}\varphi(a) + \sum\limits_{\sqrt{n}<a<n}\frac{a}{\partial}\varphi(\partial).
 \]
+
 Es ist aber
 \[
 \varphi(a) = a\frac{p-1}{p}, \qquad \varphi(\partial) = \partial\frac{p-1}{p},
@@ -45,7 +43,7 @@ Es ist aber
 also
 \[
 \begin{aligned}
-\psi(p^\pi) &= 1 + p^\pi + \frac{p-1}{p}\sum_{1<a<n} a\\
+\psi(p^\pi) &= 1 + p^\pi + \frac{p-1}{p}\sum\limits_{1<a<n} a\\
 &= 1 + p^\pi + (p-1)(1+p+p^2+\cdots p^{\pi-2}) = p^\pi\Bigl(1+\frac{1}{p}\Bigr),
 \end{aligned}
 \]

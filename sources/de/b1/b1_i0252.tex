@@ -4,15 +4,16 @@ Der Ausdruck auf der rechten Seite von (7) ist eine \gesperrt{bilineare}
 Function der $t$ und $\tau$; er möge entwickelt die Form
 haben
 \[
-\sum_{0,\,n-2}^{h} \sum_{0,\,n-2}^{k} B_{h,k} t_h \tau_k,
+\sum\limits_{0,\,n-2}^{h} \sum\limits_{0,\,n-2}^{k} B_{h,k} t_h \tau_k,
 \]
 mit der Bedingung $B_{i,k} = B_{k,i}$. Die \gesperrt{Bezoutiante} ergiebt
 sich dann, wenn man $\tau = t$ setzt, also
-\weq{8}{B = \sum_{0,\,n-2}^{h,k} B_{h,k} t_h t_k,}
+\weq{8}{B = \sum\limits_{0,\,n-2}^{h,k} B_{h,k} t_h t_k,}
 worin die Coëfficienten $B_{i,k}$ quadratische Functionen der $a$ sind;
 und aus (7) folgt
-\weq{9}{S(y z) - \frac{1}{n} S(y) S(z) = \sum_{0,\,n-2}^{h,k} B_{h,k} t_h \tau_k,}
+\weq{9}{S(y z) - \frac{1}{n} S(y) S(z) = \sum\limits_{0,\,n-2}^{h,k} B_{h,k} t_h \tau_k,}
 \weq{10}{S(y^2) = \frac{1}{n} [S(y)]^2 + B.}
+
 Nach der Formel (8), \S.\,68 ist
 \[
 \begin{aligned}
@@ -23,20 +24,23 @@ z - \frac{1}{n} S(z) &= \tau_{n-2} F_0 + \tau_{n-3} F_1 + \cdots + \tau_0 F_{n-2
 und wenn wir beides multipliciren,
 \[
 y z - \frac{1}{n} [y S(z) + z S(y)] + \frac{1}{n^2} S(y) S(z)
-= \sum_{0,\,n-2}^{h,k} \tau_h t_k F_{n-h-2} F_{n-k-2}.
+= \sum\limits_{0,\,n-2}^{h,k} \tau_h t_k F_{n-h-2} F_{n-k-2}.
 \]
+
 Summiren wir diese Formel über alle Wurzeln $x$, d.\,h. nehmen
 wir die mit $S$ bezeichnete Summe, so folgt
 \[
-S(y z) - \frac{1}{n} S(y) S(z) = \sum^{h,k} \tau_h t_k S(F_{n-h-2} F_{n-k-2}),
+S(y z) - \frac{1}{n} S(y) S(z) = \sum\limits^{h,k} \tau_h t_k S(F_{n-h-2} F_{n-k-2}),
 \]
 und die Vergleichung mit (9) lehrt
 \weq{11}{B_{h,k} = S(F_{n-h-2} F_{n-k-2})}
-Wir bezeichnen mit $\varDelta$ die Determinante der Function $B$,
+
+Wir bezeichnen mit $\Delta$ die Determinante der Function $B$,
 setzen also
 \[
-\varDelta = \sum \pm B_{0,0} B_{1,1} \ldots B_{n-2,\,n-2}.
+\Delta = \sum \pm B_{0,0} B_{1,1} \ldots B_{n-2,\,n-2}.
 \]
+
 Nach dem Multiplicationssatz der Determinanten und mit
 Rücksicht auf die Formeln
 \[

@@ -1,0 +1,9 @@
+% lightlinks.sty: writes every internal link in its shortest form. The link itself is the same as hyperref's; the three entries for its border,
+% highlight and colour, which are invisible here, become one reference to a shared object. Made for books with tens of thousands of links.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{lightlinks}[2026/12/22 short link annotations for large books]
+\RequirePackage{hyperref}
+\immediate\pdfobj{[0 0 0]}
+\edef\LightLinks@border{\the\pdflastobj\space 0 R}
+\def\Hy@StartlinkName#1#2{\pdfstartlink attr{/Border \LightLinks@border}user{/Subtype/Link/Dest(#2)}\relax}
+\endinput

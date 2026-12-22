@@ -4,7 +4,7 @@ The most general integral (2) belonging to the fundamental curve passes,
 through the introduction of homogeneous variables $z = x_3 : x_4$, into the
 following form:
 \[
-\int F'(x,y,z)\,\frac{x_3\,dx_4 - x_4\,dx_3}{x_4^2},
+\int F(x,y,z)\,\frac{x_3\,dx_4 - x_4\,dx_3}{x_4^2},
 \]
 or, if one sets
 \[
@@ -19,14 +19,14 @@ $F=1$, and so we consider the integral of the first kind:
 \weq{26}{u = \int \frac{x_3\,dx_4 - x_4\,dx_3}{\varphi_1\psi_2 - \varphi_2\psi_1}\,.}
 
 Now, by the multiplication theorem of determinants, we form the
-product $K(x_3\,dx_4 - x_2\,dx_4)$, % [sic] printed x_3 dx_4 - x_2 dx_4; the determinant and (26) require x_3 dx_4 - x_4 dx_3
+product $K(x_3\,dx_4 - x_2\,dx_4)$,
 and hence, since $\varphi=0$, $\psi=0$:
 \[
 \begin{vmatrix}
 \varphi_1, & \varphi_2, & \varphi_3, & \varphi_4 \\
 \psi_1, & \psi_2, & \psi_3, & \psi_4 \\
-\varPhi_1, & \varPhi_2, & \varPhi_3, & \varPhi_4 \\
-\varPsi_1, & \varPsi_2, & \varPsi_3, & \varPsi_4
+\Phi_1, & \Phi_2, & \Phi_3, & \Phi_4 \\
+\Psi_1, & \Psi_2, & \Psi_3, & \Psi_4
 \end{vmatrix}
 \begin{vmatrix}
 1, & 0, & 0, & 0 \\
@@ -38,18 +38,18 @@ dx_1, & dx_2, & dx_3, & dx_4
 \begin{vmatrix}
 \varphi_1, & \varphi_2, & 0, & 0 \\
 \psi_1, & \psi_2, & 0, & 0 \\
-\varPhi_1, & \varPhi_2, & \varPhi, & d\varPhi \\
-\varPsi_1, & \varPsi_2, & \varPsi, & d\varPsi
+\Phi_1, & \Phi_2, & \Phi, & d\Phi \\
+\Psi_1, & \Psi_2, & \Psi, & d\Psi
 \end{vmatrix}
 \]
 \[
-= (\varphi_1\psi_2 - \varphi_2\psi_1)(\varPhi\,d\varPsi - \varPsi\,d\varPhi),
+= (\varphi_1\psi_2 - \varphi_2\psi_1)(\Phi\,d\Psi - \Psi\,d\Phi),
 \]
 and consequently there results from (26) and (23)
-\weq{27}{u = \int \frac{\varPhi\,d\varPsi - \varPsi\,d\varPhi}{K} = \int \frac{\varPhi\,d\varPsi - \varPsi\,d\varPhi}{\sqrt{f(\varPhi,-\varPsi)}}\,.}
+\weq{27}{u = \int \frac{\Phi\,d\Psi - \Psi\,d\Phi}{K} = \int \frac{\Phi\,d\Psi - \Psi\,d\Phi}{\sqrt{f(\Phi,-\Psi)}}\,.}
 
 If one applies to this the transformation of \S\,5, replacing $x,y$
-by $\varPhi, -\varPsi$, there follows
+by $\Phi, -\Psi$, there follows
 \[
 u = \sqrt{3}\int \frac{f\,dH - H\,df}{\sqrt{-(H^3 - 48\,Af^2H - 64\,Bf^3)f}},
 \]

@@ -1,0 +1,12 @@
+% Commands that the pages use, beside those of standard LaTeX and amsmath (22 December 2026).
+% \weberpage{n}  \weberbuch{..}{..}  \weberabschnitt{..}{..}[note]  \weberpar{n}{title}[note]  \weberstrich  \weq{n}{formula}  \gesperrt{..}
+% \weberhead{small centred heading}  \webertabelle{Tabelle I.}{title}  \webererratum{one entry of a list of errata}
+% index (text/index): environment weberregister, \weberbuchstabe{A}, \webereintrag{level 0-4}{entry with its page numbers}
+\newcommand{\dito}{\quotedblbase}                          % the ditto mark; in formulas inside \text{}
+\DeclareMathOperator{\sn}{sn}\DeclareMathOperator{\cn}{cn}\DeclareMathOperator{\dn}{dn}\DeclareMathOperator{\am}{am}\DeclareMathOperator{\ns}{ns}
+\DeclareMathOperator{\sinam}{sinam}\DeclareMathOperator{\cosam}{cosam}\DeclareMathOperator{\tg}{tg}\DeclareMathOperator{\cotg}{cotg}\DeclareMathOperator{\tang}{tang}
+\DeclareMathOperator{\ind}{ind}\DeclareMathOperator*{\Lim}{Lim}
+% the signs of the double tangents, Volume II, §§ 99 to 102
+\newcommand{\weberthreeup}{\mathord{\tikz[baseline=-0.2ex,x=0.23em,y=0.23em,line width=0.45pt]{\draw (0,0)--(-1,1) (0,0)--(0,1.08) (0,0)--(1,1);}}}
+\newcommand{\weberfourup}{\mathord{\tikz[baseline=-0.2ex,x=0.23em,y=0.23em,line width=0.45pt]{\draw (0,0)--(-1.05,1) (0,0)--(-0.35,1.08) (0,0)--(0.35,1.08) (0,0)--(1.05,1);}}}
+\newcommand{\webersevenstar}{\mathord{\tikz[baseline=-0.35ex,x=0.21em,y=0.21em,line width=0.45pt]{\draw (0,0)--(90:1) (0,0)--(38.57:1) (0,0)--(-12.86:1) (0,0)--(-64.29:1) (0,0)--(-115.71:1) (0,0)--(-167.14:1) (0,0)--(141.43:1);}}}

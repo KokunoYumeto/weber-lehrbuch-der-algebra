@@ -4,54 +4,31 @@
 The function $\Phi(x,\xi)$ is called the \gesperrt{polar} of $\Phi$. It is linear and homogeneous both with respect to the $x$ and with respect to the $\xi$.
 
 It can be expressed by
-\begin{equation}
- \Phi(x,\xi)=2\sum a_{ik}\xi_i x_k
-\tag{14}
-\end{equation}
+\weq{14}{\Phi(x,\xi)=2\sum a_{ik}\xi_i x_k}
 and satisfies the condition
-\begin{equation}
- \Phi(x,x)=2\Phi(x).
-\tag{15}
-\end{equation}
+\weq{15}{\Phi(x,x)=2\Phi(x).}
 
-\begin{center}
-{\large \S.\ 17.}
+\weberpar{17}{Euler's theorem on homogeneous functions.}
 
-\vspace{0.5em}
-{\large\gesperrt{Euler's Theorem on Homogeneous Functions.}}
-\end{center}
+From the preceding developments one can easily derive a fundamental theorem on \gesperrt{homogeneous functions}, discovered by \gesperrt{Euler} and named after him.
 
-From the preceding developments one can easily derive a fundamental theorem on homogeneous functions, discovered by Euler and named after him.
+We obtain it most simply from formula (4) of the preceding section if, denoting by $t$ an arbitrary variable, we put
+\weq{1}{\xi_1=tx_1,\quad \xi_2=tx_2\ldots,\quad \xi_m=tx_m}
+and then apply the fundamental formula \S\,15 (1) for homogeneous functions.
 
-We obtain it most simply from formula (4) of the preceding paragraph if, denoting by $t$ an arbitrary variable, we put
-\begin{equation}
- \xi_1=tx_1,\quad \xi_2=tx_2,\ldots,\quad \xi_m=tx_m
-\tag{1}
-\end{equation}
-and then apply the fundamental formula \S~15 (1) for homogeneous functions. We thus obtain first:
-\begin{equation}
- (1+t)^n\Phi(x)
+We thus obtain first:
+\weq{2}{(1+t)^n\Phi(x)
  =
- \sum { (tx_1)^{\alpha_1}(tx_2)^{\alpha_2}\cdots(tx_m)^{\alpha_m}
- \over \Pi(\alpha_1)\Pi(\alpha_2)\cdots\Pi(\alpha_m)}
- D_{\alpha_1,\alpha_2,\ldots,\alpha_m}\Phi.
-\tag{2}
-\end{equation}
-If one applies the binomial theorem to the left-hand side of (2) and then equates on both sides the coefficients of equal powers of $t$, one obtains for every $\nu=1,2,\ldots,n$:
-\begin{equation}
- {\Pi(n)\over\Pi(n-\nu)}\Phi(x_1,x_2,\ldots,x_m)
- =
- \sum^{\alpha}
- {\Pi(\nu)\over\Pi(\alpha_1)\Pi(\alpha_2)\cdots\Pi(\alpha_m)}
- x_1^{\alpha_1}x_2^{\alpha_2}\cdots x_m^{\alpha_m}
- D_{\alpha_1,\alpha_2,\ldots,\alpha_m}\Phi,
-\tag{3}
-\end{equation}
+\sum \frac{(tx_1)^{\alpha_1}(tx_2)^{\alpha_2}\ldots(tx_m)^{\alpha_m}}{\Pi(\alpha_1)\Pi(\alpha_2)\ldots\Pi(\alpha_m)}
+D_{\alpha_1,\alpha_2\ldots\alpha_m}\Phi.}
+
+If one applies the binomial theorem to the left-hand side of (2) and then equates on both sides the coefficients of equal powers of $t$, one obtains for every $\nu=1,2\ldots n$:
+\weq{3}{\begin{aligned}
+ &\frac{\Pi(n)}{\Pi(n-\nu)}\Phi(x_1,x_2\ldots x_m) \\
+ &\quad=\sum\limits^{\alpha}\frac{\Pi(\nu)}{\Pi(\alpha_1)\Pi(\alpha_2)\ldots\Pi(\alpha_m)}x_1^{\alpha_1}x_2^{\alpha_2}\ldots x_m^{\alpha_m}D_{\alpha_1,\alpha_2\ldots\alpha_m}\Phi,
+\end{aligned}}
 where the sum is extended over all systems of values of the $\alpha$ satisfying the condition
-\begin{equation}
- \alpha_1+\alpha_2+\cdots+\alpha_m=\nu.
-\tag{4}
-\end{equation}
+\weq{4}{\alpha_1+\alpha_2+\cdots+\alpha_m=\nu.}
 
 In this form the theorem to be proved is contained in its full generality. For the special case $\nu=1$ we obtain the formula
 %CONT>>

@@ -16,13 +16,13 @@ und wenn wir darin $x_{k+1}, x_{k+2}, \ldots x_m = 0$ setzen,
 \weq{5}{\Phi(x_1, x_2 \ldots x_k) = \varphi(x_1, x_2 \ldots x_k, 0, 0 \ldots 0),}
 wodurch, da es auf die Bezeichnung der Variablen nicht ankommt,
 $\Phi$ vollständig bestimmt ist; wir können daher setzen
-\begin{align}
-\Phi(y_1, y_2 \ldots y_k) &= \varphi(y_1, y_2 \ldots y_k, 0, 0 \ldots 0) \tag{6}\\
+\weq{6}{\begin{aligned}
+\Phi(y_1, y_2 \ldots y_k) &= \varphi(y_1, y_2 \ldots y_k, 0, 0 \ldots 0)\\
 &= \varphi(x_1, x_2 \ldots x_m);
-\end{align}
+\end{aligned}}
 $\Phi$ entsteht also aus $\varphi$ dadurch, dass man die $m-k$ letzten
 Variablen (bei der hier gewählten Anordnung) gleich Null setzt:
-\weq{7}{\Phi(x_1, \ldots x_k) = \sum_{1,k}^{r,s} a_{r,s} x_r x_s.}
+\weq{7}{\Phi(x_1, \ldots x_k) = \sum\limits_{1,\,k}^{r,s} a_{r,s} x_r x_s.}
 
 Die Determinante von $\Phi$ ist eine der Haupt-Unterdeterminanten von $R$, und zwar erhält man sie, indem man in $R$ die
 $m-k$ letzten Zeilen und Colonnen wegstreicht.
@@ -34,13 +34,14 @@ die Determinante dieser Function $\Phi$ nicht verschwinden.
 Hieraus und aus dem zuvor Bewiesenen ergiebt sich nun
 der Satz:
 
-\gesperrt{II.} \gesperrt{Wenn alle Haupt-Unterdeterminanten von $R$ von
+II. \gesperrt{Wenn alle Haupt-Unterdeterminanten von $R$ von
 mehr als $k$ Reihen verschwinden, während unter
 den Haupt-Unterdeterminanten von $k$ Reihen
 wenigstens eine von Null verschieden ist, so ist}
 \[
 \varrho = m - k.
 \]
+
 Denn aus (7) folgt, dass, wenn $\varrho = m - k$ ist, wenigstens
 eine $k$-reihige Haupt-Unterdeterminante von Null verschieden
 sein muss, und aus (1), dass, wenn auch noch eine Haupt-Unterdeterminante von mehr als $k$ Reihen von Null verschieden ist,

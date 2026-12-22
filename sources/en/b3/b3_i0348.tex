@@ -20,12 +20,12 @@ in such a way that each following one is smaller in absolute value than the prec
 If $D$ is not a square number, then a number $\beta$ can always be determined so that
 \weq{21}{(D, \beta) = -1.}
 
-For if $\varDelta$ is the fundamental discriminant associated with $D$ and $\beta$ is relatively prime to $D$, then (by 9)
+For if $\Delta$ is the fundamental discriminant associated with $D$ and $\beta$ is relatively prime to $D$, then (by 9)
 \[
-(D, \beta) = (\varDelta, \beta).
+(D, \beta) = (\Delta, \beta).
 \]
 
-If $\varDelta = \delta \varDelta'$ and $\delta$ is a prime discriminant, and therefore relatively prime to $\varDelta'$, then $\beta_0$ can be assumed in such a way that
+If $\Delta = \delta \Delta'$ and $\delta$ is a prime discriminant, and therefore relatively prime to $\Delta'$, then $\beta_0$ can be assumed in such a way that
 \[
 (\delta, \beta_0) = -1
 \]
@@ -33,7 +33,7 @@ holds [by (10) and (11)], and $\beta$ can be determined from the two congruences
 \[
 \begin{aligned}
 \beta &\equiv \beta_0 \pmod{\delta}, \\
-&\equiv 1 \pmod{\varDelta'}
+&\equiv 1 \pmod{\Delta'}.
 \end{aligned}
 \]
 Then one obtains, by (12),
@@ -43,14 +43,13 @@ Then one obtains, by (12),
 
 If one lets $s$ run through a complete system of residues with respect to the modulus $D$ and sets
 \[
-S = \overset{s}{\Sigma}(D, s), % Source scan confirms s as the upper index on Sigma.
+S = \sum\limits^{s}(D, s),
 \]
 then multiplication by $(D, \beta)$ gives
 \[
--S = \overset{s}{\Sigma}(D, \beta s),
+-S = \sum\limits^{s}(D, \beta s),
 \]
 and since $\beta s$ runs through a system of residues at the same time as $s$, it follows that
 \weq{22}{S = 0.}
 
 From this it follows:
-%CONT>>

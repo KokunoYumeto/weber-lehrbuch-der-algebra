@@ -1,0 +1,117 @@
+% Commands of this book: signs of the print, headings, numbered formulas, marks of the printed pages, figures, index, contents, misprints.
+\usepackage{multicol}
+\usetikzlibrary{arrows.meta}
+\setcounter{MaxMatrixCols}{30}
+\allowdisplaybreaks
+% ---- signs. Greek capitals are slanted in the print; rho and kappa have the open form.
+\let\Gamma\varGamma \let\Delta\varDelta \let\Theta\varTheta \let\Lambda\varLambda \let\Xi\varXi \let\Pi\varPi \let\Sigma\varSigma \let\Upsilon\varUpsilon
+\let\Phi\varPhi \let\Psi\varPsi \let\Omega\varOmega \let\rho\varrho \let\kappa\varkappa \let\eth\partial
+\newcommand{\sn}{\operatorname{sn}}\newcommand{\cn}{\operatorname{cn}}\newcommand{\dn}{\operatorname{dn}}\newcommand{\ns}{\operatorname{ns}}\newcommand{\am}{\operatorname{am}}
+\newcommand{\sinam}{\operatorname{sin\,am}}\newcommand{\cosam}{\operatorname{cos\,am}}\newcommand{\ind}{\operatorname{ind}}
+\newcommand{\tg}{\operatorname{tg}}\newcommand{\tang}{\operatorname{tang}}\newcommand{\cotg}{\operatorname{cotg}}\newcommand{\Lim}{\operatorname*{Lim}}
+% Cayley's strokes for the double tangents (Volume II, pp. 370-374)
+\newcommand{\weberthreeup}{\mathord{\tikz[baseline=-0.2ex,x=0.23em,y=0.23em,line width=0.45pt]{\draw (0,0)--(-1,1) (0,0)--(0,1.08) (0,0)--(1,1);}}}
+\newcommand{\weberfourup}{\mathord{\tikz[baseline=-0.2ex,x=0.23em,y=0.23em,line width=0.45pt]{\draw (0,0)--(-1.05,1) (0,0)--(-0.35,1.08) (0,0)--(0.35,1.08) (0,0)--(1.05,1);}}}
+\newcommand{\webersevenstar}{\mathord{\tikz[baseline=-0.35ex,x=0.21em,y=0.21em,line width=0.45pt]{\draw (0,0)--(90:1) (0,0)--(38.57:1) (0,0)--(-12.86:1) (0,0)--(-64.29:1) (0,0)--(-115.71:1) (0,0)--(-167.14:1) (0,0)--(141.43:1);}}}
+\newcommand{\dito}{\leavevmode\hbox to 2.1em{\hss\quotedblbase\hss}}
+\newcommand{\Wide}[1]{\textls[90]{#1}}
+\input{wbf}
+\makeatletter
+% ---- targets without a label, for the many places that need no page number
+\newcommand{\Dest}[1]{\smash{\raise11pt\hbox{\pdfdest name{#1} xyz\relax}}}
+% ---- marks of the printed pages: \NFolio{volume}{page} in the text, \Folio in a formula, \NextFolio before a heading, which then carries the mark
+\renewcommand{\PlacePrint}[6]{\csgappto{StzSide@#5}{\put(192mm,\dimexpr#6sp-\paperheight\relax){\makebox[13mm][l]{\normalfont\sffamily\footnotesize\Go{#1-f-#2-#3}{#4}}}}}
+\newcommand{\SideMark}[3]{\pdfsavepos\begingroup\edef\X{\endgroup\noexpand\write\noexpand\@auxout{\string\PlacePrint{\Other}{#1}{#2}{#3}{\noexpand\number\noexpand\c@page}{\noexpand\number\noexpand\pdflastypos}}}\X}
+\renewcommand{\NFolio}[2]{\leavevmode\Dest{\Here-f-#1-#2}\SideMark{#1}{#2}{#2}}
+\newcommand{\Folio}[2]{\hbox to 0pt{\NFolio{#1}{#2}\hss}}
+\newcommand{\FolioSpan}[3]{\leavevmode\SideMark{#1}{#2}{#2--#3}}
+\newcommand{\FolioTarget}[2]{\Dest{\Here-f-#1-#2}}
+\let\PendingFolio\@empty
+\newcommand{\NextFolio}[2]{\gappto\PendingFolio{\NFolio{#1}{#2}}}
+\newcommand{\FolioOut}{\PendingFolio\global\let\PendingFolio\@empty}
+% ---- numbered formulas: \Weq{target}{number}{formula}; the target is given only where the formula is cited
+\newcommand{\EqTo}[1]{\if\relax\detokenize{#1}\relax\else\hbox to 0pt{\smash{\raise24pt\hbox{\pdfdest name{\Here-#1} xyz\relax}}\hss}\fi}
+\newcommand{\Weq}[3]{$$#3\eqno\hbox{\EqTo{#1}\normalfont(#2)}$$}
+\newcommand{\WeqRaw}[3]{$$#3\eqno\hbox{\EqTo{#1}\normalfont#2}$$}
+\newcommand{\Tight}{\abovedisplayskip=1pt plus 2pt\abovedisplayshortskip=1pt plus 2pt\relax}
+% ---- names of the units and marks for the header
+\newcommand{\UnitName}[3]{\@namedef{U@#1@#2}{#3}}
+\newcommand{\UName}[1]{\@nameuse{U@\Here @#1}}
+\newmarks\VolMarks\newmarks\SecMarks\newmarks\KeyMarks
+\newif\ifAfterTitle
+\renewcommand{\ReadHeader}{%
+ \begingroup\normalfont\sffamily\footnotesize\color{Ink}\edef\Current{\firstmarks\KeyMarks}\edef\CurU{\firstmarks\PaperMarks}\edef\CurS{\firstmarks\SecMarks}\edef\CurV{\firstmarks\VolMarks}%
+ \vbox{\hbox to\textwidth{\Go{cover}{\bfseries Heinrich Weber}\quad\HereName\enspace\textcolor{Hairline}{/}\enspace\ifx\CurU\@empty\else\UName{\CurU}\fi\ifx\CurS\@empty\else, \S~\CurS\fi
+ \hfil\Go{list-\CurV}{\WContents}\quad\Go{\GlossaryKey}{\WGlossary}\quad\Go{\SymbolsKey}{\WNotation}\qquad\LangCodes}\kern4pt\Rule}\endgroup}
+% ---- openings: \UnitStart{key}{volume}{title for the bookmark}{line above}
+\newcommand{\UnitStart}[4]{\clearpage
+ \marks\VolMarks{#2}\marks\PaperMarks{#1}\marks\SecMarks{}\marks\KeyMarks{#1}\setcounter{footnote}{0}%
+ \noindent\AtKey{\Here-#1}\bookmark[dest=\Here-#1,level=2]{#3}%
+ \hbox to\linewidth{\sffamily\small\color{Ochre}\bfseries #4\hfil\normalfont\small\sffamily\Go{\Other-#1}{\OtherName\enspace\PageFor{\Other-#1}\enspace\(\rightarrow\)}}\par\nobreak
+ \vskip 4pt\Rule\nobreak\vskip 15pt\nobreak\global\AfterTitletrue}
+\newcommand{\BookHead}[2]{{\centering\normalfont\color{Ink}\FolioOut\small\textls[110]{#1}\par\nobreak\vskip 5pt\large\textls[60]{#2}\par}\nobreak\vskip 9pt\nobreak{\centering\color{Hairline}\rule{16mm}{.5pt}\par}\nobreak\vskip 12pt\nobreak}
+\newcommand{\ChapterHead}[2]{{\centering\normalfont\large\color{Ink}\FolioOut #1\par\nobreak\vskip 7pt\LARGE\interlinepenalty=10000 #2\par}\nobreak\vskip 5pt\nobreak\global\AfterTitletrue}
+\newcommand{\PlainHead}[1]{{\centering\normalfont\LARGE\color{Ink}\FolioOut #1\par}\nobreak\vskip 13pt\nobreak\global\AfterTitlefalse\@afterindentfalse\@afterheading}
+\newcommand{\SupHead}[2]{\par{\centering\normalfont\large\color{Ink}\FolioOut #1\par\nobreak\vskip 5pt\Large\interlinepenalty=10000 #2\par}\nobreak\vskip 11pt\nobreak\global\AfterTitlefalse\@afterindentfalse\@afterheading}
+% ---- sections: \WSec{volume}{number}{title}{title for the bookmark}
+\newcommand{\WSec}[4]{\par\ifAfterTitle\global\AfterTitlefalse\nobreak\vskip 13pt\nobreak\else\addvspace{18pt plus 4pt minus 2pt}\needspace{5\baselineskip}\fi
+ \marks\SecMarks{#2}\marks\KeyMarks{s-#1-#2}\nobreak
+ {\centering\normalfont\large\bfseries\boldmath\color{Ink}\interlinepenalty=10000\leavevmode\Dest{\Here-s-#1-#2}\FolioOut\bookmark[dest=\Here-s-#1-#2,level=3]{\S\ #2. #4}\S~#2.\enspace #3\par}\nobreak\vskip 6pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\TableHead}[3]{\par\ifAfterTitle\global\AfterTitlefalse\else\addvspace{20pt plus 4pt minus 2pt}\needspace{7\baselineskip}\fi
+ {\centering\normalfont\large\color{Ink}\leavevmode\AtKey{\Here-u-3-tab#1}\FolioOut #2\par\nobreak\vskip 3pt\bfseries\boldmath #3\par}\nobreak\vskip 6pt\nobreak\@afterindentfalse\@afterheading}
+% lines of Table VI: \InvRow{mark}{left side}{right side}{m = ...}, \InvCont{mark}{the formula goes on}{m = ... or nothing}
+\newcommand{\InvRow}[4]{\par\noindent\hbox to\linewidth{#1\makebox[.25\linewidth][r]{$\displaystyle #2$}$\displaystyle{}=#3$\hfil\makebox[.13\linewidth][l]{$#4$}}\par\nobreak\vskip 2pt}
+\newcommand{\InvCont}[3]{\par\noindent\hbox to\linewidth{#1\hspace*{.31\linewidth}$\displaystyle #2$\hfil\makebox[.13\linewidth][l]{$#3$}}\par\vskip 2pt}
+\newcommand{\Br}{\penalty100 }
+\newcommand{\Strich}{\par\addvspace{9pt}{\centering\color{Hairline}\rule{16mm}{.5pt}\par}\addvspace{9pt}}
+% ---- title pages and prefaces
+\newcommand{\TitleLeaf}[2]{\par\ifnum\pdfstrcmp{#1}{page}=0 \vspace*{12mm}#2\clearpage\else\vspace{8mm}#2\vspace{8mm}\fi}
+\newcommand{\PrefaceHead}[1]{\par\addvspace{12mm}{\centering\normalfont\Large\color{Ink}#1\par}\nobreak\vskip 11pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\Signed}[1]{\par{\raggedleft #1\hspace*{2em}\par}}
+% ---- Weber's own tables of contents
+\newcommand{\TocHead}[1]{{\centering\normalfont\large\color{Ink}#1\par}\vskip 8pt}
+\newcommand{\TocBook}[2]{\par\addvspace{11pt}\needspace{5\baselineskip}{\centering\normalfont\color{Ink}\if\relax\detokenize{#1}\relax\else#1\par\nobreak\fi\large #2\par}\nobreak\vskip 3pt\nobreak}
+\newcommand{\TocChap}[3]{\par\addvspace{8pt}\needspace{4\baselineskip}{\centering\normalfont\Go{\Here-#3}{#1\enspace\bfseries\boldmath #2}\par}\nobreak\vskip 2pt\nobreak}
+\newcommand{\TocSec}[4]{\par{\small\noindent\hangindent=3.2em\hangafter=1\rightskip=3em plus 1fil\parfillskip=-\rightskip\relax\makebox[3.2em][l]{\Go{\Here-s-#1-#2}{\S~#2.}}#3\nobreak\enspace\leaders\hbox to .6em{\hss.\hss}\hfill\nobreak\makebox[2.4em][r]{\Go{\Here-f-#1-#4}{#4}}\par}}
+\newcommand{\TocLine}[3]{\par{\small\noindent\hangindent=3.2em\hangafter=1\rightskip=3em plus 1fil\parfillskip=-\rightskip\relax #2\nobreak\enspace\leaders\hbox to .6em{\hss.\hss}\hfill\nobreak\makebox[2.4em][r]{\Go{\Here-f-#1-#3}{#3}}\par}}
+% ---- index and corrections
+\newenvironment{IndexColumns}{\setlength{\columnsep}{9mm}\begin{multicols}{2}\microtypesetup{protrusion=false}\small\raggedright\setlength{\parindent}{0pt}}{\end{multicols}}
+\newcommand{\IndexLetter}[1]{\par\addvspace{7pt plus 2pt}\needspace{3\baselineskip}{\normalfont\sffamily\bfseries\color{Ochre}#1}\par\nobreak\vskip 1pt\nobreak}
+\newcommand{\IndexLine}[2]{\par\noindent\hangindent=2.4em\hangafter=1 #2\par}
+\newcommand{\IndexNote}[1]{{\centering\small #1\par}\vskip 6pt}
+\newcommand{\IndexPages}[1]{\noindent{\small #1\par}\vskip 6pt}
+\newcommand{\Corrections}{\small\raggedright\setlength{\parindent}{0pt}}
+\renewcommand{\thefootnote}{\arabic{footnote})}    % 1) as in the print: after a formula a bare number would read as an exponent
+\newcommand{\Errat}[1]{\par\noindent\hangindent=1.6em\hangafter=1 #1\par}    % one entry of a list of errata
+\newcommand{\weberhead}[1]{\par\addvspace{12pt plus 3pt minus 2pt}\needspace{4\baselineskip}{\centering\normalfont\color{Ink}\FolioOut #1\par}\nobreak\vskip 6pt\nobreak\@afterindentfalse\@afterheading}    % small heading inside a section
+\newcommand{\CorrHead}[1]{\par\addvspace{14pt}\needspace{4\baselineskip}{\centering\normalfont\large\color{Ink}\FolioOut #1\par}\nobreak\vskip 7pt\nobreak}
+% ---- figures: \DefFig{name}{number}{TikZ code}, \Fig{name}, \FigLine{one or two figures}
+\newcommand{\DefFig}[3]{\@namedef{FigN@#1}{#2}\@namedef{Fig@#1}{#3}}
+\newcommand{\Fig}[1]{\begin{tabular}[b]{@{}c@{}}\@nameuse{Fig@#1}\\[6pt]{\small Fig.\,\@nameuse{FigN@#1}.}\end{tabular}}
+\newcommand{\FigLine}[1]{\par\addvspace{8pt}\noindent\hbox to\linewidth{\hfil#1\hfil}\par\addvspace{8pt}}
+% ---- contents in front: \BRow{book, German}{book, English}, \CRow{key}{number}{sections}{German title}{English title}
+\newcommand{\CHead}[1]{\noindent\hbox to\linewidth{\sffamily\footnotesize\bfseries\color{Ochre}#1\hfil\color{Ink}\@for\LC:=\Languages\do{\makebox[\PageCol][r]{\csname L@\LC @code\endcsname}}}\par\vskip 5pt\Rule}
+\newcommand{\BRow}[2]{\par\penalty-50\vskip 7pt plus 3pt\noindent{\small\color{Ink}#1\enspace\textcolor{Hairline}{/}\enspace\itshape #2\par}\nobreak\vskip 3pt\Rule\nobreak}
+\newcommand{\CRow}[5]{\par\vskip 3.2pt plus 2pt
+\noindent\hbox to\linewidth{\makebox[8mm][l]{\sffamily\small\color{Ochre}\bfseries #2}\makebox[21mm][l]{\sffamily\footnotesize\color{Ink}#3}%
+\parbox[t]{\dimexpr\linewidth-29mm-2\PageCol-2mm\relax}{\raggedright\small\boldmath\unboldmath\Go{de-#1}{\strut#4}\enspace\textcolor{Hairline}{/}\enspace\Go{en-#1}{\itshape#5\strut}}%
+\hfil\@for\LC:=\Languages\do{\makebox[\PageCol][r]{\sffamily\small\Go{\LC-#1}{\PageFor{\LC-#1}}}}}\par\vskip 2.2pt plus 1pt\Rule}
+% ---- the notation pages: \UseSymbol{volume}{page of the print}{sign}{explanation}
+\newcommand{\VolNo}[1]{\ifcase#1\or I\or II\or III\fi}
+\newcommand{\UseSymbol}[4]{\par\addvspace{8pt}\noindent\begin{minipage}{\linewidth}\raggedright
+ \noindent{\color{Ink}\large #3}\hfill{\sffamily\footnotesize\VolNo{#1}, p.~#2\quad\Go{de-f-#1-#2}{German}\quad\Go{en-f-#1-#2}{English}}\par\smallskip{\small #4\par}\vskip 6pt\Rule\end{minipage}\par}
+\newcommand{\Pg}[2]{\Go{en-f-#1-#2}{Vol.~\VolNo{#1}, p.~#2}}
+\newcommand{\pg}[2]{\Go{en-f-#1-#2}{p.~#2}}
+% ---- misprints: \Sic{mark} in the text, \Mis{mark}{volume}{page}{print}{read}{note} in the list
+\newcommand{\SicMark}[1]{\hyperlink{sic-#1}{\textcolor{Ochre}{\raisebox{.72ex}{\scalebox{.62}{$\circ$}}}}}
+\newcommand{\Sic}[1]{\ifmmode\hbox{\SicMark{#1}}\else\SicMark{#1}\fi}
+\newcommand{\Mis}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.5pt\footnotesize\Dest{sic-#1}\parbox[t]{.095\linewidth}{\sffamily\Go{de-f-#2-#3}{\VolNo{#2}, \strut #3}}\parbox[t]{.285\linewidth}{\raggedright\strut #4\strut}\hspace{.01\linewidth}\parbox[t]{.285\linewidth}{\raggedright\strut #5\strut}\hfill\parbox[t]{.31\linewidth}{\raggedright\strut #6\strut}\vskip 2.5pt\end{minipage}\par\nointerlineskip\Rule}
+\renewcommand{\GuideHeader}{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries Heinrich Weber}\quad Editorial appendix\hfil
+ \Go{list-1}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{editions}{Second editions}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}}\kern4pt\Rule}}
+\newcommand{\ContentsLine}{\hbox to\textwidth{\normalfont\sffamily\small\color{Ink}\Go{cover}{Title}\hfill\Go{list-1}{Volume I}\quad\Go{list-2}{Volume II}\quad\Go{list-3}{Volume III}\hfill\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}\hfill\thepage}}
+\def\ps@contents{\let\@oddhead\@empty\let\@evenhead\@empty\def\@oddfoot{\ContentsLine}\let\@evenfoot\@oddfoot}
+\renewcommand{\ContentsFoot}{}
+\makeatother
+\newcommand{\NoGo}[1]{#1}
+\input{names}
+\input{figures}

@@ -1,67 +1,44 @@
 % !PRINTED 116
 \weberpage{116}
 %<<CONT
-
 \[
- y=\pm\sqrt{-a},
+y=\pm\sqrt{-a},
 \]
 and consequently
 \[
- x=-\frac{a_1}{2}\pm\sqrt{\frac{a_1^2}{4}-a_2}
+x=-\frac{a_1}{2}\pm\sqrt{\frac{a_1^2}{4}-a_2}
    =\frac{-a_1\pm\sqrt{a_1^2-4a_2}}{2}.
 \]
+
 We therefore have two roots
-\begin{equation}
-\alpha=\frac{-a_1+\sqrt{a_1^2-4a_2}}{2},\qquad
-\beta =\frac{-a_1-\sqrt{a_1^2-4a_2}}{2}.
-\tag{5}
-\end{equation}
+\weq{5}{\begin{aligned}
+\alpha&=\frac{-a_1+\sqrt{a_1^2-4a_2}}{2} \\
+\beta&=\frac{-a_1-\sqrt{a_1^2-4a_2}}{2}.
+\end{aligned}}
 
-\begin{center}
-{\large \S.\ 35.}
+\weberpar{35}{Cubic equations. Cardano's formula.}
 
-\vspace{0.5em}
-{\large\gesperrt{Cubic Equations. Cardano's Formula.}}
-\end{center}
-
-We take the equation of the third degree in the reduced form
-\begin{equation}
-y^3+ay+b=0
-\tag{1}
-\end{equation}
+We take the \gesperrt{equation of the third degree} in the reduced form
+\weq{1}{y^3+ay+b=0}
 and introduce two new unknowns $u,v$ by putting
-\begin{equation}
-y=u+v.
-\tag{2}
-\end{equation}
+\weq{2}{y=u+v.}
 Substitution in (1) gives
-\begin{equation}
-u^3+v^3+(3uv+a)(u+v)+b=0.
-\tag{3}
-\end{equation}
+\weq{3}{u^3+v^3+(3uv+a)(u+v)+b=0.}
 
 We determine one of the two quantities $u,v$ by the other according to the equation
-\begin{equation}
-3uv=-a,
-\tag{4}
-\end{equation}
+\weq{4}{3uv=-a,}
 and obtain from (3)
-\begin{equation}
-u^3+v^3=-b.
-\tag{5}
-\end{equation}
+\weq{5}{u^3+v^3=-b.}
+
 But from (4) and (5), $u^3$ and $v^3$ can be determined by a square root. Namely one obtains
-\begin{equation}
-(u^3-v^3)^2=(u^3+v^3)^2-4u^3v^3
-=b^2+\frac{4a^3}{27}.
-\tag{6}
-\end{equation}
+\weq{6}{\begin{aligned}
+ (u^3-v^3)^2&=(u^3+v^3)^2-4u^3v^3 \\
+ &=b^2+\frac{4a^3}{27}.
+\end{aligned}}
+
 Put, for abbreviation,
-\begin{equation}
-R=\frac{b^2}{4}+\frac{a^3}{27};
-\tag{7}
-\end{equation}
+\weq{7}{R=\frac{b^2}{4}+\frac{a^3}{27};}
 then
 \[
- u^3-v^3=2\sqrt R.
+u^3-v^3=2\sqrt R.
 \]

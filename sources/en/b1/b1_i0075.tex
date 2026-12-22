@@ -1,54 +1,35 @@
 % !PRINTED 50
 \weberpage{50}
 %<<CONT
-
 \[
- F(x)=x+3{x(x-1)\over 1\cdot2}+2{x(x-1)(x-2)
-        \over 1\cdot2\cdot3}
-      ={x(x+1)(2x+1)\over 6}.
+\begin{aligned}
+F(x)&=x+3\frac{x(x-1)}{1\cdot2}+2\frac{x(x-1)(x-2)}{1\cdot2\cdot3} \\
+ &=\frac{x(x+1)(2x+1)}{6}.
+\end{aligned}
 \]
+
 For $f(x)=x^3$ the same calculation gives
 \[
- F(x)=\left({x(x+1)\over2}\right)^2.
+F(x)=\left(\frac{x(x+1)}{2}\right)^2.
 \]
+
 Thus the sum of the first $m$ cubes is equal to the square of the $m$th triangular number.
 
-\begin{center}
-{\large \S.\ 12.}
+\weberpar{12}{The multinomial theorem.}
 
-\vspace{0.5em}
-{\large\gesperrt{The Polynomial Theorem.}}
-\end{center}
-
-In \S~8 the following form of the binomial theorem was derived:
-\begin{equation}
- (x+y)^n=\Pi(n)\sum^{\alpha,\beta}{x^\alpha y^\beta\over \Pi(\alpha)\Pi(\beta)},
-\tag{1}
-\end{equation}
+In \S\,8 the following form of the binomial theorem was derived:
+\weq{1}{(x+y)^n=\Pi(n)\sum\limits^{\alpha,\beta}\frac{x^\alpha y^\beta}{\Pi(\alpha)\Pi(\beta)},}
 where the sum extends over all combinations of two numbers $\alpha,\beta$, neither of which is negative, and which satisfy the condition
-\begin{equation}
- \alpha+\beta=n.
-\tag{2}
-\end{equation}
+\weq{2}{\alpha+\beta=n.}
 
-This form permits, first by induction, a generalization to the $n$th power of a polynomial:
-\begin{equation}
- (x+y+z+\cdots)^n=\Pi(n)\sum^{\alpha,\beta,\gamma,\ldots}
- {x^\alpha y^\beta z^\gamma\cdots
-\over \Pi(\alpha)\Pi(\beta)\Pi(\gamma)\cdots},
-\tag{3}
-\end{equation}
-with the determination that $\alpha,\beta,\gamma,\ldots$ run through all positive or zero integer values which satisfy
-\begin{equation}
- \alpha+\beta+\gamma+\cdots=n.
-\tag{4}
-\end{equation}
+This form permits, first by induction, a generalisation to the $n$th power of a polynomial:
+\weq{3}{(x+y+z+\cdots)^n=\Pi(n)\sum\limits^{\alpha,\beta,\gamma\ldots}
+\frac{x^\alpha y^\beta z^\gamma\ldots}{\Pi(\alpha)\Pi(\beta)\Pi(\gamma)\ldots}}
+with the determination that $\alpha,\beta,\gamma\ldots$ run through all positive or zero integer values which satisfy the condition
+\weq{4}{\alpha+\beta+\gamma+\cdots=n.}
 But to prove the correctness of this formula in general, we assume that it is proved when the polynomial contains one term fewer, as is indeed the case when the polynomial contains only two terms.
 
 We then put
-\begin{equation}
- u=y+z+\cdots
-\tag{5}
-\end{equation}
+\weq{5}{u=y+z+\cdots}
 and apply formula (1) to $(x+u)$, from which there follows
 %CONT>>

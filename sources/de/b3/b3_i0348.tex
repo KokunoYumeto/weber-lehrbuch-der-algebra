@@ -20,12 +20,12 @@ so bestimmen, daß jede folgende dem absoluten Werte nach kleiner ist als die vo
 Ist $D$ keine Quadratzahl, so läßt sich immer eine Zahl $\beta$ so bestimmen, daß
 \weq{21}{(D, \beta) = -1.}
 
-Ist nämlich $\varDelta$ der Stamm von $D$ und ist $\beta$ relativ prim zu $D$, so ist (nach 9)
+Ist nämlich $\Delta$ der Stamm von $D$ und ist $\beta$ relativ prim zu $D$, so ist (nach 9)
 \[
-(D, \beta) = (\varDelta, \beta).
+(D, \beta) = (\Delta, \beta).
 \]
 
-Ist $\varDelta = \delta \varDelta'$ und $\delta$ eine Primdiskriminante, also relativ prim zu $\varDelta'$, so kann man $\beta_0$ so annehmen, daß
+Ist $\Delta = \delta \Delta'$ und $\delta$ eine Primdiskriminante, also relativ prim zu $\Delta'$, so kann man $\beta_0$ so annehmen, daß
 \[
 (\delta, \beta_0) = -1
 \]
@@ -33,7 +33,7 @@ wird [nach (10) und (11)] und man kann $\beta$ aus den beiden Kongruenzen
 \[
 \begin{aligned}
 \beta &\equiv \beta_0 \pmod{\delta}, \\
-&\equiv 1 \pmod{\varDelta'}
+&\equiv 1 \pmod{\Delta'}
 \end{aligned}
 \]
 bestimmen. Dann erhält man nach (12)
@@ -43,14 +43,13 @@ bestimmen. Dann erhält man nach (12)
 
 Läßt man $s$ ein volles Restsystem nach dem Modul $D$ durchlaufen und setzt
 \[
-S = \overset{s}{\Sigma}(D, s), % Source scan confirms s as the upper index on Sigma.
+S = \sum\limits^{s}(D, s),
 \]
 so folgt durch Multiplikation mit $(D, \beta)$
 \[
--S = \overset{s}{\Sigma}(D, \beta s),
+-S = \sum\limits^{s}(D, \beta s),
 \]
 und da $\beta s$ zugleich mit $s$ ein Restsystem durchläuft, so folgt
 \weq{22}{S = 0.}
 
 Es folgt hieraus:
-%CONT>>
