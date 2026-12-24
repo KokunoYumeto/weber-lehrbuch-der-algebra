@@ -1,24 +1,24 @@
 % !PRINTED 126
 \weberpage{126}
 %<<CONT
-different from zero. Thus suppose that $f'(\alpha),f''(\alpha)\ldots f^{(m-1)}(\alpha)$ vanish, but $f^{(m)}(\alpha)$ does \gesperrt{not} vanish. We then have, by \S\,13,
+different from zero. So suppose that $f'(\alpha),f''(\alpha)\ldots f^{(m-1)}(\alpha)$ vanish and that $f^{(m)}(\alpha)$ does \gesperrt{not} vanish. We then have by \S~13
 \weq{12}{f(\alpha+h)=f(\alpha)+\frac{h^m}{\Pi(m)}f^{(m)}(\alpha)
  +\frac{h^{m+1}}{\Pi(m+1)}f^{(m+1)}(\alpha)+\cdots .}
 
-We choose, as is always possible by \S\,31, V, a positive number $\varepsilon$ so that
+We choose a positive number $\varepsilon$, as we always can by \S~31, V, so that
 \weq{13}{\left|\frac{h}{m+1}\frac{f^{(m+1)}(\alpha)}{f^{(m)}(\alpha)}
 +\frac{h^2}{(m+1)(m+2)}\frac{f^{(m+2)}(\alpha)}{f^{(m)}(\alpha)}+\cdots\right|<1}
-whenever
+as soon as
 \weq{14}{|h|<\varepsilon,}
 and a positive proper fraction $\delta$ such that
 \weq{15}{\delta |f(\alpha)|<\left|\frac{\varepsilon^m f^{(m)}(\alpha)}{\Pi(m)}\right|,}
-which, if $f(\alpha)$ does not vanish, is likewise possible. We then determine $h$ (on the basis of \S\,32) from the equation
+which is likewise possible if $f(\alpha)$ does not vanish. Then we determine $h$ (using \S~32) from the equation
 \weq{16}{\frac{h^m f^{(m)}(\alpha)}{\Pi(m)}=-\delta f(\alpha),}
-whence, by (15),
+from which it follows by (15) that
 \[
- |h|<\varepsilon
+ |h|<\varepsilon.
 \]
-follows. From (12), when the value from (16) is substituted for $h^m$, we now get
+If in (12) we now put in the value of $h^m$ from (16), we get
 \[
 \begin{aligned}
  &f(\alpha+h)=(1-\delta)f(\alpha) \\
@@ -26,12 +26,12 @@ follows. From (12), when the value from (16) is substituted for $h^m$, we now ge
  +\frac{h^2}{(m+1)(m+2)}\frac{f^{(m+2)}(\alpha)}{f^{(m)}(\alpha)}\cdots\right),
 \end{aligned}
 \]
-and hence
+so
 \weq{17}{\begin{aligned}
  &|f(\alpha+h)|\leqq|f(\alpha)|(1-\delta) \\
- &\quad+\delta\biggl|f(\alpha)\biggr|\frac{hf^{(m+1)}(\alpha)}{(m+1)f^{(m)}(\alpha)}
- +\frac{h^2}{(m+1)(m+2)}\frac{f^{(m+2)}(\alpha)}{f^{(m)}(\alpha)}\cdots\biggr|.
+ &\quad+\delta\,|f(\alpha)|\,\biggl|\frac{hf^{(m+1)}(\alpha)}{(m+1)f^{(m)}(\alpha)}
+ +\frac{h^2}{(m+1)(m+2)}\frac{f^{(m+2)}(\alpha)}{f^{(m)}(\alpha)}\cdots\biggr|,
 \end{aligned}}
-By (13), therefore,
+and by (13)
 \weq{18}{|f(\alpha+h)|<|f(\alpha)| \qquad \text{q.\,e.\,d.}}
-Thus the proof of the fundamental theorem is completed.
+This completes the proof of the fundamental theorem.

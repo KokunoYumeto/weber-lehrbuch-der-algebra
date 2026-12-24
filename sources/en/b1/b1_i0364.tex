@@ -1,23 +1,18 @@
 % !PRINTED 339
 \weberpage{339}
 %<<CONT
-\gesperrt{$\alpha$, then one obtains a narrower interval $(\alpha', \beta')$
-with the same properties, if one}
+\gesperrt{$\alpha$, we get a narrower interval $(\alpha', \beta')$ with the same properties if the values}
 \weq{4}{
 \alpha' = \alpha - \frac{f(\alpha)(\beta - \alpha)}{f(\beta) - f(\alpha)}, \quad \beta' = \beta - \frac{f(\beta)}{f'(\beta)}
 }
-\gesperrt{sets.}
+\gesperrt{are used.}
 
-To prove these results of geometric intuition analytically,
-we assume that in the interval $f'(x)$ and
-$f''(x)$ are positive, hence $\alpha < \beta$, and
+To prove analytically what the geometry shows us, let us assume that $f'(x)$ and $f''(x)$ are positive in the interval, so that $\alpha < \beta$ and
 \[
 f(\alpha) < 0, \quad f(\beta) > 0.
 \]
 
-We restrict ourselves to the consideration of this one
-case, since the three others are to be treated in exactly the same
-way.
+We restrict ourselves to this one case, since the other three are treated in exactly the same way.
 
 We form the function
 \[
@@ -28,19 +23,15 @@ and its first derivative
 \varphi'(x) = \frac{-(\beta - x)f'(x) + f(\beta) - f(x)}{(\beta - x)^2}.
 \]
 
-The numerator of this expression
+The numerator of this expression,
 \[
-\psi(x) = -(\beta - x)f'(x) + f(\beta) - f(x)
+\psi(x) = -(\beta - x)f'(x) + f(\beta) - f(x),
 \]
-vanishes for $x = \beta$, and its derivative is
+vanishes at $x = \beta$, and its derivative,
 \[
 \psi'(x) = -(\beta - x)f''(x),
 \]
-hence negative in the interval. From this it follows that $\psi(x)$ decreases
-in the interval as $x$ increases, and therefore, because it vanishes for the
-greatest value $x = \beta$, remains positive. Consequently
-$\varphi'(x)$ is also positive, and $\varphi(x)$ increases steadily in the interval
-as $x$ increases. We accordingly have
+is therefore negative in the interval. It follows that $\psi(x)$ decreases as $x$ increases in the interval and therefore remains positive, since it vanishes at the greatest value $x = \beta$. Thus $\varphi'(x)$ is positive too, and $\varphi(x)$ increases steadily as $x$ increases in the interval. We therefore have
 \weq{5}{
 \begin{gathered}
 \frac{f(\beta) - f(\alpha)}{\beta - \alpha} < \frac{f(\beta) - f(x)}{\beta - x} < f'(\beta) \\
@@ -56,7 +47,7 @@ then
 \weq{6}{
 \beta' - \alpha' = f(\beta)\left\{\frac{\beta - \alpha}{f(\beta) - f(\alpha)} - \frac{1}{f'(\beta)}\right\},
 }
-and from (5) it follows that this difference is positive, hence
+and by (5) this difference is positive, so
 \[
 \alpha < \alpha' < \beta' < \beta.
 \]

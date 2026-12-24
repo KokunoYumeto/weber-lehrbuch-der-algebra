@@ -1,42 +1,28 @@
 % !PRINTED 417
 \weberpage{417}
 %<<CONT
-a formula which can easily be generalised by complete induction as follows.
+a formula that is easily generalized by complete induction as follows.
 
-If one denotes by $\mu_1$ all the numbers that arise from $n$ when one divides
-$n$ by an even number of distinct prime divisors of $n$ ($n$ itself included),
-and by $\mu_2$ the numbers that arise from $n$ when one divides $n$ by an odd
-number of such prime divisors, then
+Let $\mu_1$ denote all the numbers that arise from $n$ when we divide $n$ by an even number of distinct prime divisors of $n$ ($n$ itself included), and $\mu_2$ the numbers that arise from $n$ when we divide $n$ by an odd number of such prime divisors. Then
 \weq{10}{X_n = \dfrac{\prod\limits_{\mu_1}(x^{\mu_1} - 1)}{\prod\limits_{\mu_2}(x^{\mu_2} - 1)}.}
 
-The proof results from (9) for $npp'$, if one assumes that the correctness has
-already been proved for $n$.
+The proof follows from (9) for $npp'$ if we assume the formula is already known to be correct for $n$.
 
-If $r$ denotes each of the primitive $n$th roots of unity, then for \gesperrt{odd} $n$
-the $-r$ are the primitive $2n$th roots of unity (\S\,132, I, II).
-Accordingly, for odd $n$,
+If $r$ denotes each of the primitive $n^{\text{th}}$ roots of unity, then for \gesperrt{odd} $n$ the $-r$ are the primitive $2n^{\text{th}}$ roots of unity (\S~132, I, II). Thus for odd $n$ we have
 \weq{11}{X_{2n}(x) = X_n(-x).}
 
-If $n$ is a power of $2$, then by (8):
+If $n$ is a power of $2$, then by (8) we have:
 \weq{12}{X_n = \dfrac{x^n - 1}{x^{\frac{n}{2}} - 1} = x^{\frac{n}{2}} + 1.}
 
-If we set $x = 1$ in formula (8), then $X_n$ takes the value $p$ if $n$ is a
-power of $p$. On the other hand, formula (9) yields, when $n > 1$, the value
-$1$ for $X_{npp'}$ (for $n = 1$ the numerator and denominator on the
-right-hand side would be $= 0$).
+If we set $x = 1$ in formula (8), $X_n$ takes the value $p$ when $n$ is a power of $p$. Formula (9), on the other hand, gives the value $1$ for $X_{npp'}$ when $n > 1$ (for $n = 1$ both numerator and denominator on the right would be $= 0$).
 
-We thus obtain the theorem:
+So we have the theorem:
 
-V. \gesperrt{The function $X_n$ takes for $x = 1$ the value $p$ if $n$ is a
-power of the prime $p$, and the value $1$ if $n$ has more than one prime as
-divisor}.
+V. \gesperrt{The function $X_n$ takes the value $p$ at $x = 1$ when $n$ is a power of the prime $p$, and the value $1$ when $n$ has more than one prime divisor}.
 
 \weberpar{134}{Irreducibility.}
 
-The functions $X_n$, which are defined in the preceding section, have the
-property of \gesperrt{irreducibility}, which is very important for their
-deeper study and all applications, i.\,e.
+The functions $X_n$, defined in the preceding section, have the property of \gesperrt{irreducibility}, which is very important for a deeper study of them and for all applications; that is:
 
-\gesperrt{It is not possible to decompose a function $X_n$ of $x$ into factors of lower
-degree which themselves}
+\gesperrt{It is not possible to decompose a function $X_n$ of $x$ into factors of lower degree that are themselves}
 %CONT>>

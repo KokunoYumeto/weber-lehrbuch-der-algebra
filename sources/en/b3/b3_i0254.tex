@@ -1,48 +1,28 @@
 % !PRINTED 233
 \weberpage{233}
 %<<CONT
-of which the first is linear and the other is of the $n$th order, can be
-determined in such a way that
+the first linear, the other of the $n$th order, can be chosen so that
 \weq{7}{\begin{pmatrix} \alpha', & \beta' \\ \gamma', & \delta' \end{pmatrix}\begin{pmatrix} a, & 0 \\ c, & \partial \end{pmatrix} = \begin{pmatrix} 1, & 0 \\ 0, & n \end{pmatrix}\begin{pmatrix} \alpha, & \beta \\ \gamma, & \delta \end{pmatrix}.}
 
-For if we write the relation (7) thus:
+For if we write relation (7) as
 \[
 \begin{pmatrix} \delta', & -\beta' \\ -\gamma', & \alpha' \end{pmatrix}\begin{pmatrix} 1, & 0 \\ 0, & n \end{pmatrix} = \begin{pmatrix} a, & 0 \\ c, & \partial \end{pmatrix}\begin{pmatrix} \delta, & -\beta \\ -\gamma, & \alpha \end{pmatrix},
 \]
-then one derives from it simply:
+we derive from it at once
 \weq{8}{\begin{aligned}
 \delta' &= a\delta, & \gamma' &= \partial\gamma - c\delta,\\
 \partial\beta' &= \beta, & n\alpha' &= \partial\alpha - c\beta, & a\alpha' &= \alpha - c\beta'.
 \end{aligned}}
 
-By this $\partial$ is first of all determined as the \gesperrt{greatest common
-divisor} of $\beta$ and $n$, or [because of (4)] of $\mu'$ and $n$. For if
-$\partial$ were not the greatest common divisor of $n=\partial a$ and
-$\beta=\partial\beta'$, then $a$ and $\beta'$ would have to have a common
-divisor, and consequently so would $\beta$ and $\alpha=\alpha a'+c\beta$, which
-cannot be. At the same time $a=n/\partial$ is thereby determined, and $c$ must
-satisfy the congruence
-\weq{9}{\partial\alpha - c\beta \equiv 0 \pmod{n}}
-by which, however, $c$ is determined not absolutely, but only to the modulus
-$a$. One can therefore attach to $c$ the further condition, e.\,g., that it
-shall be divisible by some power of 2, or, if $a$ is not divisible by 3, by
-some power of 3, as we shall sometimes do later.
+This first determines $\partial$ as the \gesperrt{greatest common divisor} of $\beta$ and $n$, or [by (4)] of $\mu'$ and $n$. For if $\partial$ were not the greatest common divisor of $n=\partial a$ and $\beta=\partial\beta'$, then $a$ and $\beta'$ would have a common divisor, and so would $\beta$ and $\alpha=a\alpha'+c\beta'$, which is impossible. This also determines $a=n/\partial$, and $c$ must satisfy the congruence
+\weq{9}{\partial\alpha - c\beta \equiv 0 \pmod{n}.}
+This, however, determines $c$ not absolutely but only modulo $a$. So we can require in addition, for example, that $c$ be divisible by any power of 2, or, if $a$ is not divisible by 3, by any power of 3, as we shall sometimes do later.
 
-The three numbers $a$, $\partial$, $c$ can have no common divisor,
-for such a one would [by (8)] also be a divisor of $\alpha$ and $\beta$, which
-is impossible. If we therefore denote the greatest common divisor of $a$
-and $\partial$ by $e$, then $c$ must be \gesperrt{relatively prime to} $e$.
+The three numbers $a$, $\partial$, $c$ can have no common divisor, since any such divisor would [by (8)] also divide $\alpha$ and $\beta$, which is impossible. If, then, we denote the greatest common divisor of $a$ and $\partial$ by $e$, $c$ must be \gesperrt{relatively prime to} $e$.
 
-The numbers $a$, $\partial$, $c$, the last modulo $a$, are, on account of (4)
-and (8), completely determined by the two numbers $\mu$, $\mu'$, and do not
-change when $\mu$, $\mu'$ are multiplied by a common factor coprime to $n$,
-i.\,e. are replaced by another pair of the same \gesperrt{row}.
-If one decomposes $n$ in any way into two factors $a$, $\partial$, then for
-$c$ one can still take
+The numbers $a$, $\partial$, $c$, the last taken modulo $a$, are completely determined by the two numbers $\mu$, $\mu'$ by (4) and (8), and they do not change if $\mu$, $\mu'$ are multiplied by a common factor relatively prime to $n$, that is, if they are replaced by another pair in the same \gesperrt{row}. If we decompose $n$ in any way into two factors $a$, $\partial$, there are still
 \[
 \frac{a}{e}\varphi(e)
 \]
-values distinct with respect to the modulus $a$ and coprime to $e$. Each
-of these assumptions leads to a pair of numbers $\mu$, $\mu'$ through the
-congruences
+distinct values modulo $a$, relatively prime to $e$, that we can take for $c$. Each of these choices leads to a pair of numbers $\mu$, $\mu'$ by the congruences
 %CONT>>

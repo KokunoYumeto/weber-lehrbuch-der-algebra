@@ -1,12 +1,11 @@
 % !PRINTED 575
 \weberpage{575}
-
 %<<CONT
-satisfy. This equation has only real roots if $f$ is even, because then $\tfrac{1}{2}(n - 1)$ is a multiple of $e$, and consequently $r$ and $r^{-1}$ occur in the same period. But if $f$ is odd, all the roots are imaginary.
+with integer coefficients. This equation has only real roots if $f$ is even, since $\tfrac{1}{2}(n - 1)$ is then a multiple of $e$, so that $r$ and $r^{-1}$ occur in the same period. But if $f$ is odd, all the roots are nonreal.
 
-It is now of the highest interest to investigate this equation of degree $e$ for individual particular values of $e$, without any special assumption about the prime $n$ beyond the requirement that $n - 1$ shall be divisible by $e$.
+It is now of the greatest interest to study this equation of the $e^{\text{th}}$ degree for some particular values of $e$, making no special assumption about the prime $n$ except that $n - 1$ is to be divisible by $e$.
 
-We consider the first special cases, and assume to begin with $e = 2$, which is admissible for every odd prime $n$; here $\eta, \eta_1$ are thus the two periods of $\tfrac{1}{2}(n - 1)$ terms, which we now wish to denote by $A, B$, so that
+We consider the first special cases, taking $e = 2$ to begin with, as we may for any odd prime $n$. Here $\eta, \eta_1$ are therefore the two periods of $\tfrac{1}{2}(n - 1)$ terms, which we will now denote by $A, B$, so that
 \[
 \begin{aligned}
 A &= r + r_2 + r_4 + \cdots + r_{n-3}\\
@@ -14,26 +13,21 @@ B &= r_1 + r_3 + r_5 + \cdots + r_{n-2}.
 \end{aligned}
 \]
 
-The $r, r_2, r_4 \ldots$ have the exponents $g^0, g^2 \ldots g^{n-3}$, i.\,e. the exponents of $g$ are even numbers. The exponents of $r$ are therefore the \gesperrt{quadratic residues} of $n$ (\S\,138). Likewise the exponents of $r$ in the sum $B$ are the non-residues. If, then, we denote the residues by $a$ and the non-residues by $b$, we have
+The $r, r_2, r_4 \ldots$ have exponents $g^0, g^2 \ldots g^{n-3}$, that is, the exponents of $g$ are even numbers. So the exponents of $r$ are the \gesperrt{quadratic residues} modulo $n$ (\S~138). Likewise the exponents of $r$ in the sum $B$ are the nonresidues. If we denote the residues by $a$ and the nonresidues by $b$, then
 \weq{1}{A = \sum r^a, \quad B = \sum r^b,}
-and $(-1, r) = A - B$. These expressions $A, B$, are called the \gesperrt{Gauss sums}.
+and we have $(-1, r) = A - B$. These expressions $A, B$ are called the \gesperrt{Gauss sums}.
 
-If in the formula \S\,169, (10) we make the assumption
+If we make the assumption
 \[
-e = 2, \quad \mu = f = \frac{n-1}{2}, \quad \lambda = 1, \quad \alpha = -1,
+e = 2, \quad \mu = f = \frac{n-1}{2}, \quad \lambda = 1, \quad \alpha = -1
 \]
-there results
+in formula (10) of \S~169, we get
 \weq{2}{A - B = \pm \sqrt{(-1)^{\frac{n-1}{2}}\, n},}
 while on the other hand
 \[
 A + B = -1,
 \]
-hence
+and hence
 \weq{3}{2A = -1 \pm \sqrt{(-1)^{\frac{n-1}{2}}\, n}, \quad 2B = -1 \mp \sqrt{(-1)^{\frac{n-1}{2}}\, n}.}
 
-The sign that is to be given to the root depends on the choice of $r$. But once $r$ has been fixed upon, the sign is completely determined. Its ascertainment presents peculiar difficulties, which gave occasion to a separate memoir by \gesperrt{Gauss}\footnote{Summatio quarundam serierum singularium. \gesperrt{Gauss} Werke, vol.~II. In another way, by application of the higher analysis, the sign has been determined by \gesperrt{Dirichlet}, \gesperrt{Cauchy}, \gesperrt{Kronecker}. The path that
-\gesperrt{Gauss} takes, which we follow in the text, uses only algebraic
-means. \gesperrt{Kronecker} has given in Liouville's Journal Ser.\,2, vol.~1 a
-way of determining the sign which, with the use of a
-remark of \gesperrt{Dedekind} (Schlömilch's Ztschr. vol.~15, Literaturzeitung
-p.~21), likewise becomes a purely algebraic one.}.
+The sign we have to give the root depends on the choice of $r$. Once $r$ is fixed, however, the sign is completely determined. Finding it presents difficulties of its own, which led \gesperrt{Gauss} to devote a separate paper to it\footnote{Summatio quarundam serierum singularium. \gesperrt{Gauss} Werke, vol.~II. The sign was determined in another way, using higher analysis, by \gesperrt{Dirichlet}, \gesperrt{Cauchy}, and \gesperrt{Kronecker}. The path that \gesperrt{Gauss} takes, and that we follow in the text, uses only algebraic means. In Liouville's Journal Ser. 2, vol.~1, \gesperrt{Kronecker} gave a path to determining the sign that also becomes purely algebraic when we use an observation by \gesperrt{Dedekind} (Schlömilch's Ztschr. vol.~15, Literaturzeitung p.~21).}.

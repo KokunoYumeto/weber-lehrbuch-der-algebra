@@ -1,46 +1,31 @@
 % !PRINTED 474
 \weberpage{474}
-
 %<<CONT
 \[
 \pi_a = \begin{pmatrix} 0, & 1 & \ldots & m-1 \\ a_0, & a_1 & \ldots & a_{m-1} \end{pmatrix}, \quad
 \pi_b = \begin{pmatrix} 0, & 1 & \ldots & m-1 \\ b_0, & b_1 & \ldots & b_{m-1} \end{pmatrix}
 \]
-are any two permutations, then by (6) we can also write the second
-thus:
+are any two permutations, by (6) we can also write the second like this:
 \[
-\pi_b = \begin{pmatrix} a_0, & a_1 & \ldots & a_{m-1} \\ b_{a_0}, & b_{a_1} & \ldots & b_{a_{m-1}} \end{pmatrix},
+\pi_b = \begin{pmatrix} a_0, & a_1 & \ldots & a_{m-1} \\ b_{a_0}, & b_{a_1} & \ldots & b_{a_{m-1}} \end{pmatrix}.
 \]
-and if we therefore carry out both one after the other, first $\pi_a$,
-then $\pi_b$, there arises a third permutation, which we call composed (compounded) of $\pi_a$ and $\pi_b$, and which we represent as the
-symbolic product of $\pi_a$ and $\pi_b$:
+If we now carry out both in succession, first $\pi_a$ and then $\pi_b$, we get a third permutation, which we call the composition of $\pi_a$ and $\pi_b$ and write as the symbolic product of $\pi_a$ and $\pi_b$:
 \weq{7}{\pi_a \pi_b = \begin{pmatrix} 0, & 1 & \ldots & m-1 \\ b_{a_0}, & b_{a_1} & \ldots & b_{a_{m-1}} \end{pmatrix}.}
 
-In this composition the factors usually cannot be interchanged,
-since $\pi_a \pi_b$ does not in general agree with
-$\pi_b \pi_a$. But the associative principle holds, which is expressed in the symbolic equation
+In this composition we cannot as a rule interchange the factors, since $\pi_a \pi_b$ does not in general agree with $\pi_b \pi_a$. But the associative principle holds, as the symbolic equation
 \weq{8}{(\pi_a \pi_b)\pi_c = \pi_a(\pi_b \pi_c) = \pi_a \pi_b \pi_c.}
-One convinces oneself of this by the following simple
-consideration.
+expresses. The following simple argument makes this clear.
 
-If an index $p$ is changed by $\pi_a$ into $q$, this by $\pi_b$ into $r$, and $r$ by $\pi_c$ into $s$, then $p$ passes by
-$\pi_a \pi_b$ into $r$, and $q$ by $\pi_b \pi_c$ into $s$; hence
-$p$ is changed into $s$ both by $(\pi_a \pi_b)\pi_c$ and by
-$\pi_a(\pi_b \pi_c)$. But formula (8) says nothing else.
+If an index $p$ is changed into $q$ by $\pi_a$, that in turn into $r$ by $\pi_b$, and $r$ into $s$ by $\pi_c$, then $\pi_a \pi_b$ takes $p$ to $r$, and $\pi_b \pi_c$ takes $q$ to $s$. Hence $p$ is taken to $s$ by both $(\pi_a \pi_b)\pi_c$ and $\pi_a(\pi_b \pi_c)$. Formula (8) says nothing more than this.
 
-To every permutation $\pi_a$ there is a definite
-\gesperrt{opposite} (inverse) permutation, which consists in this,
-that the change produced by $\pi_a$ is undone again, and which
-therefore, composed with $\pi_a$, produces the identical
-permutation. We denote this permutation by
-$\pi_a^{-1}$, and we have, if $\pi_a$ has the expression (5),
+For every permutation $\pi_a$ there is a definite \gesperrt{opposite} (inverse) permutation, which undoes the change brought about by $\pi_a$ and thus produces the identity permutation when composed with $\pi_a$. We denote this permutation by $\pi_a^{-1}$, and if $\pi_a$ has the expression (5), we have
 \weq{9}{\pi_a^{-1} = \begin{pmatrix} a_0, & a_1 & \ldots & a_{m-1} \\ 0, & 1 & \ldots & m-1 \end{pmatrix}.}
 
-For by the rule of composition in (7) we have
+For according to the rule of composition in (7),
 \[
 \pi_a \pi_a^{-1} = \begin{pmatrix} 0, & 1 & \ldots & m-1 \\ 0, & 1 & \ldots & m-1 \end{pmatrix}.
 \]
-But in the same way we also have
+Likewise,
 \[
 \pi_a^{-1}\pi_a = \begin{pmatrix} a_0, & a_1 & \ldots & a_{m-1} \\ a_0, & a_1 & \ldots & a_{m-1} \end{pmatrix},
 \]

@@ -1,30 +1,30 @@
 % !PRINTED 394
 \weberpage{394}
-For let us put
+For let us set
 \[
 \begin{aligned}
 N(\omega) &= a + 2^k b,\\
 \omega_1 &= \omega (1 + 2^{k-1} x),
 \end{aligned}
 \]
-where $x$ is rational. Then $2k - 2 > k$, and consequently
+with $x$ rational. Then $2k - 2 > k$, and consequently
 \[
 \begin{aligned}
 N(\omega_1) &\equiv (a + 2^k b)(1 + 2^k x) \pmod{2^{k+1}};\\
-&\equiv a + 2^k (b + a x);
+&\equiv a + 2^k (b + a x).
 \end{aligned}
 \]
-if therefore
+So if
 \[
 a x + b \equiv 0 \pmod{2},
 \]
-then
+we have
 \[
 N(\omega_1) \equiv a \pmod{2^{k+1}}.
 \]
-From all this there now results the following theorem:
+From all this we get the following theorem:
 
-8. \gesperrt{If a number $r$ in $Z$ is a quadratic residue of every odd prime dividing $D$, and if moreover, for even $D$,}
+8. \gesperrt{If a number $r$ in $Z$ is a quadratic residue modulo every odd prime that divides $D$, and if, in addition, when $D$ is even,}
 \[
 \begin{aligned}
 & \text{a)} \left\{
@@ -34,21 +34,21 @@ r \equiv +1, -1 \pmod{8} & \text{\dito}\quad \dfrac{D}{4} \equiv 2 \pmod{8},\\[4
 r \equiv 1, 3 \pmod{8} & \text{\dito}\quad \dfrac{D}{4} \equiv 6 \pmod{8},
 \end{array}
 \right. \\[6pt]
-& \text{b)}\ r \equiv +1, -5 \pmod{4} \qquad \text{\dito}\quad \dfrac{D}{4} \equiv 3, 4, 7 \pmod{8},
+& \text{b)}\ r \equiv +1, +5 \pmod{8} \qquad \text{\dito}\quad \dfrac{D}{4} \equiv 3, 4, 7 \pmod{8},
 \end{aligned}
 \]
-\gesperrt{then $r$ is a norm residue of any arbitrary modulus $m$ coprime to $r$.}
+\gesperrt{then $r$ is a norm residue for any modulus $m$ relatively prime to $r$.}
 
 These numbers $r$ form a group $R$, which we call the \gesperrt{group of absolute norm residues}.
 
-If $b$ is a fixed quadratic non-residue of the odd prime $p$, and $z$ a number in $Z$, then either $z$ or $b^{-1} z$ is contained in the group of norm residues. So if $P$ is the group of norm residues of $p^k$, then
+If $b$ is a fixed quadratic nonresidue modulo the odd prime $p$, and $z$ is a number in $Z$, then either $z$ or $b^{-1} z$ belongs to the group of norm residues. Thus if $P$ is the group of norm residues of $p^k$, we have
 \[
 \begin{aligned}
 (Z, P) &= 1, \quad \text{when } p \text{ does not divide } D,\\
-(Z, P) &= 2, \quad \text{when } p \text{ divides } D,
+(Z, P) &= 2, \quad \text{when } p \text{ divides } D;
 \end{aligned}
 \]
-further, if $L$ is the group of norm residues of $2^k$:
+further, if $L$ is the group of norm residues of $2^k$, we have:
 \[
 \begin{aligned}
 (Z, L) &= 1, & D &\equiv 1 \pmod{4},\\
@@ -57,4 +57,4 @@ further, if $L$ is the group of norm residues of $2^k$:
 (Z, L) &= 4, & D &\equiv 0 \pmod{32}\footnotemark{}.
 \end{aligned}
 \]
-\footnotetext{There is no need to fear that the symbol $(Z, P)$ for the index of a divisor of a group, explained in \S\,99 and in Vol.~II, \S\,21, will be confused with the extended \gesperrt{Legendre-Jacobi} symbol similarly denoted in \S\,85.}
+\footnotetext{There is no danger of confusing the symbol $(Z, P)$ for the index of a divisor of a group, explained in \S~98 and in Vol. II, \S~2, with the similarly written extended \gesperrt{Legendre–Jacobi} symbol of \S~85.}

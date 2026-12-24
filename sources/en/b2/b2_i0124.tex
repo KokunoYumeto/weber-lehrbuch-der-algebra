@@ -1,13 +1,13 @@
 % !PRINTED 103
 \weberpage{103}
 %<<CONT
-by \S\,22 one obtains for the indices of the numbers in $\mathfrak{A}$ the two congruences:
+\S~22 gives us the two congruences for the indices of the numbers in $\mathfrak{A}$:
 \weq{3}{\begin{aligned}
 e_{1,1}\alpha_1 + e_{1,2}\alpha_2 + \cdots + e_{1,\mu}\alpha_\mu &\equiv 0\\
 e_{2,1}\alpha_1 + e_{2,2}\alpha_2 + \cdots + e_{2,\mu}\alpha_\mu &\equiv 0
 \end{aligned} \pmod{2}.}
 
-To determine the number of possible groups $\mathfrak{A}$, one should bear in mind that the relations (3) can be replaced, without changing their content, by two mutually independent linear combinations. Accordingly one may take one of the pairs of numbers in the matrix (2), e.\,g. $e_{1,1}, e_{2,1} = 1, 0$, and thus put in place of (2):
+To find the number of possible groups $\mathfrak{A}$, bear in mind that we can replace relations (3) by two independent linear combinations without changing what they say. We can therefore choose one of the pairs of numbers in matrix (2), for example, by taking $e_{1,1}, e_{2,1} = 1, 0$, and so write (2) as:
 \[
 \begin{array}{cccc}
 1, & e_{1,2}, & \ldots & e_{1,\mu}\\
@@ -15,20 +15,20 @@ To determine the number of possible groups $\mathfrak{A}$, one should bear in mi
 \end{array}
 \]
 
-Now for the $e_{2,2} \ldots e_{2,\mu}$ one can put any combination of the numbers 0, 1, with the exception of the one in which all the $e_{2,h} = 0$. For every $e_{2,h} = 0$ the corresponding $e_{1,h}$ must be $= 1$, while to an $e_{2,h} = 1$ there may correspond an $e_{1,h} = 0$ or $= 1$. The number of combinations arising in this way is:
+Now we can take any combination of the numbers 0, 1 for the $e_{2,2} \ldots e_{2,\mu}$ except the one in which all $e_{2,h} = 0$. Each $e_{2,h} = 0$ must be matched by $e_{1,h} = 1$, whereas $e_{2,h} = 1$ can be matched by $e_{1,h} = 0$ or $= 1$. The number of combinations formed in this way is:
 \[
 1 + (\mu - 1)2 + \frac{(\mu - 1)(\mu - 2)}{1.2} 2^2 + \cdots + 2^{\mu - 1} - 1 = 3^{\mu - 1} - 1.
 \]
 
-But now the second of the equations (3) can, without changing its meaning, also be added to the first, so that every two of the combinations obtained yield the same group. There thus remain
+But we can still add the second of equations (3) to the first without changing its meaning, so the combinations we have found give the same group in pairs. This leaves
 \weq{4}{\frac{3^{\mu - 1} - 1}{2}}
-distinct combinations of the $e_{h,k}$, which also, as is easily seen, lead to distinct groups $\mathfrak{A}$. For suppose that the one time one has taken $e_{1,2}, e_{2,2} = 1, 0$, the other time $= 0, 1$; then $\alpha_1 = 0, \alpha_2 = 1, \alpha_3 = 0, \ldots \alpha_\mu = 0$ satisfies the first assumption, but does not satisfy the second.
+distinct combinations of the $e_{k,h}$, which also, as is easy to see, lead to distinct groups $\mathfrak{A}$. For suppose that in one case we took $e_{1,2}, e_{2,2} = 1, 0$, and in the other $= 0, 1$. Then $\alpha_1 = 1, \alpha_2 = 1, \alpha_3 = 0, \ldots \alpha_\mu = 0$ satisfies the first choice, but not the second.
 
-The number that we have just determined is exhaustive only when $m$ is not divisible by 8, because it is thereby assumed that we never have $e_{1,h}, e_{2,h} = 0, 0$. But if $m$ is divisible by 8, then this combination of values can occur in one pair, and we must therefore still add the cases which, through
+The number we have just found covers all cases only if $m$ is not divisible by 8, since we assumed that $e_{1,h}, e_{2,h} = 0, 0$ never occurs. But if $m$ is divisible by 8, one pair can take these values, so we must add the cases indicated by
 \[
 \begin{array}{ccccc}
 1 & 0 & e_{1,3} & \ldots & e_{1,\mu}\\
-0 & 0 & e_{2,3} & \ldots & e_{2,\mu}
+0 & 0 & e_{2,3} & \ldots & e_{2,\mu},
 \end{array}
 \]
 %CONT>>

@@ -1,39 +1,40 @@
 % !PRINTED 373
 \weberpage{373}
 %<<CONT
-one first expresses $x_1$ in terms of $x_3$ and substitutes this into the expression of $x$ in terms of $x_1$.
+first expressing $x_1$ in terms of $x_3$ and substituting this into the expression for $x$ in terms of $x_1$.
 
-By (8), a composite equivalence is a \gesperrt{proper} or an \gesperrt{improper} one, according as an even or an odd number of improper ones is found among the components.
+By (8), a composite equivalence is \gesperrt{proper} or \gesperrt{improper} depending on whether the number of improper ones among its components is even or odd.
 
-If one composes the two substitutions
+If we compose the two substitutions
 \weq{12}{\begin{pmatrix}\alpha, & \beta\\ \gamma, & \delta\end{pmatrix}, \quad
-\begin{pmatrix}\varepsilon\delta, & -\varepsilon\beta\\ -\varepsilon\gamma, & \varepsilon\alpha\end{pmatrix}}
-then one obtains, no matter which of the two one puts in the first place,
+\begin{pmatrix}\varepsilon\delta, & -\varepsilon\beta\\ -\varepsilon\gamma, & \varepsilon\alpha\end{pmatrix},}
+then, whichever of the two we put first, we get
 \weq{13}{\begin{pmatrix}1, & 0\\ 0, & 1\end{pmatrix}.}
 
-This substitution has, by (1), the same meaning as $y = x$; it changes nothing, and is called the \gesperrt{identical substitution}, and indeed is also denoted briefly by (1). Accordingly one calls the two substitutions (12) \gesperrt{reciprocal} to one another, and denotes them by
+By (1), this substitution amounts to $y = x$; it changes nothing and is called the \gesperrt{identity substitution}, and may also be denoted briefly by (1). We therefore call the two substitutions (12) \gesperrt{inverses} of each other and denote them by
 \[
 S, \; S^{-1},
 \]
-or one sets
+or write
 \weq{14}{\begin{pmatrix}\varepsilon\delta, & -\varepsilon\beta\\ -\varepsilon\gamma, & \varepsilon\alpha\end{pmatrix} = \begin{pmatrix}\alpha, & \beta\\ \gamma, & \delta\end{pmatrix}^{-1}.}
 
-Under composition with the identical substitution (13) every other substitution remains unchanged.
+Composition with the identity substitution (13) leaves every other substitution unchanged.
 
-From this we very simply derive the proof of the theorem:
+From this we can prove the following theorem very simply:
 
-V. \gesperrt{All rational numbers are equivalent to one another, and indeed both properly and improperly.}
+V. \gesperrt{All rational numbers are equivalent to one another, both properly and improperly.}
 
-For if $m:n$ and $m':n'$ are two rational fractions, and $m$ and $n$, as well as $m'$ and $n'$, are without common divisor, then, if $\varepsilon, \varepsilon'$ are $\pm 1$ at pleasure, we can determine the numbers $\mu, \nu$ and $\mu', \nu'$ according to \S\,118 so that
+For suppose $m:n$ and $m':n'$ are two rational fractions, with no common divisor between $m$ and $n$ or between $m'$ and $n'$. By \S~118, if we choose $\varepsilon, \varepsilon'$ to be $\pm 1$ as we please, we can determine the numbers $\mu, \nu$ and $\mu', \nu'$ so that
 \[
-m\nu - n\mu = \varepsilon, \qquad m'\nu' - n'\mu' = \varepsilon'
+m\nu - n\mu = \varepsilon, \qquad m'\nu' - n'\mu' = \varepsilon',
 \]
-holds, and so that therefore
+and thus
 \[
 M = \begin{pmatrix}m, & \mu\\ n, & \nu\end{pmatrix}, \quad M' = \begin{pmatrix}m', & \mu'\\ n', & \nu'\end{pmatrix}
 \]
-are two linear substitutions. It is then also
+are two linear substitutions. Then
 \[
 M M'^{-1} = \begin{pmatrix}\alpha, & \beta\\ \gamma, & \delta\end{pmatrix}
 \]
+is also a linear substitution, and
 %CONT>>

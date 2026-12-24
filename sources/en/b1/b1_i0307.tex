@@ -1,29 +1,29 @@
 % !PRINTED 282
 \weberpage{282}
-\weberpar{91}{Determination of the Hermite form $H$.}
+\weberpar{91}{Determination of Hermite's form $H$.}
 
-To determine the \gesperrt{Hermite} form $H$ we can apply the methods that we became acquainted with in Chapter VI. In \S\,72 we derived the formula:
+To determine the \gesperrt{Hermite} form $H$, we can use the methods we learned in Chapter VI. In \S~72 we derived the formula:
 \weq{1}{y f_s = E_{0,s} f_0 + E_{1,s} f_1 + \cdots + E_{n-1,s} f_{n-1}.}
 
-Making use of the relations
+Using the relations
 \[ x f_0 = f_1 - a_1,\quad x f_1 = f_2 - a_2, \ldots x f_{n-1} = -a_n, \]
-it follows from this that
+we get from this
 \weq{2}{\begin{aligned}
-x y f^s &= E_{0,s} f_1 + E_{1,s} f_2 + \cdots + E_{n-2,s} f_{n-1}\\
+x y f_s &= E_{0,s} f_1 + E_{1,s} f_2 + \cdots + E_{n-2,s} f_{n-1}\\
 &\quad - a_1 E_{0,s} - a_2 E_{1,s} - \cdots - a_n E_{n-1,s}.
 \end{aligned}}
 
-We therefore determine a further series of functions $E_{-1,s}$ by the equation
+So we determine one more sequence of functions $E_{-1,s}$ by the equation
 \weq{3}{a_0 E_{-1,s} + a_1 E_{0,s} + a_2 E_{1,s} + \cdots + a_n E_{n-1,s} = 0}
-and then obtain from (1) and (2)
+and then get from (1) and (2)
 \weq{4}{\begin{aligned}
 (x-\alpha) y f_s &= (E_{-1,s} - \alpha E_{0,s}) f_0 + (E_{0,s} - \alpha E_{1,s}) f_1 + \cdots\\
 &\quad + (E_{n-2,s} - \alpha E_{n-1,s}) f_{n-1}.
 \end{aligned}}
 
-The function $E_{-1,s}$ can, however, by means of the relation [\S\,72. (7)]
+But the relation [\S~72 (7)]
 \[ a_0 t_{n+s} + a_1 t_{n+s-1} + \cdots + a_n t_s = 0 \]
-be expressed in entirely the same way as the remaining $E$, so that we obtain the following system of formulae [\S\,72, (9)]:
+lets us express the function $E_{-1,s}$ in just the same way as the other $E$, giving us the following system of formulas [\S~72, (9)]:
 \weq{5}{\begin{aligned}
 E_{-1,s} &= a_0 t_{n+s} + a_1 t_{n+s-1} + \cdots + a_s t_n\\
 &= -a_{s+1} t_{n-1} \cdots - a_n t_s\\

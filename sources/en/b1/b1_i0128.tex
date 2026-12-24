@@ -1,17 +1,16 @@
 % !PRINTED 103
 \weberpage{103}
+\noindent A function of the $n^{\text{th}}$ degree can be decomposed into $n$ linear factors.
 
-\noindent A function of the $n$th degree can be decomposed into $n$ linear factors.
+The quantities $\alpha,\beta\ldots\nu$ are then all the roots of $f(x)$, and so their number is $n$. But the same number may occur more than once among $\alpha,\beta\ldots\nu$. Then $f(x)$ would have fewer than $n$ roots, although the theorem that $f(x)$ can be decomposed into $n$ linear factors would still hold. To make the counts agree, the convention is that when $x-\alpha$ divides $f(x)$ more than once, we count $\alpha$ more than once among the roots, and so speak of simple roots, double roots, triple roots, and so on.
 
-The magnitudes $\alpha,\beta\ldots\nu$ are then all roots of $f(x)$, and their number is therefore $n$. It is, however, not excluded that the same number occurs more than once among $\alpha,\beta\ldots\nu$. Then $f(x)$ would have fewer than $n$ roots, while the theorem would still remain that $f(x)$ is decomposable into $n$ linear factors. To establish agreement, it has been agreed that, if $x-\alpha$ goes into $f(x)$ several times, $\alpha$ is to be counted several times among the roots, and hence that one speaks of simple, double, triple, etc. roots.
-
-By the concept of the derived functions [\S\,13, (2)], if $\alpha$ is an arbitrary magnitude,
+By the definition of derivatives [\S~13 (2)], if $\alpha$ is an arbitrary quantity, we have
 \weq{4}{\begin{aligned}
 f(x)&=f(\alpha)+(x-\alpha)f'(\alpha)+\frac{(x-\alpha)^2}{1\cdot2}f''(\alpha) \\
  &\quad+\frac{(x-\alpha)^3}{1\cdot2\cdot3}f'''(\alpha)+\cdots.
 \end{aligned}}
 
-If it is now again assumed that $f(\alpha)$ vanishes, then there results
+If we again assume that $f(\alpha)$ vanishes, we get
 \[
 f_1(x)=f'(\alpha)+\frac{x-\alpha}{1\cdot2}f''(\alpha)+\frac{(x-\alpha)^2}{1\cdot2\cdot3}f'''(\alpha)+\cdots,
 \]
@@ -20,9 +19,9 @@ and hence
 f_1(\alpha)=f'(\alpha).
 \]
 
-Thus $\alpha$ is a double root of $f(x)$ when $f'(\alpha)$ vanishes simultaneously with $f(\alpha)$. Formula (4) also shows that only under this assumption is $f(x)$ divisible by $(x-\alpha)^2$. This conclusion may be carried further and leads to the theorem:
+Thus $\alpha$ is a double root of $f(x)$ if $f(\alpha)$ and $f'(\alpha)$ vanish together. Formula (4) also shows that only under this assumption is $f(x)$ divisible by $(x-\alpha)^2$. This reasoning can be carried further, and leads to the theorem
 
-III. \gesperrt{The necessary and sufficient condition that $\alpha$ be an $m$-fold root of $f(x)$ is that $f(\alpha),f'(\alpha),f''(\alpha),\ldots f^{(m-1)}(\alpha)$ vanish, while $f^{(m)}(\alpha)$ does not vanish.}
+III. \gesperrt{The necessary and sufficient condition for $\alpha$ to be an $m$-fold root of $f(x)$ is that $f(\alpha),f'(\alpha),f''(\alpha),\ldots f^{(m-1)}(\alpha)$ vanish and $f^{(m)}(\alpha)$ does not vanish.}
 
 \weberpar{31}{Continuity of integral functions.}
 
@@ -31,4 +30,3 @@ If, as before,
 f(x)=a_0x^n+a_1x^{n-1}+\cdots+a_n
 \]
 is an integral function of $x$, we first prove the following theorem:
-

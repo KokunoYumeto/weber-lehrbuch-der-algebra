@@ -1,17 +1,16 @@
 % !PRINTED 79
 \weberpage{79}
+If the prime $q$ occurs only once in $m$ and $\mathfrak{A}$ is divisible by $Q$, then $\mathfrak{A}$ is not primary, to be sure, but the period $\eta$ nevertheless belongs to the group $\mathfrak{A}$.
 
-If the prime $q$ divides $m$ only once and $\mathfrak{A}$ is divisible by $Q$, then $\mathfrak{A}$ is indeed not primary; but the period $\eta$ nevertheless belongs to the group $\mathfrak{A}$.
-
-In this case, however, $\eta$ can be represented by roots of unity of lower degree. This representation may be found in the following way. All numbers of $Q$ are of the form $1 + hm'$, where $h$ runs through the sequence of numbers $0, 1, \dots q - 1$, with the exception of the single value for which
+In this case, however, $\eta$ can be expressed in terms of roots of unity of lower order. We can find this expression as follows. All numbers of $Q$ are of the form $1 + hm'$, where $h$ runs through the numbers $0, 1, \dots q - 1$, except for the single value for which
 \weq{18}{1 + hm' = kq}
-becomes divisible by $q$. If, then, under the assumption that $\mathfrak{A}$ is divisible by $Q$, we set
+becomes divisible by $q$. If, then, on the assumption that $\mathfrak{A}$ is divisible by $Q$, we set
 \[
 \mathfrak{A} = Q + Qa_1 + Qa_2 \dots,
 \]
-it follows that every number $a$ in $\mathfrak{A}$ is of the form:
+it follows that every number $a$ in $\mathfrak{A}$ is of the form
 \weq{19}{a = a'(1 + hm'),}
-where $a'$ runs through the sequence of numbers $1, a_1, a_2 \dots$. From this it is further to be concluded that the residues of the numbers $1, a', a'' \dots$ with respect to the modulus $m'$ form a group. If we now take the sum over all values $h = 0, 1, \dots q - 1$ and then remove again the one value determined by (18), it follows:
+where $a'$ runs through the numbers $1, a_1, a_2 \dots$. We can further conclude that the residues of the numbers $1, a_1, a_2 \dots$ modulo $m'$ form a group. If we now sum over all values $h = 0, 1, \dots q - 1$ and then take out the one value determined by (18), it follows that:
 \[
 \eta = \sum\limits^{a} r^a = \sum\limits^{a'} \sum\limits^{h} r^{a'(1 + hm')} - \sum\limits^{a'} r^{a'kq},
 \]
@@ -20,13 +19,13 @@ or, since $\sum\limits^{h} r^{a'm'h} = 0$:
 \eta = -\sum\limits^{a'} r^{a'kq}.
 \]
 
-Now $r^q$ is an $m'$th root of unity, and $\eta$ is therefore, apart from the sign, equal to a period formed from $m'$th roots of unity\footnote{Here the memoir of \gesperrt{Fuchs} is to be compared: Ueber die Perioden, welche aus den Wurzeln der Gleichung $\omega^n = 1$ gebildet sind, wenn $n$ eine zusammengesetzte Zahl ist. Crelle's Journal, vol.~61 (1863).}.
+Now $r^q$ is an $m'^{\text{th}}$ root of unity, so apart from its sign $\eta$ is equal to a period formed from $m'^{\text{th}}$ roots of unity\footnote{Compare the paper by \gesperrt{Fuchs}: Ueber die Perioden, welche aus den Wurzeln der Gleichung $\omega^n = 1$ gebildet sind, wenn $n$ eine zusammengesetzte Zahl ist. Crelle's Journal, vol.~61 (1863).}.
 
 \weberpar{21}{Cyclotomic fields with given group.}
 
-In the foregoing, then, it has emerged that every cyclotomic period
+What we have found, then, is that every cyclotomic period
 \[
-\eta = \sum\limits^{a} r^a,
+\eta = \sum\limits^{a} r^a
 \]
-in which $r$ is a primitive $m$th root of unity and $a$ runs through the numbers of a group $\mathfrak{A}$, when $\mathfrak{A}$ is a primary divisor of $\mathfrak{N}$
+in which $r$ is a primitive $m^{\text{th}}$ root of unity and $a$ runs through the numbers of a group $\mathfrak{A}$, provided that $\mathfrak{A}$ is a primary divisor of $\mathfrak{N}$,
 %CONT>>

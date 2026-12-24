@@ -1,42 +1,35 @@
 % !PRINTED 155
 \weberpage{155}
-
 $E(v)$ and $Z(v)$ are \gesperrt{odd functions} of the argument.
 
-From the addition theorem of the $\Theta$-function [\S\,43 (11)] there
-follows, by logarithmic differentiation:
-\weq{9}{Z(u+v)+Z(u-v) = 2\,Z(u) - \dfrac{2\,\varkappa^2\,\sn^2v\,\sn u\,\cn u\,\dn u}{1-\varkappa^2\,\sn^2u\,\sn^2v},}
+Logarithmic differentiation of the addition theorem for the $\Theta$-function [\S~43 (11)] gives:
+\weq{9}{Z(u+v)+Z(u-v) = 2\,Z(u) - \dfrac{2\,\varkappa^2\,\sn^2v\,\sn u\,\cn u\,\dn u}{1-\varkappa^2\,\sn^2u\,\sn^2v}.}
 \weq{10}{Z(u+v)-Z(u-v) = 2\,Z(v) - \dfrac{2\,\varkappa^2\,\sn^2u\,\sn v\,\cn v\,\dn v}{1-\varkappa^2\,\sn^2u\,\sn^2v}.}
 
-In these, $Z$ may also be replaced by $E$, and by addition there
-results [\S\,44 (16)]:
+In these formulas we can also replace $Z$ by $E$, and by adding them we get [\S~44 (16)]:
 \weq{11}{E(u)+E(v)-E(u+v) = \varkappa^2\,\sn u\,\sn v\,\sn(u+v).}
 
-From this one obtains the period properties of the function
-$E(u)$ by setting $v=\pm K$, $K+iK'$. But one arrives at them
-in the following way as well.
+This gives the periodicity properties of the function $E(u)$ if we put $v=\pm K$, $K+iK'$. But we can also get them as follows.
 
-From the first equation \S\,43 (3) it follows:
+From the first equation of \S~43 (3) we have:
 \[
 \dfrac{d\log H(v)}{dv} = Z(v+iK') + \dfrac{i\pi}{2K},
 \]
-and accordingly, from \S\,43 (6) and \S\,42 (11):
+and hence from \S~43 (6) and \S~42 (11):
 \weq{12}{\begin{aligned}
 Z(v+iK') &= Z(v)+\dfrac{\cn v\,\dn v}{\sn v}-\dfrac{i\pi}{2K},\\
-Z(v+K) &= Z(v)-\dfrac{\varkappa^2\,\sn v\,\cn v}{\dn v},
+Z(v+K) &= Z(v)-\dfrac{\varkappa^2\,\sn v\,\cn v}{\dn v}.
 \end{aligned}}
-and if in the first of these formulae one sets $v=K$:
+Setting $v=K$ in the first of these formulas gives:
 \weq{13}{Z(K+iK') = -\dfrac{i\pi}{2K}.}
 
-By twofold application of the formulae (12) [with regard
-to \S\,44 (18), (20)]:
+Applying formulas (12) twice [taking \S~44 (18), (20) into account] gives:
 \weq{14}{\begin{aligned}
 Z(v+2\,iK') &= Z(v)-\dfrac{i\pi}{K},\\
 Z(v+2K) &= Z(v).
 \end{aligned}}
 
-If one carries these equations over to the function $E(v)$, there
-follows:
+Transferring these equations to the function $E(v)$ gives:
 \weq{15}{\begin{aligned}
 E(v+iK') &= E(v)+\dfrac{\cn v\,\dn v}{\sn v}+\dfrac{i\,E\,K'}{K}-\dfrac{i\pi}{2K},\\
 E(v+K) &= E(v)+E-\dfrac{\varkappa^2\,\sn v\,\cn v}{\dn v}.

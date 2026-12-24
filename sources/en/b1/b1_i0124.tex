@@ -1,37 +1,37 @@
 % !PRINTED 99
 \weberpage{99}
 %<<CONT
-In the product of all these expressions each factor of the product (1) occurs twice with opposite sign; since the number of factors of (1) is $\frac{n(n-1)}{2}$, we obtain the equation
+In the product of all these expressions each factor of the product (1) occurs twice with opposite signs, so that, since the number of factors in (1) is $\frac{n(n-1)}{2}$, we get the equation
 \weq{5}{f'(\alpha_1)f'(\alpha_2)\ldots f'(\alpha_n)=(-1)^{\frac{n(n-1)}2}[\alpha_1,\alpha_2\ldots\alpha_n]^2.}
 
-But with the aid of the relations (4) we may also represent our product (1) as follows:
+But using relations (4), we can also write our product (1) as follows:
 \weq{6}{\begin{aligned}
  [\alpha_1,\alpha_2,\alpha_3\ldots\alpha_n]&=f'(\alpha_1)[\alpha_2,\alpha_3\ldots\alpha_n] \\
  &=-f'(\alpha_2)[\alpha_1,\alpha_3\ldots\alpha_n] \\
- &=+f'(\alpha_3)[\alpha_1,\alpha_2\ldots\alpha_n] \\
+ &=+f'(\alpha_3)[\alpha_1,\alpha_2,\alpha_4\ldots\alpha_n] \\
  &\cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot \\
  &=(-1)^{n-1}f'(\alpha_n)[\alpha_1,\alpha_2\ldots\alpha_{n-1}],
 \end{aligned}}
-where on the right-hand side each bracketed expression contains one element fewer than the bracketed expression on the left.
+where each of the expressions in brackets on the right has one element fewer than the expression in brackets on the left.
 
-Now pose the problem of determining an integral rational function of degree $(n-1)$, $\varphi(x)$, which, for the argument values $x=\alpha_1,\alpha_2 \ldots\alpha_n$, assumes in order the prescribed values $\varphi(\alpha_1),\varphi(\alpha_2)\ldots\varphi(\alpha_n)$.
+The problem, then, is now to find an integral rational function $\varphi(x)$ of the $(n-1)^{\text{th}}$ degree that takes, at the argument values $x=\alpha_1,\alpha_2\ldots\alpha_n$, the prescribed values $\varphi(\alpha_1),\varphi(\alpha_2)\ldots\varphi(\alpha_n)$ in that order.
 
-If one puts
+If we set
 \weq{7}{\varphi(x)=a_1x^{n-1}+a_2x^{n-2}+\cdots+a_{n-1}x+a_n,}
-then the $n$ unknown coefficients $a_1,a_2 \ldots a_n$ are to be determined from the linear equations
+the $n$ unknown coefficients $a_1,a_2\ldots a_n$ must be found from the linear equations
 \weq{8}{\begin{aligned}
 \varphi(\alpha_1)&=a_1\alpha_1^{n-1}+a_2\alpha_1^{n-2}+\cdots+a_{n-1}\alpha_1+a_n, \\
 \varphi(\alpha_2)&=a_1\alpha_2^{n-1}+a_2\alpha_2^{n-2}+\cdots+a_{n-1}\alpha_2+a_n, \\
 \cdot\ \cdot\ \cdot&\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot \\
 \varphi(\alpha_n)&=a_1\alpha_n^{n-1}+a_2\alpha_n^{n-2}+\cdots+a_{n-1}\alpha_n+a_n.
 \end{aligned}}
-The determinant of this system is precisely the quantity (2)
+But the determinant of this system is exactly the quantity (2),
 \[
 [\alpha_1,\alpha_2\ldots\alpha_n],
 \]
-and the problem is therefore always soluble by \S\,26 when this quantity is different from zero, that is, when no two of the $n$ quantities $\alpha_1,\alpha_2 \ldots\alpha_n$ are equal.
+and so by \S~26 the problem is always solvable if this quantity is nonzero, that is, if no two of the $n$ quantities $\alpha_1,\alpha_2\ldots\alpha_n$ are equal.
 
-Instead of solving the equations (8) by \S\,26 and substituting the expressions so found into (7), it is preferable, by \S\,24, II, to eliminate the homogeneous quantities
+But rather than solve equations (8) by \S~26 and substitute the resulting expressions into (7), it is better to use \S~24, II to eliminate the homogeneous quantities
 \[
 1,a_1,a_2\ldots a_n
 \]

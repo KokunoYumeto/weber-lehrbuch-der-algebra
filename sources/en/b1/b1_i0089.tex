@@ -1,24 +1,21 @@
 % !PRINTED 64
 \weberpage{64}
 \weberabschnitt{Second Chapter.}{Determinants.}
-
 \weberpar{18}{Permutations of $n$ elements.}
 
 We consider a system of $n$ distinct elements of any kind, for example the $n$ digits
 \[
- 1,2,3\ldots n,
+ 1,2,3\ldots n.
 \]
-whose complex, in this definite arrangement, we shall denote by $\mathfrak A$. The elements of $\mathfrak A$ can be arranged in different ways, for example
+We will denote their collection in this particular order by $\mathfrak A$. The elements of $\mathfrak A$ can be arranged in different ways, for example:
 \[
  2,1,3\ldots n.
 \]
 
-The passage from one arrangement to another is called a \gesperrt{permutation}.
+Passing from one arrangement to another is called a \gesperrt{permutation}.
 
-If we denote by $\Pi(n)$ the number of the different arrangements, which can depend only on the number $n$ of the elements, then first
-$\Pi(1)=1$, $\Pi(2)=2$.
-To determine the number in general, we think of an $n$th element as added to $n-1$ elements. In every arrangement of the $n-1$ elements the $n$th element can now be put in $n$ different places, namely before the first, between the first and the second, between the second and the third, and so on, finally after the $(n-1)$st; and all arrangements thus obtained are distinct. Hence
+Let $\Pi(n)$ denote the number of different arrangements, which can depend only on the number $n$ of elements. We have at once $\Pi(1)=1$, $\Pi(2)=2$, and to find the number in general we start with $n-1$ elements and imagine adding an $n$th. In each arrangement of the $n-1$ elements, the $n$th element can now be put in $n$ different places: before the first, between the first and second, between the second and third, and so on, ending after the $(n-1)$th. All the arrangements formed this way are distinct. It follows that
 \weq{1}{\Pi(n)=n\Pi(n-1),}
-from which, by complete induction,
-\weq{2}{\Pi(n)=1\cdot2\cdot3\ldots n}
+from which complete induction gives
+\weq{2}{\Pi(n)=1\cdot2\cdot3\ldots n,}
 %CONT>>

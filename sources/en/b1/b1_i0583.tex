@@ -1,29 +1,28 @@
 % !PRINTED 558
 \weberpage{558}
+II. \gesperrt{Every number in $R(r)$ that admits the substitution $(r, r_e)$, and thus every number in the field $R(\eta)$, can be expressed as a homogeneous linear function of the periods $\eta, \eta_1 \ldots \eta_{e-1}$}.
 
-II. \gesperrt{Every number in $R(r)$ which admits the substitution $(r, r_e)$, and hence also every number of the field $R(\eta)$, can be represented as a homogeneous linear function of the periods $\eta, \eta_1 \ldots \eta_{e-1}$}.
-
-For by I. we can put every number of $R(r)$ in one way into the form
+For by I we can put every number of $R(r)$ in the form
 \weq{13}{\varphi(r) = \sum a_h r_h}
-where the coefficients $a_h$ are rational numbers, and $h$ runs through a complete system of residues with respect to the modulus $n - 1$. But we have
+in one and only one way, with rational coefficients $a_h$ and with $h$ running through a complete system of residues modulo $n - 1$. But
 \[
 \varphi(r_e) = \sum a_h r_{h+e} = \sum a_{h-e} r_h,
 \]
-and therefore, if $\varphi(r) = \varphi(r_e)$ is to hold, we must have $a_{h-e} = a_h$ for every $h$; hence also $a_h = a_{h+e} = a_{h+2e} \ldots$ Accordingly (13) can be put into the form
+so if $\varphi(r) = \varphi(r_e)$ is to hold, then $a_{h-e} = a_h$ must hold for every $h$; hence also $a_h = a_{h+e} = a_{h+2e} \ldots$. We can therefore put (13) in the form
 \[
 \varphi(r) = \sum\limits_{0,\,e-1}^{h} a_h r_h + \sum\limits_{0,\,e-1}^{h} a_h r_{h+e} + \cdots + \sum\limits_{0,\,e-1}^{h} a_h r_{h+(f-1)e},
 \]
 or
 \weq{14}{\varphi(r) = a\eta + a_1\eta_1 + \cdots + a_{e-1}\eta_{e-1},}
-which was to be proved. It is further to be remarked here that, if $\varphi$ has integer coefficients, the coefficients of the $\eta_h$ also become integers.
+as we were to prove. We should also note that if $\varphi$ has integer coefficients, the coefficients of the $\eta_h$ are integers too.
 
-Since every number of the field $R(\eta)$ can be represented in one and only one way in the linear form (14), we call the system of quantities $\eta, \eta_1, \eta_2 \ldots \eta_{e-1}$ a \gesperrt{basis of the field $R(\eta)$}.
+Since every number in the field $R(\eta)$ can be expressed in the linear form (14) in one and only one way, we call the system of quantities $\eta, \eta_1, \eta_2 \ldots \eta_{e-1}$ a \gesperrt{basis of the field $R(\eta)$}.
 
-If one knows the representation of the product of each two periods $\eta_h \eta_k$ in the form (14), one can from it, by repeated application, represent all rational functions of the periods $\eta$ in the same form. Likewise one can also easily form the equation whose roots are the $e$ quantities $\eta$, if one applies the procedure to the product
+If we know how to express the product of any two periods $\eta_h \eta_k$ in the form (14), we can apply this repeatedly to express all rational functions of the periods $\eta$ in the same form. In the same way it is easy to form the equation whose roots are the $e$ quantities $\eta$, by applying the procedure to the product
 \weq{15}{F_e(x) = (x - \eta)(x - \eta_1) \cdots (x - \eta_{e-1}).}
-This equation can also be represented in determinant form.
+This equation can also be written in determinant form.
 
-Namely, let us put
+Set
 \weq{16}{\eta\eta_h = a_{0,h}\eta + a_{1,h}\eta_1 + \cdots + a_{e-1,h}\eta_{e-1},}
-in which the $a_{0,h}, a_{1,h} \ldots a_{e-1,h}$ are integers, about whose calculation further details will follow later. If one sets up this equation for $h = 0, 1, \ldots e - 1$ in the form:
+where $a_{0,h}, a_{1,h} \ldots a_{e-1,h}$ are integers; we will see in more detail later how to calculate them. If we write this equation for $h = 0, 1, \ldots e - 1$ in the form
 %CONT>>

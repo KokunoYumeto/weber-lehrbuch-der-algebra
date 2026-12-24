@@ -1,21 +1,21 @@
 % !PRINTED 127
 \weberpage{127}
-\weberpar{39}{Algorithm for the calculation of the roots.}
+\weberpar{39}{An algorithm for calculating the roots.}
 
-The proof given in the preceding section for the existence of a root of an algebraic equation, although it leaves nothing to be desired in conclusiveness, nevertheless still has the defect that it does not make clear the steps by which a root can be calculated by a convergent computational procedure. We therefore add the following considerations, intended to remedy this defect, even if only theoretically. They also give a second proof of the fundamental theorem, due in its essentials to \gesperrt{Lipschitz} (\emph{Lehrbuch der Analysis}, vol.~I, \S\,61 ff.; I owe a simplification to a communication of \gesperrt{Dedekind}).
+The proof in the preceding section that an algebraic equation has a root leaves nothing to be desired in cogency, but it still has one shortcoming: it does not show what steps to take to calculate a root by a convergent procedure. So we add the following considerations, meant to remedy this shortcoming, if only in theory. They give a second proof of the fundamental theorem as well, due in the main to \gesperrt{Lipschitz} (Lehrbuch der Analysis, vol.~I, \S~61 ff.; I owe a simplification to a communication from \gesperrt{Dedekind}).
 
-If the two integral rational functions $f(x)$ and $f'(x)$ have a common divisor, then this can be found and removed by rational operations according to \S\,6. We may therefore assume that $f(x)$ and $f'(x)$ have no common divisor, that is, that they do not vanish simultaneously for any value of $x$.
+If the two integral rational functions $f(x)$ and $f'(x)$ have a common divisor, then by \S~6 it can be found and removed by rational operations. We may therefore assume that $f(x)$ and $f'(x)$ have no common divisor and so do not both vanish at any value of $x$.
 
-We now assume that the calculation of the roots has already succeeded for a function of degree $(n-1)$, and accordingly suppose $f'(x)$ resolved into linear factors. Thus, if
+Let us now assume that we have already managed to calculate the roots of a function of the $(n-1)^{\text{th}}$ degree, and accordingly take $f'(x)$ to be decomposed into linear factors. Thus, if
 \weq{1}{f(x)=x^n+a_1x^{n-1}+a_2x^{n-2}+\cdots,}
-then
+let
 \weq{2}{\begin{aligned}
 f'(x)&=nx^{n-1}+(n-1)a_1x^{n-2}\ldots \\
  &=n(x-\beta_1)(x-\beta_2)\cdots(x-\beta_{n-1}),
 \end{aligned}}
-where $\beta_1,\beta_2\ldots\beta_{n-1}$ are to be regarded as known numbers, some of which may also be identical. By our assumption, the absolute values
+where the $\beta_1,\beta_2 \ldots\beta_{n-1}$ are taken to be known numbers, some of which may be identical. By our assumption the absolute values
 \weq{3}{|f(\beta_1)|,\ |f(\beta_2)|,\ldots |f(\beta_{n-1})|,}
 which we denote by
-\weq{4}{b_1,b_2\ldots b_{n-1}}
-are all different from zero; let the notation be so chosen that $b_1$ is the smallest among them,
+\weq{4}{b_1,b_2\ldots b_{n-1},}
+are all different from zero. We will suppose we have chosen the notation so that $b_1$ is the smallest among them,
 %CONT>>

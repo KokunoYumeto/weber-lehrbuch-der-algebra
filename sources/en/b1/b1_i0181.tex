@@ -2,7 +2,7 @@
 \weberpage{156}
 \weberpar{48}{Resultants.}
 
-Another application of the theory of symmetric functions, which moreover contains the formation of the discriminant as a special case, is the formation of resultants.
+Another application of the theory of symmetric functions—one that includes, incidentally, the calculation of discriminants as a special case—is the calculation of resultants.
 
 Let
 \weq{1}{
@@ -11,7 +11,7 @@ f(x) = a_0\,x^n + a_1\,x^{n-1} + a_2\,x^{n-2} + \cdots + a_n,
 \weq{2}{
 \varphi(x) = b_0\,x^m + b_1\,x^{m-1} + b_2\,x^{m-2} + \cdots + b_m
 }
-be two integral rational functions of degree $n$ and $m$, and let $\alpha_1, \alpha_2 \ldots \alpha_n$ be the roots of the first, so that one can also put
+be two integral rational functions of the $n^{\text{th}}$ and $m^{\text{th}}$ degrees, and let $\alpha_1, \alpha_2 \ldots \alpha_n$ be the roots of the first, so that we can also write
 \weq{3}{
 f(x) = a_0\,(x - \alpha_1)\,(x - \alpha_2) \ldots (x - \alpha_n).
 }
@@ -20,22 +20,22 @@ Now the product
 \[
 \varphi(\alpha_1)\,\varphi(\alpha_2) \ldots \varphi(\alpha_n)
 \]
-is a symmetric function of the roots of $f(x)$, and can therefore be expressed integrally and rationally by
+is a symmetric function of the roots of $f(x)$ and can therefore be expressed as an integral rational function of
 \[
 \frac{a_1}{a_0}, \quad \frac{a_2}{a_0} \ldots \frac{a_n}{a_0}.
 \]
-The order of this symmetric function is $(m, m \ldots m)$ (\S\,45), and hence
+The order of this symmetric function is $(m, m \ldots m)$ (\S~45), and so
 \weq{4}{
 R = a_0^m\,\varphi(\alpha_1)\,\varphi(\alpha_2) \ldots \varphi(\alpha_n)
 }
-is an integral rational and homogeneous function of order $m$ in $a_0, a_1 \ldots a_n$. It is also, as its expression shows, an integral homogeneous function of order $n$ in $b_0, b_1 \ldots b_m$. It is called the \gesperrt{resultant} of the two functions $f(x)$ and $\varphi(x)$. This designation is justified by a second representation.
+is an integral rational homogeneous function of the $m^{\text{th}}$ order in $a_0, a_1 \ldots a_n$. As the expression shows, it is also an integral homogeneous function of the $n^{\text{th}}$ order in $b_0, b_1 \ldots b_m$. It is called the \gesperrt{resultant} of the two functions $f(x)$ and $\varphi(x)$. A second representation justifies the name.
 
-If we denote the roots of $\varphi(x)$ by $\beta_1, \beta_2 \ldots \beta_m$, and thus put
+If we denote the roots of $\varphi(x)$ by $\beta_1, \beta_2 \ldots \beta_m$, so that we write
 \weq{5}{
 \varphi(x) = b_0\,(x - \beta_1)\,(x - \beta_2) \ldots (x - \beta_m),
 }
-then by (4) we obtain
+then by (4) we have
 \weq{6}{
 R = a_0^m\,b_0^n \prod\limits^{i,\,k}(\alpha_i - \beta_k),
 }
-in which the product sign $\prod$ extends over all the indices $i = 1, 2 \ldots n$, $k = 1, 2 \ldots m$.
+where the product sign $\prod$ ranges over all the indices $i = 1, 2 \ldots n$, $k = 1, 2 \ldots m$.

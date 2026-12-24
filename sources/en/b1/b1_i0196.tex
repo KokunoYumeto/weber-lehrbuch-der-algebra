@@ -1,32 +1,31 @@
 % !PRINTED 171
 \weberpage{171}
-
 %<<CONT
-the roots of the equation (4), then the corresponding values of $y$ result from (5):
+the roots of equation (4), then (5) gives the corresponding values of $y$:
 \weq{7}{y_1 = \varphi(x_1), \quad y_2 = \varphi(x_2) \ldots y_n = \varphi(x_n),}
 and the product
 \weq{8}{\Phi(y) = (y - y_1)(y - y_2) \ldots (y - y_n)}
-is a \gesperrt{symmetric function} of the quantities (6), which can therefore be \gesperrt{expressed rationally in terms of the coefficients of $f(x)$}.
+is a \gesperrt{symmetric function} of the quantities (6) and can therefore \gesperrt{be expressed rationally in terms of the coefficients of $f(x)$}.
 
-Represented in this way, let $\Phi(y)$ have the expression
+Let $\Phi(y)$, expressed in this way, take the form
 \weq{9}{\Phi(y) = y^n + b_1 y^{n-1} + b_2 y^{n-2} + \cdots + b_{n-1} y + b_n.}
 
-The coefficients $b_\nu$ are, by \S\,7, determined through the $y_i$ by means of the formulae
+The coefficients $b_\nu$ are given in terms of the $y_i$ by the formulas of \S~7,
 \[
 b_1 = -\sum y_1, \quad b_2 = \sum y_1 y_2, \quad b_3 = -\sum y_1 y_2 y_3 \ldots,
 \]
-from which it follows \gesperrt{that $b_\nu$ is an integral rational and homogeneous function of degree $\nu$ of the variables $\alpha_0, \alpha_1 \ldots \alpha_{n-1}$}.
+which show \gesperrt{that $b_\nu$ is an integral rational homogeneous function of the $\nu^{\text{th}}$ degree in the variables $\alpha_0, \alpha_1 \ldots \alpha_{n-1}$}.
 
 $\Phi(y)$ is nothing other than the resultant of the two equations
-\weq{10}{f(x) = 0, \quad \varphi(x) - y = 0,}
-and by \S\,49 one can also, conversely, express the common root of these two equations (10), when $y$ becomes equal to one of the values $y_1, y_2 \ldots y_n$, rationally in terms of the coefficients of (10), that is, rationally in terms of $a_i$, $\alpha_i$, $y$, provided that \gesperrt{only one such common root exists.}
+\weq{10}{f(x) = 0, \quad \varphi(x) - y = 0.}
+Conversely, by \S~49, when $y$ is equal to one of the values $y_1, y_2 \ldots y_n$, we can also express the common root of these two equations (10) rationally in terms of the coefficients of (10), that is, rationally in terms of $a_i$, $\alpha_i$, $y$, provided that \gesperrt{there is only one such common root.}
 
-This will occur when the $n$ values $y_1, y_2 \ldots y_n$ are different from one another. One then obtains an expression
+This happens if the $n$ values $y_1, y_2 \ldots y_n$ are all different. We then get an expression
 \[
-x = \beta_0 + \beta_1 y + \beta_2 y^2 + \cdots + \beta_{n-1} y^{n-1},
+x = \beta_0 + \beta_1 y + \beta_2 y^2 + \cdots + \beta_{n-1} y^{n-1}
 \]
-which is valid when one of the values (6) is put for $x$ and the corresponding value (7) for $y$. The quantities $\beta_i$ are composed rationally of the $a_i$ and $\alpha_i$.
+that holds when we put one of the values (6) for $x$ and the corresponding value (7) for $y$. The quantities $\beta_i$ are formed rationally from the $a_i$ and $\alpha_i$.
 
-But if among the values $y_1, y_2 \ldots y_n$ several equal ones occur, then the determination of the corresponding values of $x$ still requires the solution of an equation of the corresponding degree. \gesperrt{This degree, however, is always smaller than $n$}, since the function $\varphi(x)$ can take the same value $y$ for at most $n-1$ values of $x$. If, then, the equation
+But if some of the values $y_1, y_2 \ldots y_n$ are equal, finding the corresponding values of the $x$ still calls for solving an equation of the corresponding degree. \gesperrt{This degree, however, is always less than $n$}, since the function $\varphi(x)$ can take the same value $y$ for at most $n-1$ values of $x$. Thus if the equation
 \weq{11}{\Phi(y) = 0}
 %CONT>>

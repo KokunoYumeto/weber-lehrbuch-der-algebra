@@ -1,29 +1,26 @@
 % !PRINTED 46
 \weberpage{46}
-
-If the first equation (5) is multiplied by $B_0^{(1)}$, the second by $-B_1^{(1)}$, and they are added, one obtains, by the formula system mentioned (applied to $n=1$),
+Multiplying the first equation in (5) by $B_0^{(1)}$ and the second by $-B_1^{(1)}$, then adding, we get by the system of formulas just mentioned (applied to $n=1$)
 \[
- -M_1=B_0^{(1)}f(0)-B_1^{(1)}f(1)
+ -M_1=B_0^{(1)}f(0)-B_1^{(1)}f(1).
 \]
-and so in general, if the first $\nu$ equations (5) are multiplied in order by
-$B_0^{(\nu)}$, $-B_1^{(\nu)}$, $+B_2^{(\nu)}\cdots\pm B_\nu^{(\nu)}$
-and then added,
+More generally, multiplying the first $\nu+1$ equations in (5) in turn by $B_0^{(\nu)}$, $-B_1^{(\nu)}$, $+B_2^{(\nu)}\cdots\pm B_\nu^{(\nu)}$ and adding, we get
 \weq{7}{\pm M_\nu=B_0^{(\nu)}f(0)-B_1^{(\nu)}f(1)+B_2^{(\nu)}f(2)\cdots\pm B_\nu^{(\nu)}f(\nu),}
-whereby, according to (4), the function $F(x)$ is determined and the problem is solved. It is clear that, so long as we make no special supposition about the values $f(0),f(1)\ldots f(n)$, every arbitrary integral rational function of $x$ can be represented in this form.
+which by (4) determines the function $f(x)$ and solves the problem. It is clear that as long as we make no special assumption about the values $f(0),f(1)\ldots f(n)$, any integral rational function of $x$ can be represented in this form.
 
 \weberpar{10}{Solution of the interpolation problem by differences.}
 
 The definition of the integral rational function $B_\nu^{(x)}$
 \weq{1}{B_\nu^{(x)}=\frac{x\cdot(x-1)\ldots(x-\nu+1)}{1\cdot2\cdot3\ldots\nu}}
-gives the relation, already proved earlier for the special case of a positive integer $x$,
+gives the relation already proved for the special case of a positive integer $x$:
 \weq{2}{B_\nu^{(x+1)}=B_\nu^{(x)}+B_{\nu-1}^{(x)},\qquad B_0^{(x+1)}=B_0^{(x)}=1.}
-From this we obtain for the coefficients $M_0,M_1\ldots M_n$ a mode of determination which is much more convenient for practical calculation than the application of the formulae of the preceding section.
+This gives us a way to find the coefficients $M_0,M_1\ldots M_n$ that is much more convenient for practical calculation than using the formulas from the preceding section.
 
-Namely, by the formulae (4) and (6) of \S\,9,
-\weq{3}{f(x)=f(0)+M_1B_1^{(x)}+M_2B_2^{(x)}+\cdots+M_nB_n^{(x)};}
-and if in this expression we replace $x$ by $x+1$ and form the difference
-\weq{4}{\Delta_x=f(x+1)-f(x)}
-then, with regard to (2),
+Indeed, by formulas (4) and (6) of \S~9,
+\weq{3}{f(x)=f(0)+M_1B_1^{(x)}+M_2B_2^{(x)}+\cdots+M_nB_n^{(x)}.}
+If we replace $x$ by $x+1$ here and form the difference
+\weq{4}{\Delta_x=f(x+1)-f(x),}
+then by (2) we get
 \weq{5}{\Delta_x=M_1+M_2B_1^{(x)}+M_3B_2^{(x)}+\cdots+M_nB_{n-1}^{(x)},}
-from which follows (since (5) is an equation of the same kind as (3), except that $n-1$ has taken the place of $n$):
+from which it follows (since (5) is an equation of the same kind as (3), only with $n-1$ in place of $n$) that
 %CONT>>

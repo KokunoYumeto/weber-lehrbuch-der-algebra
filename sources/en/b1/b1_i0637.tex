@@ -1,28 +1,27 @@
 % !PRINTED 612
 \weberpage{612}
-
-If, then, in a group $L$ there occurs a substitution $\lambda$ in which $a = 1$ and $b$ is different from zero, then by the above $L$ contains the whole \gesperrt{cyclic group} $(z, z + b)$ $(b = 0, 1, \ldots n - 1)$.
+So if a group $L$ contains a substitution $\lambda$ in which $a = 1$ and $b$ is different from zero, it follows that $L$ contains the entire \gesperrt{cyclic group} $(z, z + b)$ $(b = 0, 1, \ldots n - 1)$.
 
 If $a$ is not equal to 1, we set
 \[
-1 + a + \cdots + a^{h-1} = \frac{a^h - 1}{a - 1},
+1 + a + \cdots + a^{h-1} = \frac{a^h - 1}{a - 1}
 \]
-and conclude from this that, if $e$ is the least positive exponent for which $a^e \equiv 1 \pmod{n}$, then $\lambda$ is of degree $e$.
+and conclude that if $e$ is the least positive exponent for which $a^e \equiv 1 \pmod{n}$, then $\lambda$ has order $e$.
 
-The period of the substitution $\lambda$ is, unless $a = 1$, an intransitive group. There is a digit $z$ which is not altered by $\lambda$ and its repetitions, which is determined from the congruence $z \equiv az + b \pmod{n}$, and can be denoted by
+The period of the substitution $\lambda$, unless $a = 1$, is an intransitive group. There is a digit $z$ that is not changed by $\lambda$ and its repetitions. It is determined by the congruence $z \equiv az + b \pmod{n}$ and can be denoted by
 \[
-z_0 \equiv \frac{b}{a - b} \pmod{n}
+z_0 \equiv \frac{b}{1-a} \pmod{n}
 \]
-if by $\dfrac{\mu}{\nu} \pmod{n}$ is understood an integer which, by multiplication with the factor $\nu$, becomes congruent to $\mu$ with respect to the modulus $n$.
+if by $\dfrac{\mu}{\nu} \pmod{n}$ we mean an integer that, when multiplied by the factor $\nu$, is congruent modulo $n$ to $\mu$.
 
-The cyclic group $(z, z + b)$ is transitive and of degree $n$. It can be shown that every transitive linear group $ \pmod{n}$ must contain the cyclic group.
+The cyclic group $(z, z + b)$ is transitive and of order $n$. We can show that every transitive linear group $ \pmod{n}$ must contain the cyclic group.
 
-Let $g$ be a primitive root of $n$ and $\alpha$ the index of $a$, i.\,e. $g^\alpha \equiv a \pmod{n}$ (\S\,136). For brevity we call $\alpha$, for the moment, also the \gesperrt{index of the substitution} $\lambda = (z, az + b)$. The index may be assumed to be less than $n - 1$ and equal to or greater than zero. If it is equal to zero, then $\lambda$ is either the identical substitution, or it belongs to the cyclic group. By (4) the rule holds that the index of a compounded substitution is equal to the sum of the indices of the components.
+Let $g$ be a primitive root of $n$ and let $\alpha$ be the index of $a$, that is, $g^\alpha \equiv a \pmod{n}$ (\S~136). For brevity we shall for the moment also call $\alpha$ the \gesperrt{index of the substitution} $\lambda = (z, az + b)$. The index can be taken less than $n - 1$ and equal to or greater than zero. If it is equal to zero, then $\lambda$ is either the identity substitution or belongs to the cyclic group. By (4), the rule is that the index of a composite substitution is the sum of the indices of its components.
 
-From this it follows that all the indices of the substitutions of a linear group $L$ are multiples of the least positive one among them, and that consequently, if $\alpha_0$ is this least positive index and $a^{\alpha_0} = a_0$ is set, all the substitutions of $L$ can be represented in the form
+It follows that all indices of the substitutions of a linear group $L$ are multiples of the least positive one, and hence, if $\alpha_0$ is this least positive index and we set $g^{\alpha_0}=a_0$, all substitutions of $L$ can be represented in the form
 \[
-\lambda = (z, a_0^h z + b)
+\lambda = (z, a_0^h z + b),
 \]
-in which $a_0$ is held fixed, and only $h$ and $b$ run through certain sequences of numbers.
+where $a_0$ is held fixed and only $h$ and $b$ run through certain sequences of numbers.
 
 A substitution of the form $\lambda_0 = (z, a_0 z + b_0)$ must occur in the group $L$.

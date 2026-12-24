@@ -1,22 +1,21 @@
 % !PRINTED 88
 \weberpage{88}
+To get a system of necessary, sufficient, and mutually independent conditions, we put the question a little more precisely and ask for the conditions:
 
-To obtain a system of necessary, sufficient, and mutually independent conditions, we state the question somewhat more precisely and ask for the conditions:
+\gesperrt{under which, in a system of $m$ linear homogeneous equations in $n$ unknowns, $\nu$ of the unknowns can be completely determined by the $n-\nu$ that remain arbitrary.}
 
-\gesperrt{that from a system of $m$ linear homogeneous equations with $n$ unknowns, $\nu$ of the unknowns can be completely determined by $n-\nu$ which remain arbitrary.}
+This question too has really already been answered in \S~24. One of the $\nu$-row determinants must be nonzero, while all the $(\nu+1)$-row determinants vanish. But it is enough to know that a smaller number of the $(\nu+1)$-row determinants vanish.
 
-This question too is in fact already answered in \S\,24. Among the $\nu$-rowed determinants one must be different from zero, while all the $(\nu+1)$-rowed determinants vanish. But it is already sufficient if it is known of a smaller number of the $(\nu+1)$-rowed determinants that they vanish.
-
-Assume that the unknowns $x_{\nu+1},x_{\nu+2}\ldots x_n$ are to remain arbitrary, that $x_1,x_2\ldots x_\nu$ are to be determined by them, and take the determinant
+Suppose the unknowns $x_{\nu+1},x_{\nu+2}\ldots x_n$ are to remain arbitrary and $x_1,x_2\ldots x_\nu$ are to be determined by them, and suppose the determinant
 \weq{1}{A=\begin{vmatrix}
 a_1^{(1)},&a_2^{(1)}&\ldots&a_\nu^{(1)}\\
 a_1^{(2)},&a_2^{(2)}&\ldots&a_\nu^{(2)}\\
 \cdot&\cdot&\cdot&\cdot\\
 a_1^{(\nu)},&a_2^{(\nu)}&\ldots&a_\nu^{(\nu)}
 \end{vmatrix}}
-to be different from zero.
+is nonzero.
 
-We calculate the unknowns $x_1,x_2\ldots x_\nu$ according to \S\,24, (9), and form the sums (11), whose vanishing says that the given system of equations is actually satisfied. The conditions for this are therefore:
+We calculate the unknowns $x_1,x_2\ldots x_\nu$ by \S~24, (9), and form the sums (11). Their vanishing says that the given system of equations really is satisfied. The conditions for this are therefore
 \weq{2}{\begin{vmatrix}
 a_1^{(1)},&a_2^{(1)}&\ldots&a_\nu^{(1)},&a_h^{(1)}\\
 a_1^{(2)},&a_2^{(2)}&\ldots&a_\nu^{(2)},&a_h^{(2)}\\
@@ -24,8 +23,8 @@ a_1^{(2)},&a_2^{(2)}&\ldots&a_\nu^{(2)},&a_h^{(2)}\\
 a_1^{(\nu)},&a_2^{(\nu)}&\ldots&a_\nu^{(\nu)},&a_h^{(\nu)}\\
 a_1^{(k)},&a_2^{(k)}&\ldots&a_\nu^{(k)},&a_h^{(k)}
 \end{vmatrix}=0,}
-or, written otherwise,
+or, written another way,
 \weq{3}{Aa_h^{(k)}-\sum\limits_{1,\,\nu}^{i}\sum\limits_{1,\,\nu}^{\mu}
 a_h^{(i)}a_\mu^{(k)}A_\mu^{(i)}=0,}
-and these conditions are also sufficient. Equation (2) or (3), however, is identically satisfied when $h=1,2\ldots\nu$, or $k=1,2\ldots\nu$, and therefore gives no condition on the coefficients for these values. Such conditions arise only for
+and these conditions are also sufficient. But equation (2) or (3) is satisfied identically if $h=1,2\ldots\nu$ or $k=1,2\ldots\nu$, and so for these values it gives no condition on the coefficients. We get such conditions only for
 %CONT>>

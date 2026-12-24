@@ -7,10 +7,10 @@ from the $n+1$ equations (7) and (8). This gives the determinant equation
 \varphi(\alpha_1),&\alpha_1^{n-1},&\alpha_1^{n-2}&\ldots&\alpha_1,&1\\
 \varphi(\alpha_2),&\alpha_2^{n-1},&\alpha_2^{n-2}&\ldots&\alpha_2,&1\\
 \cdot&\cdot&\cdot&\cdot&\cdot&\cdot\\
-\varphi(\alpha_n),&\alpha_n^{n-1},&\alpha_n^{n-1}&\ldots&\alpha_n,&1
+\varphi(\alpha_n),&\alpha_n^{n-1},&\alpha_n^{n-2}&\ldots&\alpha_n,&1
 \end{vmatrix}=0.}
 
-We now expand this determinant according to the elements of the first column. For the subdeterminants which occur there we can use the notation (2), and we obtain
+We now expand this determinant in the elements of the first column. We can then use notation (2) for the subdeterminants that occur in this expansion, and so we get
 \weq{10}{\begin{aligned}
  &\varphi(x)[\alpha_1,\alpha_2\ldots\alpha_n]
  -\varphi(\alpha_1)[x,\alpha_2,\alpha_3\ldots\alpha_n] \\
@@ -18,26 +18,27 @@ We now expand this determinant according to the elements of the first column. Fo
  +\cdots(-1)^n\varphi(\alpha_n)[x,\alpha_1,\alpha_2\ldots\alpha_{n-1}]=0.
 \end{aligned}}
 
-Now by (1)
+Now by (1) we have
 \[
  [x,\alpha_2,\alpha_3  \ldots\alpha_n]=(x-\alpha_2)(x-\alpha_3)\ldots(x-\alpha_n)[\alpha_2,\alpha_3  \ldots\alpha_n],
 \]
-for which we may also write
+which we can also write as
 \[
  [x,\alpha_2,\alpha_3\ldots\alpha_n]=\frac{f(x)}{x-\alpha_1}[\alpha_2,\alpha_3\ldots\alpha_n],
 \]
 and likewise
 \[
  [x,\alpha_1,\alpha_3\ldots\alpha_n]=\frac{f(x)}{x-\alpha_2}[\alpha_1,\alpha_3\ldots\alpha_n],
-\] \[\cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\] \[
+\]
+\[\cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\]
+\[
  [x,\alpha_1,\alpha_2\ldots\alpha_{n-1}]=\frac{f(x)}{x-\alpha_n}[\alpha_1,\alpha_2\ldots\alpha_{n-1}].
 \]
-Dividing (10) by $[\alpha_1,\alpha_2 \ldots\alpha_n]$ and taking account of the several expressions (6), one finally obtains
+So if we divide (10) by $[\alpha_1,\alpha_2\ldots\alpha_n]$ and take the various expressions (6) into account, we finally get
 \weq{11}{\begin{aligned}
 \varphi(x)=f(x)\biggl(&\frac{\varphi(\alpha_1)}{(x-\alpha_1)f'(\alpha_1)}+\frac{\varphi(\alpha_2)}{(x-\alpha_2)f'(\alpha_2)} \\
- &\quad+\cdots+\frac{\varphi(\alpha_n)}{(x-\alpha_n)f'(\alpha_n)}\biggr).
+ &\quad+\cdots+\frac{\varphi(\alpha_n)}{(x-\alpha_n)f'(\alpha_n)}\biggr),
 \end{aligned}}
-This completely determines the function $\varphi(x)$. This expression for $\varphi(x)$ is called the \gesperrt{interpolation formula of Lagrange}. That it satisfies the stipulated requirements can be verified afterwards very easily by putting $x_1=\alpha_1,\alpha_2 \ldots\alpha_n$.
-\ The denominators $x-\alpha_1,x-\alpha_2 \ldots x-\alpha_n$ are present in it only apparently.
+which completely determines the function $\varphi(x)$. This expression for $\varphi(x)$ is called \gesperrt{Lagrange's interpolation formula}. It is very easy to check afterward that it satisfies the requirements by setting $x=\alpha_1,\alpha_2 \ldots\alpha_n$. The denominators $x-\alpha_1,x-\alpha_2\ldots x-\alpha_n$ in this expression are only apparent.
 
 \weberstrich

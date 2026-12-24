@@ -1,46 +1,34 @@
 % !PRINTED 770
 \weberpage{770}
-
-If $p$ is a prime that divides $n$, then
+If $p$ is a prime number that divides $n$, then
 \weq{3}{\frac{x^n-1}{x^{\frac{n}{p}}-1} = x^{\frac{n}{p}(p-1)} + x^{\frac{n}{p}(p-2)} + \cdots + x^{\frac{n}{p}} + 1,}
-and this function vanishes for $x=\alpha, \beta, \gamma, \dots$ and is
-therefore divisible by $f_n(x)$. We will set it $= f_n(x)\, g(x)$,
-where $g(x)$ (by Vol.~I, \S\,2) is then an integral function of $x$
-with integral coefficients.
+and this function vanishes for $x=\alpha, \beta, \gamma, \dots$, and hence is divisible by $f_n(x)$. Let us write it $= f_n(x)\, g(x)$, where $g(x)$ is then (by Vol. I, \S~2) an integral function of $x$ with integer coefficients.
 
 Now if
 \[
 n = p^k n',
 \]
-where $n'$ is no longer divisible by $p$, and $\alpha'$ is a primitive $n'$th root of unity, then
+with $n'$ no longer divisible by $p$, and if $\alpha'$ is a primitive $n'^{\text{th}}$ root of unity, then
 \[
 \alpha'^{\frac{n}{p}} = 1,
 \]
-and consequently, if one puts $x = \alpha'$ [by (3)]:
+and consequently, on putting $x = \alpha'$ [by (3)], we get
 \weq{4}{f_n(\alpha')\, g(\alpha') = p.}
 
-From this we first derive a proof of the irreducibility of $f_n(x)$ under the hypothesis that $n$ is a
-\gesperrt{prime power}, even though for this case the proof given in Vol.~I,
-\S\,134 is unobjectionable.
+From this we first derive a proof of the irreducibility of $f_n(x)$ on the assumption that $n$ is a \gesperrt{prime power}, even though the proof given in Vol. I, \S~134 is sound in this case.
 
-Suppose that $f_n(x)$ splits into two rational factors:
+Suppose $f_n(x)$ splits into two rational factors:
 \weq{5}{f_n(x) = \varphi(x)\, \psi(x).}
 
-Then all the roots, both of $\varphi(x)$ and of $\psi(x)$, are
-$n$th roots of unity, and their $n$th powers are therefore equal to 1. If
-now $n = p^k$, then from $\varphi(x)$ and $\psi(x)$ we can derive two integral
-functions $\Phi(x)$, $\Psi(x)$ whose roots are the $n$th powers of the roots of $\varphi(x)$ and $\psi(x)$ and which are therefore all
-equal to 1, and from (2) there follows:
+Then all the roots of both $\varphi(x)$ and $\psi(x)$ are $n^{\text{th}}$ roots of unity, and their $n^{\text{th}}$ powers are therefore equal to 1. Now if $n = p^k$, we can derive from $\varphi(x)$ and $\psi(x)$ two integral functions $\Phi(x)$, $\Psi(x)$, whose roots are the $n^{\text{th}}$ powers of the roots of $\varphi(x)$ and $\psi(x)$ and are therefore all equal to 1. By (2) it follows that
 \[
 \varphi(x) \equiv \Phi(x), \quad \psi(x) \equiv \Psi(x) \pmod{p},
 \]
-from which, for $x = 1$, it follows that:
+from which we get, at $x = 1$,
 \[
 \varphi(1) \equiv 0, \quad \psi(1) \equiv 0 \pmod{p}.
 \]
-Accordingly there follows from (5):
+Then by (5) we have
 \weq{6}{f_n(1) \equiv 0 \pmod{p^2}.}
 
-But in this case $f_n(1) = p$ (Vol.~I, \S\,133, V.),
-which contradicts formula (6). Our assumption was therefore
-inadmissible, and $f_n(x)$ is irreducible.
+But in this case $f_n(1) = p$ (Vol. I, \S~133, V), which contradicts formula (6). So our assumption cannot hold, and $f_n(x)$ is irreducible.

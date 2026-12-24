@@ -8,28 +8,28 @@ F(x)&=x+3\frac{x(x-1)}{1\cdot2}+2\frac{x(x-1)(x-2)}{1\cdot2\cdot3} \\
 \end{aligned}
 \]
 
-For $f(x)=x^3$ the same calculation gives
+For $f(x)=x^3$, the same calculation gives
 \[
 F(x)=\left(\frac{x(x+1)}{2}\right)^2.
 \]
 
-Thus the sum of the first $m$ cubes is equal to the square of the $m$th triangular number.
+So the sum of the first $m$ cubes is the square of the $m$th triangular number.
 
 \weberpar{12}{The multinomial theorem.}
 
-In \S\,8 the following form of the binomial theorem was derived:
+In \S~8 the binomial theorem was put in the form
 \weq{1}{(x+y)^n=\Pi(n)\sum\limits^{\alpha,\beta}\frac{x^\alpha y^\beta}{\Pi(\alpha)\Pi(\beta)},}
-where the sum extends over all combinations of two numbers $\alpha,\beta$, neither of which is negative, and which satisfy the condition
+in which the sum runs over all combinations of two numbers $\alpha,\beta$ that are both nonnegative and satisfy the condition
 \weq{2}{\alpha+\beta=n.}
 
-This form permits, first by induction, a generalisation to the $n$th power of a polynomial:
+This form allows us to generalize to the $n$th power of a polynomial, first by induction:
 \weq{3}{(x+y+z+\cdots)^n=\Pi(n)\sum\limits^{\alpha,\beta,\gamma\ldots}
-\frac{x^\alpha y^\beta z^\gamma\ldots}{\Pi(\alpha)\Pi(\beta)\Pi(\gamma)\ldots}}
-with the determination that $\alpha,\beta,\gamma\ldots$ run through all positive or zero integer values which satisfy the condition
+\frac{x^\alpha y^\beta z^\gamma\ldots}{\Pi(\alpha)\Pi(\beta)\Pi(\gamma)\ldots},}
+where $\alpha,\beta,\gamma\ldots$ run through all positive or zero integer values that satisfy the condition
 \weq{4}{\alpha+\beta+\gamma+\cdots=n.}
-But to prove the correctness of this formula in general, we assume that it is proved when the polynomial contains one term fewer, as is indeed the case when the polynomial contains only two terms.
+To prove that this formula holds in general, however, suppose it has been proved for a polynomial with one fewer term, as indeed it has when the polynomial has only two terms.
 
-We then put
+We then set
 \weq{5}{u=y+z+\cdots}
-and apply formula (1) to $(x+u)$, from which there follows
+and apply formula (1) to $(x+u)$, which gives
 %CONT>>

@@ -5,9 +5,9 @@
 0&=B_0^{(0)}B_0^{(n)}-B_0^{(1)}B_1^{(n)}+B_0^{(2)}B_2^{(n)}-\cdots\pm B_0^{(n)}B_n^{(n)}\\
 0&=-B_1^{(1)}B_1^{(n)}+B_1^{(2)}B_2^{(n)}-\cdots\pm B_1^{(n)}B_n^{(n)}\\
 &\cdots\\
-\pm 1&=\pm B_n^{(n)}B_n^{(n)},
+\pm 1&=\pm B_n^{(n)}B_n^{(n)}.
 \end{aligned}}
-and this system of formulae can also be written in the reversed order, using the relation $B_\nu^{(n)}=B_{n-\nu}^{(n)}$, as
+Using the relation $B_\nu^{(n)}=B_{n-\nu}^{(n)}$, we can also write this system in reverse order as
 \weq{7}{\begin{aligned}
 1&=B_0^{(n)}B_0^{(n)}\\
 0&=B_1^{(n)}B_0^{(n)}-B_0^{(n-1)}B_1^{(n)}\\
@@ -15,7 +15,7 @@ and this system of formulae can also be written in the reversed order, using the
 &\cdots\\
 0&=B_n^{(n)}B_0^{(n)}-B_{n-1}^{(n-1)}B_1^{(n)}+B_{n-2}^{(n-2)}B_2^{(n)}-\cdots\pm B_0^{(0)}B_n^{(n)},
 \end{aligned}}
-or, in a summarising notation,
+or more compactly as
 \weq{8}{\begin{aligned}
 \sum\limits_{0,\,\mu}^{\nu}(-1)^\nu B_{\mu-\nu}^{(n-\nu)}B_\nu^{(n)}
  &=1\qquad \mu=0\\
@@ -24,13 +24,13 @@ or, in a summarising notation,
 
 \weberpar{9}{Interpolation.}
 
-We shall make an application of the last obtained formulae to a problem from the theory of interpolation.
+Let us apply the formulas we have just found to a problem in the theory of interpolation.
 
-\gesperrt{An integral rational function of degree $n$ is to be determined which, for $n+1$ given values of the variable $x$, has prescribed values.}
+\gesperrt{We are to find an integral rational function of degree $n$ that takes prescribed values for $n+1$ given values of the variable $x$.}
 
-Thus the problem is the determination of the $n+1$ coefficients $a_0,a_1,\ldots a_n$ in
+The problem, then, is to find the $n+1$ coefficients $a_0,a_1,\ldots a_n$ in
 \weq{1}{f(x)=a_0x^n+a_1x^{n-1}+\cdots a_{n-1}x+a_n}
 from the $n+1$ equations
 \weq{2}{f(\alpha_0)=A_0,\quad f(\alpha_1)=A_1\ldots\quad f(\alpha_n)=A_n,}
-when $\alpha_0,\alpha_1\ldots\alpha_n$ are the given values of $x$, and $A_0,A_1\ldots A_n$ are the corresponding values of $f(x)$. Equations (2) form a system of equations of the first degree for the unknowns $a_0,a_1\ldots a_n$, which in general can be solved by determinants, as we shall see in the next chapter. We shall later return to this problem,
+where $\alpha_0,\alpha_1\ldots\alpha_n$ are the given values of $x$ and $A_0,A_1\ldots A_n$ the corresponding values of $f(x)$. Equations (2) form a system of equations of the first degree in the unknowns $a_0,a_1\ldots a_n$; this system can in general be solved by determinants, as we will see in the next chapter. We will come back to this problem later, but will treat
 %CONT>>

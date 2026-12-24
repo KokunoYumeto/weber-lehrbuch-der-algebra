@@ -2,18 +2,18 @@
 \weberpage{42}
 %<<CONT
 \[
-\frac{1}{\sqrt{f(x)}} = (x^4 + a_1 x^3 + a_2 x^2 + a_3 x^2 + a_4)^{-1/2}
+\frac{1}{\sqrt{f(x)}} = (x^4 + a_1 x^3 + a_2 x^2 + a_3x + a_4)^{-1/2}
 \]
 \[
 = x^{-2} - \frac{a_1}{2}x^{-3} + \cdots,
 \]
-and in the development of $\left(x^2 + \dfrac{a_1}{2}x\right):\sqrt{f(x)}$ in descending powers no term with $x^{-1}$ occurs. Consequently $S_2 + \dfrac{a_2}{2}S_1$ is an integral \gesperrt{of the second kind}.
+and no term in $x^{-1}$ occurs in the expansion of $\left(x^2 + \dfrac{a_1}{2}x\right):\sqrt{f(x)}$ in descending powers. Consequently $S_2 + \dfrac{a_1}{2}S_1$ is an integral \gesperrt{of the second kind}.
 
-By the mediation of a logarithmic function, however, the four integrals of Case I can be further reduced to three. To this end let $f(x)$ be brought into the form
+But with the help of a logarithmic function we can reduce the four integrals of case I to three as well. To do this, we put $f(x)$ in the form
 \[
 x^4 + a_1 x^3 + a_2 x^2 + a_3 x + a_4 = P^2 + ax + b,
 \]
-in which $P = x^2 + px + q$ is a quadratic function and $a$ and $b$ are constants. There results:
+where $P = x^2 + px + q$ is a quadratic function and $a$ and $b$ are constants. This gives
 \[
 p = \frac{a_1}{2}, \quad q = \frac{a_2}{2} - \frac{a_1^2}{8},
 \]
@@ -21,22 +21,22 @@ p = \frac{a_1}{2}, \quad q = \frac{a_2}{2} - \frac{a_1^2}{8},
 a = a_3 - \frac{a_1 a_2}{2} + \frac{a_1^3}{8}, \quad b = a_4 - \left(\frac{a_2}{2} - \frac{a_1^2}{8}\right)^2.
 \]
 
-Now:
+Now we have
 \weq{3}{d\log\frac{\sqrt{f}-P}{\sqrt{f}+P} = \frac{f'(x)P - 2f(x)P'(x)}{f - P^2}\,\frac{dx}{\sqrt{f(x)}},}
 \[
 f - P^2 = ax + b,
 \]
 \[
-f'(x) = 2PP' + a
+f'(x) = 2PP' + a,
 \]
-and consequently
+so that
 \[
 f'(x)P - 2f(x)P'(x) = a(P - 2xP') - 2bP' = Q
 \]
-is a quadratic function of $x$, and accordingly there results from (3)
+is a quadratic function of $x$, and hence (3) gives
 \weq{4}{\log\frac{\sqrt{f}-P}{\sqrt{f}+P} = \int \frac{Q}{ax+b}\,\frac{dx}{\sqrt{f(x)}}.}
 
-The right-hand side, however, is a linear function of $S_0$, $S_1$ and $S_{-1}$ (for $\alpha = -b/a$). In the particular case where $a = 0$, $Q$ becomes of the first degree, and a linear combination of $S_0$ and $S_{-1}$ can be expressed by a logarithmic function.
+But the right side is a linear function of $S_0$, $S_1$, and $S_{-1}$ (for $\alpha = -b/a$). In the special case where $a = 0$, $Q$ is of the first degree, and we can express a linear combination of $S_0$ and $S_1$ by a logarithmic function.
 
-If we assume $a_1$ and $a_3 = 0$, to which we can reduce the general case by \S\,4 by means of a linear transformation, we obtain as the fundamental integrals
+If we take $a_1$ and $a_3 = 0$, a case to which the general case can be reduced by a linear transformation as in \S~4, we get the fundamental integrals
 %CONT>>

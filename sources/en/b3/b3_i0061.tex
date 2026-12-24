@@ -2,32 +2,32 @@
 \weberpage{40}
 \weberpar{12}{Representation of the elliptic integrals by the simplest fundamental integrals.}
 
-In order to represent the integral $\Omega(x)$ by integrals of the simplest possible type, we decompose the rational function $\Phi(x)$ into an integral function and a sum of partial fractions; that is, we represent $\Phi(x)$ as a sum of expressions of the form
+To represent the integral $\Omega(x)$ by integrals of as simple a type as possible, we decompose the rational function $\Phi(x)$ into an integral function and a sum of partial fractions; that is, we represent $\Phi(x)$ as a sum of expressions of the form
 \[
 x^n, \quad \frac{1}{(x-\alpha)^n}
 \]
-with constant coefficients, in which $n$ denotes a positive integer (also zero) and $\alpha$ a constant value for which $\Phi(x)$ becomes infinite.
+with constant coefficients, where $n$ is a positive integer (or zero) and $\alpha$ is a constant value at which $\Phi(x)$ becomes infinite.
 
-If we then set, for positive and for negative or vanishing $n$,
+If we then put, for positive and for negative or zero $n$,
 \weq{1}{S_n(\alpha) = \int \frac{(x-\alpha)^n\,dx}{\sqrt{f(x)}},}
-then $\Omega(x)$ becomes a sum of the form
+$\Omega(x)$ becomes a sum of the form
 \[
 \Omega(x) = \sum M S_n(\alpha),
 \]
 where the sum may extend over several different values of $n$ and of $\alpha$, and the $M$ are constants.
 
-The functions $S_n$ can be reduced to a small number by the mediation of algebraic functions. To this end we form
+The functions $S_n$ can be reduced to a small number with the help of algebraic functions. To do this, we form
 \[
 d(x-\alpha)^n\sqrt{f(x)} = \frac{n(x-\alpha)^{n-1}f(x) + (x-\alpha)^n\frac{1}{2}f'(x)}{\sqrt{f(x)}},
 \]
-and if we set in it
+and when we substitute
 \[
 f(x) = f(\alpha) + (x-\alpha)f'(\alpha) + \frac{(x-\alpha)^2}{2}f''(\alpha) + \frac{(x-\alpha)^3}{6}f'''(\alpha) + \frac{(x-\alpha)^4}{24}f''''(\alpha),
 \]
 \[
-f'(x) = f'(\alpha) + (x-\alpha)f''(\alpha) + \frac{(x-\alpha)^2}{2}f'''(\alpha) + \frac{(x-\alpha)^3}{6}f''''(\alpha),
+f'(x) = f'(\alpha) + (x-\alpha)f''(\alpha) + \frac{(x-\alpha)^2}{2}f'''(\alpha) + \frac{(x-\alpha)^3}{6}f''''(\alpha)
 \]
-there follows
+into it, we get
 \weq{2}{\begin{aligned}
 (x-\alpha)^n\sqrt{f(x)}
   &= nf(\alpha)S_{n-1} + \left(n+\frac{1}{2}\right)f'(\alpha)S_n \\

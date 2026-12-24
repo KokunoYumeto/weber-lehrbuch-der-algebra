@@ -1,33 +1,21 @@
 % !PRINTED 378
 \weberpage{378}
 %<<CONT
-roots of (9) and only these, if in (8) one combines the roots
-$x'$, $x''$ of (7) in pairs; and from this (6) follows.
+the roots of (9), and only those, by combining the roots $x'$, $x''$ of (7) in pairs in (8), and (6) follows.
 
-By (6) it only remains to determine the function $\psi(D,m)$ for the
-case that $m=q^k$ is a power of a prime $q$ that does not
-divide $Q$. We use the symbol $(D,n)$ in
-the sense explained in \S\,85, and we distinguish three cases:
+By (6) we need only determine the function $\psi(D,m)$ when $m=q^k$ is a power of a prime $q$ not dividing $Q$. We use the symbol $(D,n)$ in the sense explained in \S~85 and distinguish three cases:
 
-1) If $q$ divides $\Delta$, then $(D,q)=0$, and the congruence
- (3) has a solution only when $k=1$; namely, according
-as $D$ is even or odd, $x\equiv 0$ or $\equiv q \pmod{2q}$,
-while there is no solution when $k>1$, and this holds also for
-$q=2$. For in that case $Q$ would have to be odd and $\Delta$ divisible by 4,
-consequently $x$ even. But the congruence
+1) If $q$ divides $\Delta$, then $(D,q)=0$, and congruence (3) has a solution only when $k=1$: namely, according as $D$ is even or odd, we have $x\equiv 0$ or $\equiv q \pmod{2q}$. It has no solution when $k>1$, and this holds also for $q=2$. For in this case $Q$ would have to be odd and $\Delta$ divisible by 4, so $x$ would be even. But the congruence
 \[ \left(\frac{x}{2}\right)^2 \equiv Q^2\,\frac{\Delta}{4} \pmod{2^k} \]
 is solvable only for $k=1$, since $\Delta:4$ is not a discriminant.
 
-2) If $(D,q)=-1$, then the congruence (3) is not solvable,
-because in that case $D$ is a quadratic non-residue of $q$ or (for $q=2$)
-of 8.
+2) If $(D,q)=-1$, then congruence (3) is not solvable, because $D$ is a quadratic nonresidue modulo $q$ or (for $q=2$) modulo 8.
 
-3) If $(D,q)=+1$, then $D$ is a quadratic residue of $q$
-(or of 8), and the congruence,
+3) If $(D,q)=+1$, then $D$ is a quadratic residue modulo $q$ (or modulo 8), and the congruence
 \[ x^2 \equiv D \quad \operatorname{mod}\ 4q^k \]
-has, as is known from number theory, \gesperrt{two roots}.
+has \gesperrt{two roots}, as we know from number theory.
 
-We collect these results in a survey as follows:
+We summarize these results as follows:
 \[
 \begin{array}{rcll}
 \text{If }1) & (D,q)=0, & \text{then} & \psi(D,q)=1,\quad\psi(D,q^k)=0\quad(k>1),\\[0.4em]
@@ -37,17 +25,11 @@ We collect these results in a survey as follows:
 & \left.\begin{array}{l}\psi(D,q^k)=0\\[0.3em]\psi(D,q^k)=2\end{array}\right\}\quad(k\geqq 1),
 \end{array}
 \]
-to which there is still to be added:
+to which we add
 \[ \psi(D,1)=1. \]
 
-By (5), therefore, $\psi(D,m)$ is always equal to zero when
-a prime divides $m$ for which $(D,q)=-1$, or when
-a prime factor of $D$ divides $m$ more than once.
+By (6), therefore, $\psi(D,m)$ is always zero if $m$ has a prime divisor for which $(D,q)=-1$, or if a prime factor of $D$ divides $m$ more than once.
 
-In the other cases $\psi(D,q)$ is a power of 2, whose
-exponent is equal to the number of primes that divide $m$, but
-not $D$.
+In the other cases $\psi(D,m)$ is a power of 2 whose exponent is the number of primes dividing $m$ but not $D$.
 
-Between the symbols $\psi(D,m)$ and $(D,m)$ there subsists the
-following general relation, always under the assumption
-that $m$ is relatively prime to $Q$:
+Between the symbols $\psi(D,m)$ and $(D,m)$ there is the following general relation, still under the assumption that $m$ is relatively prime to $Q$:

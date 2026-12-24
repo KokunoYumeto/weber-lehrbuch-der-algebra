@@ -1,33 +1,21 @@
 % !PRINTED 564
 \weberpage{564}
 %<<CONT
-hence $\xi$, $\xi_2$, $\xi_4$ are the roots of the cubic equation
+Thus $\xi$, $\xi_2$, $\xi_4$ are the roots of the cubic equation
 \weq{16}{x^3 - \zeta x^2 - x - 1 + \zeta = 0.}
 
 \weberpar{169}{Reduction of the cyclotomic equation to pure equations.}
 
-\gesperrt{Gauss}, already in his first exposition in the disq.
-arithm., reduced the cyclotomic equations directly to \gesperrt{pure equations}
-by the use of the resolvents\footnote{\gesperrt{Gauss}, disq. arithm. art.~359, 360; disq. circa aequationes puras ulterior evolutio, Werke vol.~II. \gesperrt{Lagrange}, rés. des équations numériques. \gesperrt{Jacobi}, ``Ueber die Kreistheilung und ihre Anwendung in der Zahlentheorie''. Werke vol.~6. \gesperrt{Kummer}, Crelle's Journal, vol.~35 and Abhandl. d. Berl. Akademie 1856. \gesperrt{Eisenstein} and \gesperrt{Cauchy} are also to be mentioned. The theory of cyclotomy is presented in connected form, accompanied by the historical references, in the book by \gesperrt{Bachmann}, ``Die Lehre von der Kreistheilung''. Leipzig 1872.}. To
-carry this out, we set
+In his very first account, in the disq. arithm., \gesperrt{Gauss} used the resolvents to reduce the cyclotomic equations directly to \gesperrt{pure equations}\footnote{\gesperrt{Gauss}, disq. arithm. art.~359, 360; disq. circa aequationes puras ulterior evolutio, Werke vol.~II. \gesperrt{Lagrange}, rés. des équations numériques. \gesperrt{Jacobi}, ``Ueber die Kreistheilung und ihre Anwendung in der Zahlentheorie''. Werke vol.~6. \gesperrt{Kummer}, Crelle's Journal, vol.~35 and Abhandl. d. Berl. Akademie 1856. We should also mention \gesperrt{Eisenstein} and \gesperrt{Cauchy}. A connected account of the theory of cyclotomy, with historical references, can be found in \gesperrt{Bachmann}'s book ``Die Lehre von der Kreistheilung''. Leipzig 1872.}. To do this, we set
 \[ n - 1 = m, \]
-and denote, as in the preceding chapter, by $\varepsilon$ a primitive
-$m$th root of unity, and by $r, r_1, r_2 \ldots r_{m-1}$ the $n$th roots of unity
-in the order fixed above. The \gesperrt{Lagrange}
-resolvents are then
+and denote, as in the preceding chapter, a primitive $m^{\text{th}}$ root of unity by $\varepsilon$ and the $n^{\text{th}}$ roots of unity in the order fixed above by $r, r_1, r_2 \ldots r_{m-1}$. The resolvents of \gesperrt{Lagrange} are then
 \[ (\varepsilon^\lambda, r) = \sum\limits_{0,\,n-2}^{h} \varepsilon^{\lambda h} r_h = \sum\limits_{0,\,n-2}^{h} \varepsilon^{\lambda h} r^{g^h}, \]
-in which $\lambda$ is an arbitrary exponent taken with respect to the modulus $m$.
+where $\lambda$ is an arbitrary exponent taken modulo $m$.
 
-If we set $g^h = s$, so that $h \equiv \ind s \pmod{m}$, we may
-also write
+If we set $g^h = s$, so that $h \equiv \ind s \pmod{m}$, we may also write
 \weq{1}{(\varepsilon^\lambda, r) = \sum\limits_{1,\,n-1}^{s} \varepsilon^{\lambda\,\ind s} r^s.}
 
-The basis for the further reduction of these expressions
-is the computation of the product of two such resolvents.
-We denote by $\mu$ a second number like $\lambda$, and understand
-by $s$ and $t$ two symbols which, independently of one another, each
-run through a system of residues with respect to the modulus $n$, with the exclusion
-of zero.
+The next step in reducing these expressions rests on calculating the product of two such resolvents. We denote by $\mu$ a second number like $\lambda$ and let $s$ and $t$ each run independently through a system of residues modulo $n$, omitting zero.
 
 Then
 \[ (\varepsilon^\lambda, r)(\varepsilon^\mu, r) = \sum\limits^{s} \sum\limits^{t} r^{(s+t)} \varepsilon^{\lambda\,\ind s + \mu\,\ind t}. \]

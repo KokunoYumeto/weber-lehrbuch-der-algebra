@@ -1,29 +1,23 @@
 % !PRINTED 379
 \weberpage{379}
-Let $\varepsilon$ run through all the divisors of $m$ (1 and $m$
-included) and $e^2$ through all the square divisors of $m$; then
+Let $\varepsilon$ run through all the divisors of $m$ (including 1 and $m$), and $e^2$ through all the square divisors of $m$. Then
 \weq{10}{\sum\limits^{e^2}\ \psi\!\left(D,\frac{m}{e^2}\right) = \sum\limits^{\varepsilon}\ (D,\varepsilon).}
 
-If this relation is correct for two numbers $m'$, $m''$ that have no
-common divisor, then it follows for $m=m'm''$. For if
-$e'$, $\varepsilon'$ and $e''$, $\varepsilon''$ have the same meaning for $m'$ and $m''$ as
-$e$, $\varepsilon$ have for $m$, then $\varepsilon=\varepsilon'\varepsilon''$ are the divisors and $e^2=e'^2e''^2$ the square divisors of $m=m'm''$. But by (6) and
-\S\,85, (8) we have:
+If this relation holds for two numbers $m'$, $m''$ with no common divisor, then it holds for $m=m'm''$. For if $e'$, $\varepsilon'$ and $e''$, $\varepsilon''$ have the same meaning for $m'$ and $m''$ as $e$, $\varepsilon$ have for $m$, then $\varepsilon=\varepsilon'\varepsilon''$ give the divisors and $e^2=e'^2e''^2$ the square divisors of $m=m'm''$. But by (6) and \S~85, (8),
 \[ \sum\limits^{e'^2}\ \sum\limits^{e''^2}\ \psi\!\left(D,\frac{m'}{e'^2}\right)\psi\!\left(D,\frac{m''}{e''^2}\right) = \sum\limits^{e^2}\ \psi\!\left(D,\frac{m}{e^2}\right), \]
 \[ \sum\limits^{\varepsilon'}\ \sum\limits^{\varepsilon''}\ (D,\varepsilon')(D,\varepsilon'') = \sum(D,\varepsilon). \]
 
-Accordingly we need only prove the relation (10) under the
-assumption that $m=q^k$ is a prime power.
+So we need only prove relation (10) on the assumption that $m=q^k$ is a prime power.
 
-But under this assumption we have:
+But under this assumption we have
 \[
 \begin{aligned}
-\frac{n}{e^2}&=q^{k-2s}, & 0&\leqq s \leqq \frac{k}{2},\\
+\frac{m}{e^2}&=q^{k-2s}, & 0&\leqq s \leqq \frac{k}{2},\\
 \varepsilon&=q^s, & s&=0,1,2,\dots,k.
 \end{aligned}
 \]
 
-If now
+Now if
 
 \[
 \begin{aligned}
@@ -33,11 +27,8 @@ If now
 &3. & (D,q)&=1, & &\text{\dito} & \sum\limits^{s}\ \psi(D,q^{k-2s}) &= k+1,
 \end{aligned}
 \]
-and in the three cases just as large a value is obtained for the sum
-\[ \sum\limits_{0,\,k}^{s}\ (D,q^s); \]
-for in case 1. only the term of this sum corresponding to $s=0$
-has the value 1, the others vanish; in case 2.
-the terms corresponding to the even $s$ have the value $+1$,
-the others the value $-1$, and in case 3. all $k+1$ terms have the value $+1$.
+then in the three cases the sum
+\[ \sum\limits_{0,\,k}^{s}\ (D,q^s) \]
+has the same value. For in case 1, only the term corresponding to $s=0$ has the value 1; the others vanish. In case 2, the terms corresponding to even $s$ have the value $+1$, the others the value $-1$, and in case 3, all the $k+1$ terms have the value $+1$.
 
-The relation (10) is thus proved in general.
+This proves relation (10) in general.

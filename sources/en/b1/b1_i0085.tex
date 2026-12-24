@@ -1,15 +1,14 @@
 % !PRINTED 60
 \weberpage{60}
 %<<CONT
-$\alpha_1+\alpha_2+\ldots+\alpha_m=\nu$,
-the \gesperrt{derivatives of order $\nu$ of the function $\Phi$}.
+$\alpha_1+\alpha_2+\ldots+\alpha_m=\nu$, the \gesperrt{derivatives of order $\nu$ of the function $\Phi$}.
 
-They are also written, according to the notation usual in differential calculus, as
+They are also written as follows, in the notation usual in differential calculus:
 \weq{5}{D_{\alpha_1,\alpha_2\ldots\alpha_m}\Phi
  =
 \frac{\partial^\nu\Phi}{\partial x_1^{\alpha_1}\partial x_2^{\alpha_2}\ldots\partial x_m^{\alpha_m}}.}
 
-The law of formation of the derivatives can be summarised in the following propositions, where for brevity we omit the indices on the symbol $D$.
+The rule for forming the derivatives can be summed up in the following theorems; for brevity we leave out the indices on the symbol $D$.
 
 I. \gesperrt{If $C$ is a constant, then}
 \[
@@ -20,27 +19,27 @@ II. \gesperrt{If $\Phi$ and $\Psi$ are any two functions, then}
 \[
 D(\Phi+\Psi)=D\Phi+D\Psi.
 \]
-Both follow immediately from (4).
+Both follow directly from (4).
 
-Thus we can easily form the derived functions in general if we know them for the special case in which $\Phi$ is a product of powers, that is, if we know
+Thus we can easily form the derivatives in general if we know them for the special case in which $\Phi$ is a product of powers, that is, if we know
 \[
 D_{\alpha_1,\alpha_2\ldots\alpha_m}(x_1^{\mu_1}x_2^{\mu_2}\ldots x_m^{\mu_m}),
 \]
-where the $\mu$ are arbitrary non-negative exponents.
+where the $\mu$ are arbitrary nonnegative exponents.
 
-But
+Now
 \[
  (x_1+\xi_1)^{\mu_1}
  =\sum\limits^{\alpha_1}\frac{\Pi(\mu_1)}{\Pi(\alpha_1)\Pi(\mu_1-\alpha_1)}
 \xi_1^{\alpha_1}x_1^{\mu_1-\alpha_1},
 \]
-and therefore
+and consequently
 \weq{6}{\begin{aligned}
 &(x_1+\xi_1)^{\mu_1}\ldots(x_m+\xi_m)^{\mu_m}\\
 &=\sum\limits^{\alpha_1\ldots\alpha_m}
-\frac{\Pi(\mu_1)\ldots\Pi(\mu_m)x_1^{\mu_1-\alpha_1}\ldots x_m^{\mu_m-\alpha_m}}{\Pi(\mu_1-\alpha_1)\ldots\Pi(\mu_m-\alpha_m)\Pi(\alpha_1)\ldots\Pi(\alpha_m)}  \xi_1^{\alpha_1}\ldots\xi_m^{\alpha_m},
+\frac{\Pi(\mu_1)\ldots\Pi(\mu_m)x_1^{\mu_1-\alpha_1}\ldots x_m^{\mu_m-\alpha_m}}{\Pi(\mu_1-\alpha_1)\ldots\Pi(\mu_m-\alpha_m)\Pi(\alpha_1)\ldots\Pi(\alpha_m)}  \xi_1^{\alpha_1}\ldots\xi_m^{\alpha_m}.
 \end{aligned}}
-and comparison with (4) and (6) therefore gives
+Comparing (4) and (6) therefore gives
 \weq{7}{\begin{aligned}
 &D_{\alpha_1\ldots\alpha_m}(x_1^{\mu_1}\ldots x_m^{\mu_m})\\
 &\quad =
@@ -49,4 +48,4 @@ x_1^{\mu_1-\alpha_1}\ldots x_m^{\mu_m-\alpha_m}
 \end{aligned}}
 as long as $\alpha_1\leqq\mu_1\ldots\alpha_m\leqq\mu_m$. On the other hand,
 \weq{8}{D_{\alpha_1\ldots\alpha_m}(x_1^{\mu_1}\ldots x_m^{\mu_m})=0,}
-as soon as one of the indices $\alpha$ is greater than the corresponding exponent $\mu$.
+whenever one of the indices $\alpha$ is greater than the corresponding exponent $\mu$.

@@ -1,42 +1,36 @@
 % !PRINTED 206
 \weberpage{206}
-
-The principal denominator of the fractions occurring in (1):
+The common denominator of the fractions in (1),
 \[
-\prod\limits^{\nu} \vartheta_{g_1,g_2}\left(u + \frac{2\nu}{n}\right) = \pm \prod\limits^{\nu} \vartheta_{g_1,g_2}\left(u + \frac{\nu}{n}\right)
+\prod\limits^{\nu} \vartheta_{g_1,g_2}\left(u + \frac{2\nu}{n}\right) = \pm \prod\limits^{\nu} \vartheta_{g_1,g_2}\left(u + \frac{\nu}{n}\right),
 \]
-is, by the last formulae of \S\,33, equal, apart from a constant
-factor, to
+is, by the last formulas of \S~33, equal apart from a constant factor to
 \[
-\vartheta_{g_1,g_2}(nu, n\omega),
+\vartheta_{g_1,g_2}(nu, n\omega).
 \]
-and if we therefore set the sum (1) equal to
-\weq{2}{\frac{\Phi(u)}{\vartheta_{g_1,g_2}(nu, n\omega)}}
-then $\Phi(u)$ is an \gesperrt{integral} transcendental function of $u$.
-Now we have
+Hence if we put the sum (1) equal to
+\weq{2}{\frac{\Phi(u)}{\vartheta_{g_1,g_2}(nu, n\omega)},}
+then $\Phi(u)$ is an \gesperrt{integral} transcendental function of $u$. Now
 \[
-\frac{\vartheta_{11}\left(u + \frac{2\nu+1}{u}\right)}{\vartheta_{g_1,g_2}\left(u + \frac{2\nu+1}{u}\right)} = (-1)^{g_1+1} \frac{\vartheta_{11}\left(u + \frac{2\nu+n+1}{n}\right)}{\vartheta_{g_1,g_2}\left(u + \frac{2\nu+n+1}{n}\right)}
+\frac{\vartheta_{11}\left(u + \frac{2\nu+1}{n}\right)}{\vartheta_{g_1,g_2}\left(u + \frac{2\nu+1}{n}\right)} = (-1)^{g_1+1} \frac{\vartheta_{11}\left(u + \frac{2\nu+n+1}{n}\right)}{\vartheta_{g_1,g_2}\left(u + \frac{2\nu+n+1}{n}\right)}
 \]
-and $\nu$ runs, simultaneously with $\nu + \frac{1}{2}(n+1)$, through a complete system of residues with respect to $n$. From this it follows by (1) and (2) that
+and $\nu$ and $\nu + \frac{1}{2}(n+1)$ at the same time each run through a complete system of residues modulo $n$. It follows from (1) and (2) that
 \weq{3}{\Phi\left(u + \frac{1}{n}\right) = -e^{-\frac{4\nu'\pi i}{n}} \Phi(u)}
 and similarly
 \weq{4}{\Phi(u + \omega) = -e^{-n\pi i(2u+\omega)} \Phi(u).}
 
-From this it follows that the function $\Phi(u)$ is a $t$-function with the periods $1/n$, $\omega$, which is determined by the conditions (3), (4)
-up to a factor independent of $u$ and can be expressed by
-a $\vartheta$-function (\S\,19). One sees easily that
-the conditions (3), (4) are satisfied by the function
+It follows that $\Phi(u)$ is a $t$-function with periods $1/n$, $\omega$, which is determined by conditions (3), (4) up to a factor independent of $u$ and can be expressed by a $\vartheta$-function (\S~19). It is easy to see that conditions (3), (4) are satisfied by the function
 \[
-e^{-4\pi i\nu' u} \vartheta_{11}(nu - 4\nu'\omega, n\omega)
+e^{-4\pi i\nu' u} \vartheta_{11}(nu - 2\nu'\omega, n\omega),
 \]
-so that there results:
+so that
 \weq{5}{\sum\limits^{\nu} e^{\frac{8\nu\nu'\pi i}{n}} \frac{\vartheta_{11}\left(u + \frac{2\nu}{n}\right)}{\vartheta_{g_1,g_2}\left(u + \frac{2\nu}{n}\right)} = Ce^{-4\pi i\nu' u} \frac{\vartheta_{11}(nu - 2\nu'\omega, n\omega)}{\vartheta_{g_1,g_2}(nu, n\omega)}.}
 
-The determination of the constant $C$ can easily be carried out if one multiplies on the right and on the left by
+We can easily determine the constant $C$ by multiplying both sides by
 \[
 \vartheta_{g_1,g_2}(u)
 \]
-and then sets
+and then setting
 \[
 u = \frac{(1-g_2) + (1-g_1)\omega}{2}.
 \]

@@ -2,43 +2,43 @@
 \weberpage{493}
 %<<CONT
 \[
-\begin{pmatrix} 0, & 1, & 2 \dots m-2 \\ b_0, & b_1, & b_2 \dots b_{m-2} \end{pmatrix}
+\begin{pmatrix} 0, & 1, & 2 \dots m-2 \\ b_0, & b_1, & b_2 \dots b_{m-2} \end{pmatrix},
 \]
-can be represented, and is therefore a permutation of at most $m-1$ digits. Since now also
+so it is a permutation of at most $m-1$ digits. Since we also have
 \[
-\pi = \pi_1(m-1, a_{m-1})
+\pi = \pi_1(m-1, a_{m-1}),
 \]
-it follows from this by complete induction
+it follows by complete induction
 
-1. \gesperrt{that every permutation can be decomposed (and indeed in infinitely many different ways) into transpositions.}
+1. \gesperrt{that every permutation can be decomposed into transpositions (and in infinitely many different ways)}.
 
 And from this it follows further:
 
-2. \gesperrt{If a permutation group of $m$ digits contains all transpositions with one fixed digit, e.\,g.:
+2. \gesperrt{If a permutation group on $m$ digits contains all transpositions with a fixed digit, for example}
 \[
-(0,1), (0,2) \dots (0, m-1)
+(0,1), (0,2) \dots (0, m-1),
 \]
-then it is identical with the symmetric group.}
+\gesperrt{then it is identical with the symmetric group}.
 
-For such a group, as one recognises from the composition
+For, as we can see from the composition
 \[
-(1,2) = (0,1)(0,2)(0,1)
+(1,2) = (0,1)(0,2)(0,1),
 \]
-contains also all the other transpositions, and by 1. all the permutations of the symmetric group can be composed from these.
+such a group also contains all the other transpositions, and by 1 all the permutations of the symmetric group can be composed from them.
 
-A permutation $\pi$ is called \gesperrt{cyclic} if the digits can be so arranged in a sequence that by $\pi$ each digit passes into the following one, and the last again into the first, thus e.\,g.
+A permutation $\pi$ is called \gesperrt{cyclic} if the digits can be arranged in a sequence so that $\pi$ takes each digit into the next and the last back into the first, as in the example
 \[
 \begin{pmatrix} 0, & 1, & 2 \dots m-2, & m-1 \\ 1, & 2, & 3 \dots m-1, & 0 \end{pmatrix};
 \]
-such cyclic permutations are denoted more simply, by setting the digits of the cycle next to one another, by
+such cyclic permutations are denoted more simply by writing the digits of the cycle next to each other, as
 \[
 (0, 1, 2 \dots m-1).
 \]
 
-Here it is indifferent with which digit one begins; one could therefore also write
+It makes no difference which digit we start with; we could therefore also write
 \[
 (1, 2 \dots m-1, 0)
 \]
-in its place. The following theorem now holds:
+for it. We now have the following theorem:
 
-3. \gesperrt{Every permutation $\pi$ can be decomposed, and indeed in only one way, into a sequence of cyclic permutations, so that no two of these cycles have a digit in common.}
+3. \gesperrt{Every permutation $\pi$ can be decomposed, in just one way, into a sequence of cyclic permutations, no two of which have a digit in common}.

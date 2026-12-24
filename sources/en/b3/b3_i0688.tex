@@ -1,39 +1,23 @@
 % !PRINTED 657
 \weberpage{657}
 %<<CONT
-and herein lies the proof of the following principal theorem, which
-one obtains by setting $t = \tau_1$.
+This contains the proof of the following main theorem, which we get by putting $t = \tau_1$.
 
-6. \gesperrt{If $e_1 = 1$, then $F'(\tau)$ is not divisible by
-$\pi_1$. Otherwise $F'(\tau)$ is divisible by $\pi_1^{e_1-1}$, but not
-by $\pi_1^{e_1}$. The same holds of the remaining prime factors of
-$(z-c)$, and consequently $F'(\tau)$ is coprime to all prime factors
-$z-c$ in $Z$ which are not divisible by the square of a prime factor
-in $\Omega$.}
+6. \gesperrt{If $e_1 = 1$, then $F'(\tau)$ is not divisible by $\pi_1$. Otherwise $F'(\tau)$ is divisible by $\pi_1^{e_1-1}$ but not by $\pi_1^{e_1}$. The same holds for the other prime factors of $(z-c)$, so $F'(\tau)$ is relatively prime to all prime factors $z-c$ in $Z$ that are not divisible by the square of a prime factor in $\Omega$.}
 
-There is therefore only a finite number of prime factors $(z-c)$ that
-are divisible by a higher than the first power of a prime factor in
-$\Omega$, and $F'(\tau)$, decomposed into prime factors, is the
-product of all the factors $\pi^{e-1}$, when $\pi^e$ is the highest
-power of $\pi$ dividing $N(\pi) = z - c$.
+Thus there are only finitely many prime factors $(z-c)$ divisible by a power of a prime factor in $\Omega$ higher than the first, and $F'(\tau)$, decomposed into prime factors, is the product of all factors $\pi^{e-1}$, where $\pi^e$ is the highest power of $\pi$ dividing $N(\pi) = z - c$.
 
-The functional $F'(\tau)$ is called the \gesperrt{branch functional} of the
-field $\Omega$.
+The functional $F'(\tau)$ is called the \gesperrt{branch functional} of the field $\Omega$.
 
-For the absolute norm of the branch functional we obtain:
+For the absolute norm of the branch functional we get
 \weq{24}{N_a F'(\tau) = \prod (z-c)^{e_1-1+e_2-1+\cdots},}
-in which the product $\prod$ extends over all linear factors $(z-c)$
-that are divisible by a higher than the first power of a prime
-factor.
+where the product $\prod$ extends over all linear factors $(z-c)$ that are divisible by a power of a prime factor higher than the first.
 
-We can show further that this absolute norm is nothing other than the
-\gesperrt{field discriminant} $D$.
+We can go on to show that this absolute norm is nothing other than the \gesperrt{field discriminant} $D$.
 
-In order to prove this, we set:
-\weq{25}{\tau^k = u_{k,1}\omega_1 + u_{k,2}\omega_2 + \cdots + u_{k,n}\omega_n,}
-in which the $u_{k,1}, u_{k,2}, \ldots, u_{k,n}$ are homogeneous
-functions of degree $k$ in $t_1, t_2, \ldots, t_n$, and the
-determinant
+To prove this, we put
+\weq{25}{\tau^k = u_{1,k}\omega_1 + u_{2,k}\omega_2 + \cdots + u_{n,k}\omega_n,}
+where the $u_{1,k},u_{2,k},\ldots,u_{n,k}$ are homogeneous functions of the $k$th degree in $t_1, t_2, \ldots, t_n$, and the determinant
 \weq{26}{U =
 \begin{vmatrix}
 u_{1,0}, & u_{2,0}, & \ldots, & u_{n,0} \\
@@ -43,8 +27,6 @@ u_{1,n-1}, & u_{2,n-1}, & \ldots, & u_{n,n-1}
 \end{vmatrix}}
 is a unit.
 
-For if $U$ were not a unit, it would have at least one linear factor
-$z-c$, and one could determine the integral rational holomorphic
-functionals $y_0, y_1, \ldots, y_{n-1}$ in such a way that
+For if $U$ were not a unit, it would have at least one linear factor $z-c$, and we could choose integral rational holomorphic functionals $y_0, y_1, \ldots, y_{n-1}$ so that
 \[ u_{r,0}y_0 + u_{r,1}y_1 + \cdots + u_{r,n-1}y_{n-1} \equiv 0 \pmod{z-c} \]
-would hold without all the $y_s$ being divisible by $z-c$.
+held without all the $y_s$ being divisible by $z-c$.

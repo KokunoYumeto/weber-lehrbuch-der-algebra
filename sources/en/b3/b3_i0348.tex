@@ -1,7 +1,7 @@
 % !PRINTED 327
 \weberpage{327}
 %<<CONT
-according to the algorithm of the greatest common divisor. For from the congruences
+by the algorithm for the greatest common divisor. For from the congruences
 \[
 \begin{aligned}
 D &\equiv D' \pmod{4n}, \\
@@ -11,45 +11,45 @@ n' &\equiv n'' \pmod{D''}, \\
 &\cdots\cdots\cdots\cdots
 \end{aligned}
 \]
-one can determine the sequence of numbers
+we can choose the sequence of numbers
 \[
 D', \quad 2n', \quad D'', \quad 2n'', \quad \dots
 \]
-in such a way that each following one is smaller in absolute value than the preceding one, so long as none of the numbers $n'$, $n''$, $n'''$, $\dots$ has become equal to $\pm 1$.
+so that each is smaller in absolute value than the one before it, as long as none of the numbers $n'$, $n''$, $n'''$, $\dots$ has become $\pm 1$.
 
-If $D$ is not a square number, then a number $\beta$ can always be determined so that
+If $D$ is not a square, we can always choose a number $\beta$ so that
 \weq{21}{(D, \beta) = -1.}
 
-For if $\Delta$ is the fundamental discriminant associated with $D$ and $\beta$ is relatively prime to $D$, then (by 9)
+For if $\Delta$ is the associated fundamental discriminant of $D$ and $\beta$ is relatively prime to $D$, then (by 9)
 \[
 (D, \beta) = (\Delta, \beta).
 \]
 
-If $\Delta = \delta \Delta'$ and $\delta$ is a prime discriminant, and therefore relatively prime to $\Delta'$, then $\beta_0$ can be assumed in such a way that
+If $\Delta = \delta \Delta'$ and $\delta$ is a prime discriminant and hence relatively prime to $\Delta'$, we can choose $\beta_0$ so that
 \[
 (\delta, \beta_0) = -1
 \]
-holds [by (10) and (11)], and $\beta$ can be determined from the two congruences
+holds [by (10) and (11)], and we can determine $\beta$ from the two congruences
 \[
 \begin{aligned}
 \beta &\equiv \beta_0 \pmod{\delta}, \\
 &\equiv 1 \pmod{\Delta'}.
 \end{aligned}
 \]
-Then one obtains, by (12),
+Then by (12) we get
 \[
 (D, \beta) = (\delta, \beta_0) = -1.
 \]
 
-If one lets $s$ run through a complete system of residues with respect to the modulus $D$ and sets
+If we let $s$ run through a complete system of residues modulo $D$ and set
 \[
 S = \sum\limits^{s}(D, s),
 \]
-then multiplication by $(D, \beta)$ gives
+multiplying by $(D, \beta)$ gives
 \[
--S = \sum\limits^{s}(D, \beta s),
+-S = \sum\limits^{s}(D, \beta s).
 \]
-and since $\beta s$ runs through a system of residues at the same time as $s$, it follows that
+Since $\beta s$ runs through a system of residues along with $s$, it follows that
 \weq{22}{S = 0.}
 
-From this it follows:
+It follows that:

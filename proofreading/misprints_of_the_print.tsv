@@ -1,17 +1,22 @@
 volume	printed page	the print has	read	note	languages
 I	9	$a+h\mu$ in $\mathfrak{B}$	$a+h\mu$ in $B$	the class $B$ of the cut $(A,B)$	both
+I	15	zwischen $\alpha-\varepsilon$ und $\alpha$	zwischen $\alpha-\varepsilon$ und $\alpha+\varepsilon$	for $x_n=\alpha+\frac1n$ no term lies between $\alpha-\varepsilon$ and $\alpha$	both
 I	20	gestellt werden	gestellt wird		German
 I	42	dass es die	dass die		German
 I	45	Binominalcoëfficienten	Binomialcoëfficienten		German
 I	46	$F(x)$	$f(x)$	the function sought is $f(x)$ in (1) and (4)	both
+I	46	$\nu$ ersten Gleichungen	$\nu+1$ ersten Gleichungen	there are $\nu+1$ multipliers, $B_0^{(\nu)}$ to $B_\nu^{(\nu)}$	both
 I	63	(4)	(3)	the special case is that of (3)	both
+I	63	$\Phi_\nu(\xi,x)$	$\Phi_\nu(x,\xi)$	in (7), which is of degree $\nu$ in $\xi$; compare (8) and (10)	both
+I	73	$\nu-1$ Zeilenvertauschungen, die $\nu$te Zeile; $\mu-1$ Vertauschungen der Colonnen, die $\mu$te Colonne	$\mu-1$ Zeilenvertauschungen, die $\mu$te Zeile; $\nu-1$ Vertauschungen der Colonnen, die $\nu$te Colonne	in $a_\nu^{(\mu)}$ the upper index numbers the row (\S~21); the result is the same	both
 I	79	$a_{\alpha_1}^{(\beta_1)},a_{\alpha_2}^{(\beta_2)}$	$a_{\alpha_1}^{(\beta_1)}a_{\alpha_2}^{(\beta_2)}$	a comma within the product	both
 I	93	$A_k^{(i)}B^{(i)}$	$A_k^{(i)}B_h^{(i)}$	corrected by Weber, II, p.~795	both
 I	99	$[\alpha_1,\alpha_2\ldots\alpha_n]$	$[\alpha_1,\alpha_2,\alpha_4\ldots\alpha_n]$	in the third line of (6)	both
-I	100	$\alpha_n^{n-1}$	$\alpha_n^{n-2}$	second column, last row	both
+I	100	$\alpha_n^{n-1},\alpha_n^{n-1}$	$\alpha_n^{n-1},\alpha_n^{n-2}$	third column, last row	both
 I	100	$x_1=\alpha_1$	$x=\alpha_1$		both
 I	104	$\frac{a_2}{x}$	$\frac{a_2}{x^2}$		both
 I	110	$b^2+c^2>b^2$	$b^2+c^2\geqq b^2$	for $c=0$ one of the two quantities is $0$; it is enough that neither is negative	both
+I	110	$\sqrt{b^2+c^2}>\sqrt{b^2}$	$\sqrt{b^2+c^2}\geqq\sqrt{b^2}$	for the same reason	both
 I	117	$3\sqrt{\frac{-b}{2}+\sqrt R}$	$3\sqrt[3]{\frac{-b}{2}+\sqrt R}$	corrected by Weber, II, p.~795	both
 I	118	(6)	(1)	the cubic equation is (1)	both
 I	119	Collectet	Collected		both
@@ -33,8 +38,11 @@ I	172	$(n+1)\nu_{n-1}$	$(n-1)\nu_{n-1}$	corrected by Weber, II, p.~795	both
 I	182	$\psi(x_1, x_2, \ldots x_n)$	$\psi(x_1, x_2, \ldots x_m)$	there are $m$ variables; corrected by Weber, p.~654	both
 I	182	$y_1$	$Y_1$		both
 I	185	$\Phi(x_i')$	$\Phi'(x_i')$	corrected by Weber, II, p.~795	both
+I	185	$F''(x_ix_k)$	$F''(x_i,x_k)$	in (3), a comma is missing	both
 I	190	$(n-1)a'_1$	$a'_1$	the form (2) has no binomial coefficients; corrected by Weber, II, p.~795	both
+I	190	$(x'\beta'_k)=r(x\beta_k)$	$(x\beta_k)=r(x'\beta'_k)$	(13) by (9); (18) has it right	both
 I	191	$a_2\frac{1}{x^2}\cdots$	$a_2\frac{1}{x^2}+\cdots$		both
+I	191	$(\alpha'_h\beta'_k)=r(\alpha_h\beta_k)$	$(\alpha_h\beta_k)=r(\alpha'_h\beta'_k)$	in (14), likewise	both
 I	192	$C(x', y' a')$	$C(x', y', a')$		both
 I	194	$-9:\sqrt{-3D}$	$+9:\sqrt{-3D}$	corrected by Weber, II, p.~795	both
 I	195	$A_2\,y$	$A_1\,y$	in the second factor, as $A_1^2-4A_0A_2=-3D$	both
@@ -44,30 +52,46 @@ I	200	\S.\,67	\S.\,61	the formula is (23) on p.~192; corrected by Weber, II, p.~
 I	202	$v_1$	$u$	in both formulas; corrected by Weber, II, p.~795	both
 I	213	$\Phi(\tau,k)$	$\Phi(\tau,\xi)$	corrected by Weber, II, p.~795	both
 I	214	$+\cdots$	$-\cdots$	as in (14)	both
+I	216	$0,\ -\frac{n-1}{n}a_1\ldots,\ -\frac1na_{n-1}$	$-\frac{n-1}{n}a_1,\ -\frac{n-2}{n}a_2\ldots,\ -\frac1na_{n-1}$	the functions $F_0,\ldots,F_{n-2}$ are $n-1$ in number	both
 I	221	$\frac{2}{3}t_0H$	$\frac{2}{9}t_0H$	corrected by Weber, II, p.~795	both
 I	222	$-q_0$, $+q_0$	$+q_0$, $-q_0$	corrected by Weber, II, p.~795	both
+I	222	$-hA_0\sqrt[3]{3\varrho}-\frac{1}{h\sqrt[3]{3\varrho}}$	$-hA_0\sqrt[3]{3\varrho}+\frac{1}{h\sqrt[3]{3\varrho}}$	as (16) has it	both
 I	233	$5D$, $\sqrt{5D}$	$\frac{1}{5}D$, $\sqrt{\frac{1}{5}D}$	corrected by Weber, II, p.~795	both
 I	236	$c_4=-5c^2$	$c_4=5c^2$	corrected by Weber, II, p.~795	both
 I	249	$[0]$, $[4]$	$[4]$, $[2]$	the boundary surface $[4,2]$ is meant	both
 I	251	$\psi_2$, $\psi_3$ conjugirt imaginär	$\psi_2$, $-\psi_3$ conjugirt imaginär	corrected by Weber, II, p.~795	both
+I	256	$\sum\pm a_{1,1},a_{2,2}\ldots a_{m,m}$	$\sum\pm a_{1,1}a_{2,2}\ldots a_{m,m}$	in (3), a comma within the product	both
+I	267	$D$	$\frac14D$	in (3); the determinant is a quarter of the discriminant, and the signs are the same	both
 I	268	$D$	$\frac{1}{5}D$	first term of (8); corrected by Weber, II, p.~795	both
 I	282	$x y f^s$	$x y f_s$	corrected by Weber, II, p.~795	both
 I	297	$\cos[(n-1)\vartheta+q_1)]$	$\cos[(n-1)\vartheta+q_1]$		both
+I	297	$\frac{d\varphi}{d\vartheta}$	$-\frac{d\varphi}{d\vartheta}$	its leading term is $-nR^n\sin n\vartheta$	both
+I	298	$(4n-3)\omega$	$(8n-3)\omega$	there are $2n$ such points	both
 I	301	$(\mu+1)$fache	$\mu$-fache	only $f$, $f'$, $\ldots$, $f^{(\mu-1)}$ vanish at $\xi$	both
 I	301	$f^{\nu+\mu}(x)$	$f^{(\nu+\mu)}(x)$		both
+I	317	$f'(x)f''(x)\ldots$	$f'(x),f''(x),\ldots$	commas are missing	both
 I	318	$F(x)$	$F(z)$	corrected by Weber, II, p.~795	both
+I	319	Charakteristikensatzes II, \S~96	Charakteristikensatzes in \S~96	the theorem of \S~96 has no number; II is in \S~100	both
+I	328	$+(\xi y-\eta x)\sqrt{(1-n)H}$	$-(\xi y-\eta x)\sqrt{(1-n)H}$	in (18), if the root has the same sign as in (17). As printed, (18) and (20) belong to the other of the two points $X$, for which the root in (17) has the opposite sign. No root of the equation lies between these two points, and so (21) and what follows are right when (19) and (20) are taken with the same sign	both
+I	329	0,94967	0,94968	recalculated: 0.949684	both
 I	332	$f(\beta)+\frac{\Delta_\beta}{\delta}(x-\beta)$	$f(\beta)-\frac{\Delta_\beta}{\delta}(x-\beta)$	corrected by Weber, II, p.~795	both
 I	334	0,0164	0,00164	corrected by Weber, II, p.~795	both
+I	341	$2,35931\ldots$, $2,359298\ldots$	$2,359304\ldots$, $2,359299\ldots$	recalculated	both
 I	344	$\alpha_m\varphi(\alpha_m)$, $\varphi(\alpha_m)$	$\alpha_n\varphi(\alpha_n)$, $\varphi(\alpha_n)$	in the last terms of the numerator and of the denominator; corrected by Weber, II, p.~795	both
 I	347	$(2x^2-1)^2$	$(2x^2+1)^2$	corrected by Weber, p.~654	both
 I	355	odre	oder		German
+I	356	$0,026$, $-0,013$	$0,025$, $-0,012$	recalculated; the interpolation then gives $33^0\,41'$	both
 I	357	$30^0\,40'$	$33^0\,40'$		both
 I	357	9,7440458	9,7440468	corrected by Weber, II, p.~795	both
 I	378	$-\gamma\omega_1+\alpha_1$	$-\gamma\omega_1+\alpha$		both
 I	378	$a_1$, $b_1$, $c_1$	$\pm a_1$, $\pm b_1$, $\pm c_1$	in (13) and (14), with the sign that makes $c_1$ positive; corrected by Weber, II, p.~795	both
+I	378	(3)	(5)	$b^2+4ac$ is the discriminant of (5); that of (3) is $4y^2d$	both
 I	385	$\omega'-\omega=2y\sqrt{d}$	$\omega'-\omega=-2y\sqrt{d}$	by (1) and (2) of \S.\,122; only that it is not $0$ is used	both
-I	402	$a_4=1$, $a_3=2$	$a_3=1$, $a_4=2$	the indices are exchanged; corrected by Weber, II, p.~795	both
+I	389	$b+b_1:2c$	$(b+b_1):2c$		both
+I	401	und die zweite Wurzel von $(-a,\frac12b,c)$ oder $(-2a,b,2c)$	und $-\omega$ die erste Wurzel von $(-a,\frac12b,c)$ oder $(-2a,b,2c)$	$\omega$ itself is the second root of $(-a,-\frac12b,c)$; the two forms meant are $(A,B,C)$ and $(-A,B,-C)$	both
+I	402	$a_4=1$, $a_3=2$	$a_3=2$, $a_4=1$	the two entries have changed places; corrected by Weber, II, p.~795	both
 I	402	9183	9083	corrected by Weber, II, p.~795	both
+I	422	$(-1)^{\frac{n(n-1)}{2}}$	$(-1)^{\frac{(n-1)(n-2)}{2}}$	$X_n$ is of degree $n-1$; the value is the same	both
 I	423	$\frac{n(n-1)}{2}$	$\frac{(n-1)(n-2)}{2}$	corrected by Weber, II, p.~795	both
 I	423	$\frac12\left(\frac{n(n-1)}{2}-\frac{n-1}{2}\right)=\left(\frac{n-1}{2}\right)^2$	$\frac12\left(\frac{(n-1)(n-2)}{2}-\frac{n-1}{2}\right)=\frac{(n-1)(n-3)}{4}\equiv0\ (\mathrm{mod}\,2)$	corrected by Weber, II, p.~795	both
 I	423	$(-1)^{\frac{n-1}{2}}$	$(-1)^{\frac{(n-1)(n-3)}{4}}=+1$	the sign of the product of all $R$; corrected by Weber, II, p.~796	both
@@ -75,11 +99,15 @@ I	424	$P=(-i)^{\frac{n-1}{2}}n^{\frac{n-2}{2}}\sqrt n$	$P=i^{\frac{n-1}{2}}n^{\f
 I	426	$(\mathrm{mod}\ m)$	$(\mathrm{mod}\ n)$		both
 I	436	$\pi$	$\frac{\pi}{n}$	corrected by Weber, II, p.~796	both
 I	436	$\pi$	$\frac{\pi}{n}$	corrected by Weber, II, p.~796	both
+I	437	im vorigen Paragraphen	im \S~135	there it is (16)	both
 I	450	ein- für allemal	ein für allemal		German
 I	464	$\Omega(\alpha_{m-1})$	$\Omega(\alpha_{n-1})$	the conjugate fields belong to the $n$ roots of the irreducible equation (p.~460)	both
 I	469	in die gleiche	in die gleiche übergehen	the verb is missing	German
 I	482	reducibel oder irreducibel	irreducibel oder reducibel	an irreducible equation has a transitive group, as just proved; Weber (II, p.~796) exchanges \glqq transitiv\grqq{} and \glqq intransitiv\grqq{} instead	both
+I	483	$s<n$	$s>1$	otherwise $\Theta$ would be in $\Omega$; $s<n$ says the same as $r>1$	both
 I	494	$a_1\ a_2$	$a_1,\ a_2$		both
+I	499	$0,1,2,\ldots n-1$	$0,1,2,\ldots m-1$	the group has $m$ digits (p.~498); also twice in what follows, where $n$ stands for $m$	both
+I	499	von je $m$ Ziffern	von je $\mu$ Ziffern	the system $M$ has $\mu$ digits	both
 I	502	$\pi_2=\varkappa\pi$	$\pi_2=\varkappa\pi_1$	corrected by Weber, II, p.~796	both
 I	502	$\nu$	$q$	$Q$ has $q$ elements	both
 I	504	$\varkappa_{\nu-1}\pi_1$	$\varkappa_{q-1}\pi_1$	corrected by Weber, II, p.~796	both
@@ -88,9 +116,13 @@ I	514	$\Theta_i(\varrho_2)$	$\Theta_1(\varrho_2)$	corrected by Weber, II, p.~796
 I	521	Imprimivität	Imprimitivität		German
 I	523	$\varepsilon^2=\dfrac{-1-\sqrt{-3}}{3}$	$\varepsilon^2=\dfrac{-1-\sqrt{-3}}{2}$		both
 I	531	$y^2$	$y_1^2$	corrected by Weber, II, p.~796	both
+I	531	$z$	$z_1$	$z_1=a_2-3(\alpha\alpha_2+\alpha_1\alpha_3)$ admits $(0,2)$ and $(1,3)$	both
+I	532	$-bx$	$+bx$	in (23); the factors (25) give $+bx$	both
 I	533	$Q\pi_1$	$Q_0\pi_1$		both
 I	536	$\Theta_k\Theta_h(x)$	$\Theta_k\Theta_h(\alpha)$		both
 I	540	$\gamma_{c-1}$	$\gamma_{e-1}$	corrected by Weber, II, p.~796	both
+I	540	$e<m$	$e>1$	$C_1=C$ is transitive	both
+I	540	\S~155, (2)	\S~155, 2.	theorem 2, not formula (2)	both
 I	544	$B_k=\sum^{\varepsilon}\varepsilon^{-k}(\varepsilon,\alpha)^{\nu}(\varepsilon,\alpha^{\lambda_1})^{\nu_1}(\varepsilon,\alpha^{\lambda_2})^{\nu_2}\dots$	$mB_k=\sum^{\varepsilon}\varepsilon^{-k}(\varepsilon,\alpha)^{\nu}(\varepsilon^{\lambda_1},\alpha)^{\nu_1}(\varepsilon^{\lambda_2},\alpha)^{\nu_2}\dots$	from (7); corrected by Weber, II, p.~796	both
 I	544	$(\varepsilon^{2},\alpha)^{\nu_2}$	$(\varepsilon^{\lambda_2},\alpha)^{\nu_2}$	in (8); corrected by Weber, II, p.~796	both
 I	547	$(\varepsilon^{\lambda},\alpha)^{u}$	$(\varepsilon^{\lambda},\alpha)^{\mu}$		both
@@ -102,7 +134,9 @@ I	559	$r$	$x$	$x$ is the indeterminate	both
 I	569	$(\alpha^{-1},\eta)$, $(\alpha^{-3},\eta)$	$(\alpha^{-1},\eta)$, $(\alpha^3,\eta)$, $(\alpha^{-3},\eta)$	(22) gives $(\alpha^3,\eta)$	both
 I	582	$\frac{3}{4}(a-b)^3$	$\frac{3}{4}(a-b)^2$		both
 I	582	Einheitswuzel	Einheitswurzel		German
+I	583	$(\varrho,r)$, $(\varrho^{-1},r)$	$(\varrho,\eta)$, $(\varrho^{-1},\eta)$	five times, here and in (25) and (26); see (24)	both
 I	590	des Körper	des Körpers		German
+I	590	$N(\pi)N(\alpha)$	$N(\pi)$, $N(\alpha)$	the two norms are meant	both
 I	592	$b=\pm 1$, $a=\pm 1$	$b=\pm 1$, $a=0$ oder $a=b$	these are the six units that follow; corrected by Weber, II, p.~796	both
 I	597	$x_{m-1}$	$x_{n-1}$		both
 I	601	zusammmensetzen	zusammensetzen		German
@@ -110,29 +144,52 @@ I	607	relle	reelle		German
 I	607	Vorraussetzung	Voraussetzung		German
 I	612	$\frac{b}{a-b}$	$\frac{b}{1-a}$	corrected by Weber, II, p.~796	both
 I	612	$a^{\alpha_0}=a_0$	$g^{\alpha_0}=a_0$		both
+I	613	$\frac{b_0}{a_0-1}$	$\frac{b_0}{1-a_0}$	the element that stays is $\frac{b_0}{1-a_0}$ (p.~612)	both
 I	618	$\pi^h=c_1\ldots$	$\pi^h=c_1^h\ldots$	corrected by Weber, II, p.~796	both
 I	623	$\alpha_6$	$a_6$	corrected by Weber, II, p.~796	both
+I	625	$v^2+6\alpha v+25\alpha^2$	$v^2-6\alpha v+25\alpha^2$	here and in (22): $(v+5\alpha)^2-16\alpha v$; (21) also has no other term in $v^5$ than $-10\alpha v^5$	both
+I	626	$\lambda^2+6\lambda+25$	$\lambda^2-6\lambda+25$	in (23), a consequence of the wrong sign in (22)	both
+I	627	$64\alpha=-5^4$, $64\beta=-5^4$	$512\alpha=-5^5$, $512\beta=-5^5$	in (23) with the right sign	both
+I	627	$\xi^5+5\xi^4-5\cdot64=0$	$\xi^5+5\xi^4-512=0$	The printed equation is irreducible, but its group is the alternating group, and it cannot be solved by radicals. The right one is solvable; it has no factor modulo 3 and is therefore irreducible	both
+I	627	nach dem vorhin erwähnten Satze \gesperrt{irreducibel}	\gesperrt{irreducibel}	theorem 3 of \S~178 holds for the printed equation, not for the right one	both
 I	628	$F(z)$	$F(v)$		both
+I	632	ganze Functionen von $\varepsilon$; in Bezug auf $\varepsilon$	ganze Functionen von $\xi$; in Bezug auf $\xi$	$X$ is a function of the variable $\xi$ by (2)	both
+I	633	nach 2.	nach 1.	that the normal form is unique is theorem 1	both
 I	634	$\sum_{1,\,n}^{h}$	$\sum_{1,\,n-1}^{h}$	in (3)	both
 I	635	$f_{n-1}$	$f_{n-2}$		both
 I	636	$\frac{g^{n-1}-1}{n}\equiv1$	$\frac{-g^{n-1}+1}{n}\equiv1$	here and in (10); corrected by Weber, II, p.~796	both
+I	637	$f_{\nu+n-3}$	$f_{\nu+n-3}^{q_1}$	in (17)	both
 I	639	$f_{n-1}$	$f_{n-2}$	corrected by Weber, II, p.~796	both
 I	639	$k_{n-1}=\Theta(k_{n-2})$, $k_0=\Theta(k_{n-1})$	$k_{n-2}=\Theta(k_{n-3})$, $k_0=\Theta(k_{n-2})$	there are $n-1$ quantities $k$; corrected by Weber, II, p.~796	both
+I	640	$(1,x)$	$(1,\xi)$	the roots $\xi$ stand for the $x$	both
 I	641	(5)	(6)	corrected by Weber, II, p.~796	both
 I	646	$S(\xi_0, \xi_1 \ldots \xi_{n-2})$	$S(\xi_0, \xi_1 \ldots \xi_{n-1})$		both
-I	646	rational	rational in $\mathfrak{K}(k_0)$	Weber (II, p.~796) also puts $\mathfrak{K}(k_0)$ for $\mathfrak{K}$ in the passage that follows, and strikes out what stands from \glqq Alle Grössen\grqq{} and from \glqq die anderen\grqq{} on; he prints a Fraktur $\mathfrak{f}_0$ for $k_0$	both
+I	646	rational	rational in $\mathfrak{K}(k_0)$	corrected by Weber, II, p.~796, where a Fraktur $\mathfrak{f}_0$ stands for $k_0$; so also $\mathfrak{K}(k_0)$ for $\mathfrak{K}$ four times in what follows	both
+I	646	Alle Grössen $\xi$ sind in dem Körper $\mathfrak{K}(\varepsilon)$ enthalten, dessen Grad höchstens gleich $n-1$ ist.	(nothing)	\glqq All the quantities $\xi$ are contained in the field $\mathfrak{K}(\varepsilon)$, whose degree is at most $n-1$.\grqq{} Struck out by Weber, II, p.~796	both
+I	646	die anderen in $\mathfrak{K}(\varepsilon)$ enthalten	(nothing)	\glqq and the others lie in $\mathfrak{K}(\varepsilon)$\grqq{}. Struck out by Weber, II, p.~796	both
 I	647	$k_{n-1}$, $\tau_{n-1}$	$k_{n-2}$, $\tau_{n-2}$	twice $k_{n-1}$, once $\tau_{n-1}$	both
 I	653	$-A_2\varrho'-A_4r\varrho'$	$-A_3\varrho'+A_4r\varrho'$	in $K_3$, which arises from $K_1$ as $K_2$ does from $K_0$; Weber's own correction (II, p.~796), $+A_2\varrho'$ for $-A_2\varrho'$, does not give this	both
 I	653	$+A_4r\varrho$	$-A_4r\varrho$	in $K_2$; corrected by Weber, II, p.~796	both
 II	15	$P$	$N$	corrected by Weber, p.~796	both
 II	16	der Elemente von $Q$ einem und nur einem der Elemente von $P$	der Elemente von $P$ einem und nur einem der Elemente von $Q$	corrected by Weber, p.~796	both
+II	20	$Q'$ von $Q$ verschieden	$Q'$ nicht in $Q$ enthalten	otherwise $QQ'=Q$	both
 II	21	(13)	(17)	corrected by Weber, p.~796	both
+II	24	jedes vorangehenden	des vorangehenden	by the definition; for the others see what follows	both
 II	26	\S.\,6, 2.	\S.\,6, 4.	corrected by Weber, p.~796	both
+II	50	keine Gruppen sind	keine Gruppe bilden		German
 II	60	$q_1^\varkappa$, $q_2^\varkappa$	$q_1^{\varkappa_1}$, $q_2^{\varkappa_2}$		both
 II	61	$\lambda>1$	$\lambda>2$		both
+II	66	eine Potenz	eine höhere als die erste Potenz	of the prime $q$, as this section assumes; for $r$ of the order $q$ itself the resolvent does not vanish	both
+II	68	im vorigen Paragraphen	in den vorigen Paragraphen	for any $m$ the group $\mathfrak{N}$ stands in \S\S~14 and 16	both
+II	71	$\xi\mu=x_1m_1+x_2m_2$	$\xi\mu\equiv x_1m_1+x_2m_2+x_1x_2m_1m_2\pmod m$	possible: let $a_1\equiv1\pmod{m_1}$ and $a_1\equiv\alpha\pmod{m_2}$, with $a_1$ prime to $m$, and $a_2\equiv\alpha a_1^{-1}\pmod m$	both
+II	71	zu der Gruppe	zu den Gruppen		German
+II	75	\S~12, 8.	\S~12, 9.		both
+II	77	\S~12, 8.	\S~12, 9.	likewise	both
+II	79	$1,a',a''\ldots$	$1,a_1,a_2\ldots$	$a'$ runs through these numbers	both
 II	84	$q$	$q_h$	in 4., in „wenn $q=2$“ and „durch $q-1$“	both
 II	86	$e_{h,k}$	$e_{k,h}$	twice	both
 II	88	6.	5.	the determinants concern 5.	both
+II	89	$p^{\pi+1}$	$p^{\pi+1}$, for $p=2$, $\pi>1$ however $2^{\pi+2}$	for the modulus $2^{\pi+1}$ there is then no element of order $2^\pi$	both
 II	90	$2^{\varkappa-1}$	$2^{\varkappa-2}$	for $p=2$; see 4., p.~84	both
 II	91	$c_{k,h}$	$e_{k,h}$	the $c_{k,h}$ are given by (11), p.~84	both
 II	93	$i_\mu$	$i_\nu$	in the last row	both
@@ -140,47 +197,81 @@ II	95	$\frac13\,c_1$	$\frac13\,c_h$		both
 II	96	$\alpha_m$	$\alpha_\mu$		both
 II	97	$r_\mu^{\varepsilon_\mu\nu_\mu}$	$\varrho^{\varepsilon_\mu\nu_\mu}$		both
 II	97	$\sum^{n_1}\varrho^{\nu_h}r^{n_h}$	$\sum^{n_h}\varrho^{\nu_h}r_h^{n_h}$	in (10)	both
+II	97	$r_1r_2,\ldots r_\mu$	$r_1r_2\ldots r_\mu$	a comma within the product	both
 II	100	für $x$ die beiden Werthe von $\eta$	die beiden Werthe von $\eta$		both
 II	100	$+91\,.\,8$, $+91\,.\,17$	$-91\,.\,8$, $-91\,.\,17$	by calculation; $A$ in (24) is here $24$ and $51$	both
+II	100	die Potenzen von 2 und von 11	die mit beiden Vorzeichen genommenen Potenzen von 2 und von 11	modulo 63 each of the two numbers has only six different powers, and the groups have twelve elements	both
 II	103	$e_{h,k}$	$e_{k,h}$		both
+II	103	$\alpha_1=0$	$\alpha_1=1$	because of the first of equations (3), in which $e_{1,1}=1$, $e_{1,2}=1$	both
 II	104	$e_{h,k}$	$e_{k,h}$		both
 II	105	$e_{1,2}$	$e_{2,1}$		both
+II	106	29, 33, 37	29, 35, 37	for $33=3\cdot11$ no index modulus is divisible by 4, for $35=5\cdot7$ one is	both
+II	107	$\mathfrak{A}_1=1,17,31,47$	$\mathfrak{A}_1=1,23,31,41$	calculated from the values of $e_{1,h}$	both
 II	109	$n$	$\mu$	$n=3\mu$	both
 II	110	Kreistheilungzahlen	Kreistheilungszahlen		German
 II	110	$c$	$d$	in (3): a rational number, not the $c$ of (2)	both
+II	112	$(i,\eta)(-i,\eta)=p$	$(i,\eta)(-i,\eta)=(-1)^Np$	in (11), where $p=4N+1$; for $p=5$ the product is $-5$. What follows is not affected	both
 II	120	$a_2^{-1}Ra_1$	$a_2^{-1}Ra_2$		both
+II	121	$P_1$	$P_i$		both
 II	123	$g_{\varepsilon'-1}^{-1}c'g_{\varepsilon'-1}$	$g_{\varepsilon'-1}'^{-1}c'g_{\varepsilon'-1}'$		both
+II	125	ein Element aus $R$	ein nicht in $Q$ enthaltenes Element aus $R$	otherwise $s=1$	both
 II	127	$Q$	$Q_1$		both
 II	133	$pr$	$p\nu$	see p.~130	both
 II	135	$h_1, h_2, \ldots$	$h_2, h_3, \ldots$	$h_1=1$	both
 II	135	$\gamma$	$p^\gamma$		both
+II	140	\S~28, 3.	\S~28, 2.		both
+II	143	ist immer	ist, ausser für $n=4$, immer	for $n=4$ the three groups of order 8 have the index 3	both
+II	144	unter allen Umständen	ausser für $r=s=2$	where the index is 3	both
+II	147	Da $Q_{0,1}$, \dots, ein transitiver Theiler von $Q_0$ ist	Da $Q_0$, \dots, transitiv ist	$Q_{0,1}$ leaves the digit 1 unchanged as well	both
 II	163	$\varepsilon$	$e$		both
+II	164	Da die Gruppe $P$	Da für jedes $n$ ausser $4$ die Gruppe $P$	for $n=4$ there is also the four-group; the quotient of $P$ by it is not cyclic, and so the result stands	both
 II	170	bebestimmen	bestimmen		German
 II	173	$c_nx_n$	$c_n'x_n$	in (2)	both
 II	180	$\frac{\Phi(t)\,r_1}{t-\varrho}$	$\frac{\Phi(t)\,r_1}{t-\varrho_1}$		both
+II	180	Gruppe $T$	Gruppe $\Sigma$	the coefficients of the form problem for $\Sigma$ must be known; they are, being invariants of $S$	both
+II	181	\S~43, (8)	\S~43, (6)		both
 II	200	(1)	(2)	twice; $Q$ is the group (2)	both
+II	210	nach dem vorigen Paragraphen	nach \S~52, II.		both
+II	210	$-\beta:\gamma$	$\beta:\gamma$	as in (5) and (6)	both
+II	214	(5)	(4)		both
+II	216	$ix_2$	$\sqrt i\,x_2$	$x_1^4-x_2^4$ goes over into $x_1^4+x_2^4$	both
 II	224	linke Seite	rechte Seite	the left side $\omega^2$ is real	both
 II	227	$r=0,1,2,3,4,5$	$r=0,1,2,3,4$	$\Theta^5=1$	both
 II	229	Tetraëdergruppe	Ikosaëdergruppe		both
+II	235	der Bedingung $\varphi^{-1}P\varphi=P$	den Bedingungen $\varphi^{-1}P\varphi=P$ und $\varphi^2$ in $P$	otherwise $P+P\varphi$ is not a group	both
 II	240	IV.	VI.	before $J'$	both
 II	241	$C_3'''$	$C_2'''$	in the row of $C_2$	both
+II	241	$C_4,C_4',C_4''$; $C_6,C_6',C_6''$; $D_4,D_4'$; $D_6,D_6'$	$C_4,C_4'',C_4'''$; $C_6,C_6'',C_6'''$; $D_4,D_4''$; $D_6,D_6''$	$C_4'$ and $D_4'$ contain a rotatory reflection of order 8, $C_6'$ and $D_6'$ one of order 12, which no crystal admits; the number 32 stands	both
 II	242	lassen sich	lässt sich		German
+II	250	alle Zahlen von $\mathfrak{E}$; $p^{4n}$	alle Zahlen von $\mathfrak{E}$, für die $\alpha\delta-\beta\gamma$ nicht $0$ ist; $(p^{2n}-1)(p^{2n}-p^n)$	the substitutions with the determinant 0 have no inverse	both
 II	251	$\varepsilon_1$	$\varepsilon$	in (7)	both
 II	253	$E$	$\mathfrak{E}$	here and in „Zahl des Systems $E$“; $E$ is the congruence group	both
+II	255	Quadrat	ein von Null verschiedenes Quadrat	see the remark	both
 II	259	$ab-cd$	$ad-bc$		both
+II	267	\S~65, (4)	\S~67, (4)		both
+II	273	$p+1$ Indices	$p$ Indices	$G$ itself leaves one of the $p+1$ indices unchanged	both
 II	274	$\mathfrak{E}_{2,p}$	$E_{2,p}$	$\mathfrak{E}_{2,p}$ is the field	both
+II	277	$-\gamma^{\frac{p^2-1}{8}}$	$-\gamma^{-\frac{p^2-1}{8}}$	the $(p+1)$th power of $\gamma^{\frac{p^2-1}{8}}$ is $-1$	both
+II	279	$\frac{-1}{\varrho^2-\varrho^{-2}}$, $\frac{1}{\varrho^2-\varrho^{-2}}$	$\frac{1}{\varrho^2-\varrho^{-2}}$, $\frac{-1}{\varrho^2-\varrho^{-2}}$	in the diagonal of $\chi$ in (12); see \S~58, (26)	both
 II	280	(6)	(11)	(6) belongs to $p=5$	both
 II	294	$j_{\lambda-1}$	$j_{\lambda+1}$	see (7)	both
+II	295	$j_{\nu+1}$	$j_\nu$	in (9); by \S~7, III.	both
 II	296	$r^{\text{ten}}$ Grades	$s^{\text{ten}}$ Grades	of the metacyclic equation; see (10)	both
+II	303	die $\alpha_i'$ aus den $\alpha_i$	die $\alpha_i$ aus den $\alpha_i'$	by \S~77, (7)	both
 II	310	$\Psi^\xi$	$\Psi_\xi$	as in what follows	both
 II	311	befriedigt werden	befriedigt wird		German
+II	317	die $(\xi')$, $(\eta')$, $(\zeta')$ bilden das zu $(\alpha)$ gehörige Tripel	$(h)$, $(\xi')$, $(\eta')$, $(\zeta')$ bilden zusammen $(0)$ und das zu $(\alpha)$ gehörige Tripel	one of $(\xi')$, $(\eta')$, $(\zeta')$ is then $(0)$	both
 II	320	$\psi_{1,1}$, $\psi_{0,1}$, $\psi_{1,0}$	$\Psi_{1,1}$, $\Psi_{0,1}$, $\Psi_{1,0}$		both
+II	320	\S~80, (2)	\S~80, 2.		both
 II	324	$y_1, y_2, y_2$	$y_1, y_2, y_3$		both
 II	326	$x_2=0$	$x_1=0$		both
 II	331	$a_1x_2$	$a_2x_2$		both
+II	339	(5)	(6)		both
 II	343	in einer der schon bestimmten Tripel	in einem der schon bestimmten Tripel		German
+II	349	$(1,2)\,(0,2)\,(1,0)$; $(2,1)\,(2,0)\,(0,1)$	$(1,2)\,(2,0)\,(0,1)$; $(2,1)\,(0,2)\,(1,0)$	in (2); the rows must be triples	both
 II	376	$\lambda$	$\lambda_1$		both
 II	382	(1), (2)	(4), (5)		both
+II	384	\S~100	\S~99		both
 II	391	vom Doppeltangenten	von Doppeltangenten		German
 II	405	betrachet	betrachtet		German
 II	408	$x_{\nu-1}$	$x_{n-1}$		both
@@ -188,52 +279,88 @@ II	412	$\varepsilon_2\varphi$	$\varepsilon_2\psi$	in (4)	both
 II	414	$A$	$B$	$A$ is the alternating group	both
 II	421	$6,12,18,30$	$6,12,18,24,30$		both
 II	428	$\frac{H^3}{f^2}$	$\frac{H^3}{f^5}$	in (6)	both
+II	428	$-x_1^2+x_1x_2+x_2^2$	$-x_1^2-x_1x_2+x_2^2$	recalculated; it agrees with (4)	both
+II	431	$\eta(5\omega)+\varepsilon^\xi$	$-\eta(5\omega)+\varepsilon^\xi$	in (12); the terms with $\nu\equiv-1\pmod5$ give $-\eta(5\omega)$	both
+II	431	$\eta(5\omega)x$	$-\eta(5\omega)x$	in (13), likewise	both
 II	432	$\xi^2$	$\xi^3$	in the last term written out	both
+II	432	$F\left(\frac{11}{60},\frac{19}{60},\frac43\right)$, $F\left(\frac{11}{60},\frac{-1}{60},\frac13\right)$	$F\left(\frac{31}{60},\frac{19}{60},\frac43\right)$, $F\left(\frac{11}{60},\frac{-1}{60},\frac23\right)$	the exponents at $\xi=0,1,\infty$ must differ by $\frac13,\frac12,\frac15$. The quotient is not the root $x$ itself but, up to a constant factor, the linear function of $x$ that is $0$ and $\infty$ at two opposite threefold poles	both
 II	433	Kjób.	Kjøb.	Kjøbenhavn	both
 II	446	$\gamma\,\varepsilon^{-3}x_2$	$\gamma\,\varepsilon^{-3}x_1$		both
+II	446	\S~115, (5), (16)	\S~115, (5), (18)		both
 II	447	$\Theta$	$\Theta^3$	by \S.~115, (18); so also on the right in the two formulas that follow	both
 II	448	$\Theta$	$\Theta^3$	by \S.~115, (18)	both
 II	451	42	28	$168:6=28$; see \S.~120	both
 II	458	$-\alpha\beta\gamma(\alpha+\beta+\gamma)=\frac17$	$-2\alpha\beta\gamma(\alpha+\beta+\gamma)=\frac27$	from the square of $\alpha\beta+\beta\gamma+\gamma\alpha=0$	both
 II	458	$\frac1{42}$	$-\frac1{49}$	from (6) with these values	both
 II	460	$x_1^6x_2^2$	$x_1^6x_3^2$	in (4); by calculation from (3)	both
+II	462	$f(a\Delta^2+bf^3)$	$f^2(a\Delta^2+bf^3)$	the degree is 20	both
 II	469	dem einem Gliede	dem einen Gliede		German
+II	470	$7+3\sqrt{-7}$	$7-3\sqrt{-7}$	in the coefficient of $h^3$; recalculated	both
+II	470	$167-7\sqrt{-7}$	$131-7\sqrt{-7}$	in the coefficient of $gh^2$; recalculated	both
+II	470	\S~126	\S~124		both
 II	477	$\lambda_5$	$\lambda_i$		both
+II	482	(2)	(3)		both
 II	483	irgend einer Permutation	irgend eine Permutation		German
+II	484	übergeht	übergehen		German
 II	485	$\partial\xi_1^2\,\xi_2$	$\partial\xi_1^2\,\partial\xi_2$		both
 II	492	enthält	erhält		German
 II	501	Functionen $R$	Functionen in $R$		both
+II	505	\S~136, 2.	\S~136, 1.		both
+II	505	$R$	$\overline{R}$	$\Phi_1$ and $\Phi_2$ have rational functionals as coefficients	both
 II	507	4.	6.		both
 II	509	nnd	und		German
+II	509	eine ganze Zahl	ein ganzes Functional		both
+II	511	8.	9.		both
+II	513	\S~138, 7.	\S~138, 10.		both
 II	517	$N_a(\beta)$	$N_a(\alpha)$	twice	both
+II	519	ein gemeinsames Multiplum	das kleinste gemeinsame Multiplum	with any other common multiple the statement that follows is not true	both
+II	521	von den Variablen $t$	von der Variablen $t$		German
+II	524	eine mit $\omega$ associirte Zahl $\omega_1$	ein mit $\omega$ associirtes Functional $\omega_1$	$\omega_1$ need not be a number; Weber often says ``Zahl'' for a functional, but here the difference matters	both
+II	524	eine ganze Zahl	ein ganzes Functional	likewise	both
+II	524	Die ganze Zahl $\varphi$; associirte Zahl	Das ganze Functional $\varphi$; associirtes Functional	likewise	both
 II	531	Coefficienten	Coëfficienten		German
 II	534	$h_1'\,\omega_2$	$h_2'\,\omega_2$	in (7)	both
+II	536	Die Grundform $\tau$	Die Basisform $\tau$	as before	both
+II	537	\S~137, 8.	\S~137, (8)		both
 II	545	von $a$ durch $l$	von $l$ durch $a$		both
 II	551	(1)	(4)		both
+II	556	$N_a(\alpha)<Rk^n<RN_a(\mu)$	$N_a(\alpha)\leqq Rk^n\leqq RN_a(\mu)$	in (6), and accordingly $N_a(\varphi)\leqq R$ in (8); in the field of rational numbers, with $\mu=k$, equality holds	both
+II	561	$R_n$	$R_\xi$		both
 II	562	endliche Gebiete	endlichen Gebiete		German
 II	562	1891	1841		both
 II	564	(11)	(16)		both
 II	564	obere Grenze	untere Grenze	of $K_n$	both
 II	565	(22) und (23)	(23) und (24)		both
 II	565	0,636; 0,404	0,637; 0,406	$\frac2\pi=0{,}6366\ldots$; so also in (25)	both
+II	567	$\pm N_a(\varphi)^2\Delta$	$N_a(\varphi)^2\Delta$	in (5); the square of the determinant has the sign of $\Delta$	both
+II	568	$0{,}404$	$0{,}406$	as in \S~155, (25); $\frac4{\pi^2}=0{,}40528\ldots$	both
+II	568	$S\,|\eta|^2$	$S\,|\beta|^2$	in (12); in what follows $\eta$ stands for this number $\beta$	both
 II	569	$\mu-\nu$	$n-\nu$	in the exponent; corrected by Weber, p.~796	both
 II	569	keiner	kleiner		German
+II	569	$0{,}404$	$0{,}406$	in (15), likewise	both
 II	571	$\omega_p^{p^2}$	$\omega_n^{p^2}$		both
 II	574	nnd	und		German
 II	575	$P'''(\tau)$	$P'''(t)$		both
 II	577	$\Phi_2(t)$	$\Phi_2(\tau)$	see (28)	both
 II	579	$F'(\tau')$	$F'(\tau)$		both
+II	579	Function in $R$	Function in $\Omega$	the coefficients of $F'(\tau)$ contain the $\omega_i$	both
 II	580	$F_1(\tau)$	$\Phi(\tau)$	in (11)	both
+II	580	die Grundform $F'(\tau)$	das Grundfunctional $F'(\tau)$	as before	both
+II	589	Ideal	Primideal		both
 II	590	$\mathfrak{P}$	$\mathfrak{p}$		both
 II	592	$\gamma^{P^f-1}$	$\gamma^{P^{f-1}}$	twice; corrected by Weber, p.~796	both
 II	594	$\gamma^{P^f-1}$	$\gamma^{P^{f-1}}$	in (7)	both
 II	596	$\mathfrak{p}^{\nu-2}$	$\mathfrak{p}^{\nu+2}$	the exponent of (17)	both
 II	597	$g_2-2$	$g_2-1$	in the exponent	both
 II	598	$\Phi$	$\Psi$		both
+II	598	Ideal $\mathfrak{p}'$	Primideal $\mathfrak{p}'$		both
 II	599	$X_r$	$X_r'$		both
 II	599	Körpers	der Gruppe		both
 II	599	$\varphi_{r,e_r}$	$\varphi_{r,e_r}'$	in (4)	both
+II	600	$\varphi_{r,s}$	$\varphi_{r,s}'$	see (4)	both
+II	606	$(x^2-\Delta:4p)$	$(x^2-\Delta):4p$		both
 II	607	$a_{1,}$	$a_{1,2}$		both
+II	611	\S~166, (13)	\S~166, (14)		both
 II	612	$\eta$	$\eta'$		both
 II	619	$x^{m_1}-1$	$(-1)^{m_1-1}(x^{m_1}-1)$	this is needed for $q=2$: the numbers $r^{sm_2}$ on the right-hand side have the product $(-1)^{m_1-1}$	both
 II	619	$(-1)^{m_1}$	$-1$	in (9), for every $q$, since $\prod_s(1-r^{1+sm_2})=1-r^{m_1}$; (10) is not affected, $\mu$ being even	both
@@ -248,10 +375,17 @@ II	631	$k$	$\mathfrak{p}$		both
 II	634	Binominalcoëfficient	Binomialcoëfficient		German
 II	634	$\mathfrak{p}_{\varkappa'}$	$\mathfrak{p}_{n'}$		both
 II	646	$\sum_{1,\,\mu-1}^{s}$	$\sum_{0,\,\mu-1}^{s}$	on the right-hand side	both
+II	651	$\mathfrak{A},\mathfrak{B}$ und $\mathfrak{A}',\mathfrak{B}'$	$\mathfrak{A}$ und $\mathfrak{A}'$	$\mathfrak{B}$ and $\mathfrak{B}'$ do not occur in this proof	both
+II	653	$x_0+x_q+x_{2q}+\cdots+x_{m-q}$	$x_0+x_{m'}+x_{2m'}+\cdots+x_{m-m'}$, where $m'=mq^{-1}$	$y_0$ has $mq^{-1}$ conjugate values; for $m=q^2$ the two sums agree	both
 II	658	Zahl $\Omega_m$	Zahl in $\Omega_m$		German
 II	664	$E\left(\dfrac{n t_2}{m}\right)$	$E\left(\dfrac{n t_2}{m'}\right)$	on the right of the last formula	both
+II	665	$E\left(\frac{nt_2}{m}\right)$	$E\left(\frac{nt_2}{m'}\right)$	as on the page before	both
+II	673	$0{,}404$	$0{,}406$	as in \S~155, (25)	both
 II	679	(3)	(4)		both
+II	684	$x,y$ beide gerade oder beide ungerade	für $m\equiv3$ $x,y$ beide gerade oder beide ungerade, für $m\equiv0$ aber $x$ gerade	for $m=4$ the units $\pm i$ belong to $x=0$, $y=\pm1$	both
 II	685	verhandenen	vorhandenen		German
+II	686	von ganzen Zahlen	nicht associirter ganzer Zahlen	there may be infinitely many units; so also in what follows only one of the associated numbers counts (see \S~190)	both
+II	691	\S~189, (4), (16)	\S~189, (3), (16)		both
 II	695	Schwankung	Schwankungen		German
 II	699	$\mu_n^{s-1}$	$\mu_n^s$	in (13); see 3.~and \S.~192, (1)	both
 II	700	$a_s$	$a_n$		both
@@ -259,17 +393,36 @@ II	700	$\gamma_s$	$\gamma^s$		both
 II	701	$\gamma_s$	$\gamma^s$	in (20)	both
 II	701	$+D_1=C_1$	$-D_1=C_1-\gamma\log\gamma$	in (20), by (19); $C_1$ is the limit of $S-\frac{\gamma}{s-1}$, and $\frac{\gamma^s-\gamma}{s-1}$ has the limit $\gamma\log\gamma$	both
 II	702	\S.\,185, (11)	\S.\,190, (11)		both
+II	704	jede Primzahl $p$	jede nicht in der Grundzahl aufgehende Primzahl $p$	in the field $R(i)$ the number 2 occurs only once; as has just been said, a finite number of prime ideals does not matter	both
+II	707	$\varepsilon=-1$	$\varepsilon=\pm1$ passend	if $\alpha$ is odd and $\Theta^\beta=-1$, one must take $\varepsilon=+1$; for example, for $m=8$, $n=3$	both
 II	710	$-\frac{i\pi(m-2s)}{2m}$	$+\frac{i\pi(m-2s)}{2m}$	in (5); see the remark	both
+II	710	$+\frac{i\pi s}{m}$	$-\frac{i\pi s}{m}$	in (8); see the remark	both
+II	710	$-\frac{i\pi s}{m}$	$+\frac{i\pi s}{m}$	in (9); see the remark	both
+II	711	$X_2=-\frac{i\pi}{m^2}\sum$	$X_2=\frac{i\pi}{m^2}\sum$	in (12); see the remark	both
+II	718	$X_2=\frac{-\pi}{4}$, $X_3=\frac{-\pi}{2\sqrt2}$	$X_2=\frac{\pi}{4}$, $X_3=\frac{\pi}{2\sqrt2}$	for example $1-\frac13+\frac15-\cdots=\frac\pi4$	both
+II	720	$X_2=-\frac{i\pi}{m^2}\sum$	$X_2=\frac{i\pi}{m^2}\sum$	in (9), as in \S~194, (12)	both
+II	722	$X_2=\frac{i\pi}{m}\sum$	$X_2=-\frac{i\pi}{m}\sum$	by (9) with the right sign	both
+II	722	$X_2=\frac{i\pi}{m}$	$X_2=-\frac{i\pi}{m}$	in (16), likewise	both
 II	723	$(-1)^\nu$	$(-1)^\alpha$	in (6), 2.	both
+II	723	$X_2=\frac{i\pi}{m}$	$X_2=-\frac{i\pi}{m}$	likewise; (4) stands, because the number $\nu'$ of the factors is even	both
 II	724	$=1$	$=\pm1$		both
 II	726	$\mu$	$\nu$	as in \S.~200	both
+II	728	$(r,r^{5^\beta})$	$(r,r^5)$	the substitution $(r,r^{5^\beta})$ leads from the first row to the one with $\lambda_\beta$ at its head	both
+II	730	(10)	(11)	(10) is the regulator	both
+II	730	(10) oder (11)	(11) oder (12)	likewise	both
+II	731	(10) und (11)	(11) und (12)	likewise	both
+II	731	Wurzeln der Einheiten	Wurzeln der Einheit	in the title of Reuschle's book	both
 II	733	$e_0\equiv e_{\nu''+1}$	$e_0\equiv e_{\nu''}$	in (19)	both
+II	733	$5^{\nu''}\equiv1+\nu+\mu\pmod m$	$5^{\nu''}\equiv1+\nu+\mu\pmod m$ für $m>16$	for $m=16$ it is $5\equiv1+\nu$; the sign in (17) then changes for every $\beta$, and the proof stands	both
+II	740	$a_{\nu,k}$	$a_{i,k}$	$\nu$ is a fixed number	both
+II	743	Satz 2.	Satz 5.		both
+II	750	$\beta_\nu$ von $\alpha_\nu^{(\nu)}$ verschieden	$\beta_\nu$ von $\alpha_\nu^{(\nu)}$ verschieden und nicht von einer Stelle an immer gleich 9	otherwise $\eta$ might be the second form of a finite decimal fraction that occurs in $\Omega$	both
 II	755	$pA_{p+1}$	$pA_p$		both
 II	758	$e^{a_1},\ e^{a_2},\ \ldots,\ e^{a_\mu}$	$e^{\alpha_1},\ e^{\alpha_2},\ \ldots,\ e^{\alpha_\mu}$	in (4)	both
 II	761	$\gamma_r$	$\gamma_t$	in (3)	both
+II	762	(1)	I.		both
 II	765	$P(x)$	$P$	in \S.~205, (12), $P$ does not depend on $x$	both
 II	766	$C_p$	$C_m$		both
-II	766	$\varphi_1(x)^{p-1}\,\varphi_1'(x)$	$\varphi_1(z)^{p-1}\,\varphi_1'(z)$	in the formula for $f_1(z)$	both
 II	767	$\frac12\sin\frac x2$	$2\sin\frac x2$		both
 II	774	(14)	(15)		both
 II	775	$\Phi(x)=1$	$\Phi(x)=0$		both
@@ -285,43 +438,70 @@ II	794	Functioaen	Functionen		German
 II	795	in $\varphi(\alpha_m)$	und $\varphi(\alpha_m)$	in the note on Volume~I, p.~344	both
 III	9	drei der Größe	drei der Größen		German
 III	12	könnnen	können		German
+III	12	$\sqrt{\pm(xx_1)(xx_2)(xx_3)(xx_4)}$	$\sqrt{\mp(xx_1)(xx_2)(xx_3)(xx_4)}$	in (8); by (6), $\sqrt\alpha\sqrt\beta=\mp c$	both
 III	14	$y_3$	$g_3$		both
 III	15	$z^3-g_2z-g_3$	$4z^3-g_2z-g_3$		both
 III	15	$1-\varkappa^2-\varkappa^4$	$1-\varkappa^2+\varkappa^4$		both
+III	15	$=1$ annehmen können	$=-\varkappa^2$ annehmen müssen	so also in the display that follows; see the remark	both
 III	16	(6)	(8)		both
 III	16	$a_0z_4$	$a_0x_4$		both
 III	16	$f(xy)$	$f(x,y)$	in (13)	both
+III	16	$1$, $\frac{-1}{\varkappa^2}$, $\frac{\varkappa'^2}{\varkappa^2}$	$-\varkappa^2$, $1$, $-\varkappa'^2$	the values of $a_0U$, $a_0V$, $a_0W$; in the line before, $a_0x_4=-\varkappa^2$	both
+III	16	$\mu\frac{\varkappa^2-2}{\varkappa^2}$, $\mu\frac{1-2\varkappa^2}{\varkappa^2}$, $\mu\frac{1+\varkappa^2}{\varkappa^2}$	$\mu(2-\varkappa^2)$, $\mu(2\varkappa^2-1)$, $-\mu(1+\varkappa^2)$	the values of $e_1$, $e_2$, $e_3$; only so is $4e_1e_2e_3=g_3$, as in (9)	both
+III	16	$\frac{3\mu}{\varkappa^2}\left(\frac{\varkappa^2+1}{3}-\frac1x\right)$	$3\mu\left(\frac1x-\frac{\varkappa^2+1}{3}\right)$	in (11)	both
 III	18	(16)	(17)		both
+III	18	$4\sqrt{4x^3-g_2x-g_3}^{\,3}$	$32\sqrt{4x^3-g_2x-g_3}^{\,3}$	in (22); for large $x$, $z$ is nearly $\frac14x$, and $T$ begins with $64x^6$	both
 III	20	$\frac{x_1}{x_4}$	$\frac{x_1}{x_3}$		both
 III	21	$3\,\frac{\Delta\,dJ-2J\,d\Delta}{K}$	$\frac13\,\frac{\Delta\,dJ-2J\,d\Delta}{K}$	in (7), because of the factor $\frac19$ in $K$	both
 III	22	$3m^2r^4\Delta^4$	$3m^2r^4\Delta^2$		both
 III	23	$\frac{1}{\sqrt3}$	$\frac{1}{3\sqrt3}$	in (10), from (7) with $\frac13$, (8) and (9)	both
+III	25	$\Phi=|\ \cdots\ |$	$\Phi=-|\ \cdots\ |$	in (11), and so for $\Psi$ also; for the canonical form the determinant has the opposite sign to (14)	both
+III	26	$\beta_1=0$, $\alpha_2=0$, $\alpha_4=0$	$\beta_1=0$, $\alpha_2=0$	with $\alpha_4=0$ both functions vanish	both
+III	27	$\alpha_1\Phi-\beta_1\Psi$	$\beta_1\Phi-\alpha_1\Psi$	in (20), and so in all four lines; by (19) with $m=\beta_1$, $n=-\alpha_1$	both
 III	28	$K_2$	$K^2$	corrected by Weber, p.~733; in (23)	both
+III	28	$f(\Phi,-\Psi)$	$f(\Psi,-\Phi)$	in (21), (23) and before (24), by (20); in (21) then $a_0\Psi^4-a_1\Psi^3\Phi+a_2\Psi^2\Phi^2-a_3\Psi\Phi^3+a_4\Phi^4$	both
+III	28	$\frac{\partial^2f}{\partial\Phi^2}$, $-\frac{\partial^2f}{\partial\Phi\,\partial\Psi}$; $\frac{\partial^2f}{\partial\Psi\,\partial\Phi}$, $-\frac{\partial^2f}{\partial\Psi^2}$	$\frac{\partial^2f}{\partial\Psi^2}$, $-\frac{\partial^2f}{\partial\Psi\,\partial\Phi}$; $-\frac{\partial^2f}{\partial\Phi\,\partial\Psi}$, $\frac{\partial^2f}{\partial\Phi^2}$	the two rows of $H$ in (24); those of $T$ are $f'(\Psi)$, $f'(-\Phi)$ and $H'(\Psi)$, $H'(-\Phi)$	both
 III	29	$x_2\,dx_4$	$x_4\,dx_3$		both
+III	29	$\int F(x,y,z)$, $x_4^2\,\frac{F(x_1,x_2,x_3,x_4)}{\varphi_1\psi_2-\varphi_2\psi_1}$	$-\int F(x,y,z)$, $-x_4^2\,\frac{F(x_1,x_2,x_3,x_4)}{\varphi_1\psi_2-\varphi_2\psi_1}$	$dz=\frac{x_4\,dx_3-x_3\,dx_4}{x_4^2}$; the integral that follows stands as printed	both
+III	29	$\sqrt{f(\Phi,-\Psi)}$	$\sqrt{f(\Psi,-\Phi)}$	in (27), by (23); in the next sentence $x,y$ are then to be replaced by $\Psi,-\Phi$, and the root in the last formula has the opposite sign to that of \S~5, (18)	both
 III	30	$d\xi$	$d\eta$	the second time, in $dV$	both
+III	33	$V:\lambda^2$	$\lambda^2V$		both
 III	37	$b'\xi$	$b'\eta$		both
+III	37	$z=-\frac{\zeta[(v^2+2vu^3)+u^6\zeta]^2}{[v^2+(u^6+2vu^3)\zeta]^2}$	$z=\frac{\zeta[(v^2+2vu^3)+u^6\zeta]^2}{[v^2+(u^6+2vu^3)\zeta]^2}$	by (2) and (8)	both
 III	42	$a_3x^2$	$a_3x$		both
 III	42	$\frac{a_2}{2}S_1$	$\frac{a_1}{2}S_1$		both
+III	42	$S_0$ und $S_{-1}$	$S_0$ und $S_1$	for $a=0$ the function $Q$ is linear in $x$	both
 III	48	$\sqrt{1-x_2}$	$\sqrt{1-x_1}$		both
 III	50	sin	sind		German
+III	50	(1)	(2)	$u$ stands only in the integral (2)	both
 III	51	$\cn(n+4K)$	$\cn(u+4K)$		both
 III	51	$\sn^2\varphi$	$\sin^2\varphi$	in the integral for $K'$	both
+III	51	$i\,du$, $du$	$2i\,du$, $2\,du$	by (1) and (2), $u=\frac12\int\frac{dz}{\sqrt{z(1-z)(1-\varkappa^2z)}}$	both
 III	52	$2iK$	$2iK'$		both
 III	56	$\beta_3$	$\beta_2$	twice	both
 III	59	périodisch	periodisch		German
 III	61	$2a$	$2u$	in $e_2$	both
+III	63	$2\pi i\,a_2$, $2\pi i\,a_1$	$2\pi i\,a_2\,du$, $2\pi i\,a_1\,du$		both
 III	65	$+\pi i(b_1n_1+\cdots)$	$+(b_1n_1+\cdots)$	in (16)	both
+III	65	$a_1n_1n_2\omega_1+a_2n_1n_2\omega_2$	$a_1n_1n_2\omega_2+a_2n_1n_2\omega_1$	by (10)	both
 III	70	$e^{-\frac{1}{4\pi i}\int\varphi(\omega)\,d\omega}$	$e^{\frac{1}{4\pi i}\int\varphi(\omega)\,d\omega}$	so that \S\,20, (4) holds	both
 III	72	$(-1)^{\nu+1}\,i$	$(-1)^{\nu}\,i$	in (4), by (1) with $\nu=1$, $\mu=0$	both
 III	73	$\vartheta_{11}$	$\vartheta_{00}$	in (8), last function of the fourth row	both
+III	73	(3), (4)	(3), (6)	(4) says nothing about $-v$	both
 III	77	$\frac12$	$\frac{1+\omega}{2}$	the third value	both
+III	79	$(-1)^{g_2}A_2$, $(-1)^{g_1}A_3$	$(-1)^{g_1}A_2$, $(-1)^{g_2}A_3$	by \S~20: $\vartheta_{01}$ changes its sign with the period $\omega$, $\vartheta_{10}$ with the period 1	both
 III	80	$\omega_1$	$\omega$	twice	both
+III	80	$(-1)^{g_1g_2'+g_2g_1'+g_1'g_2'}$	$(-1)^{g_1g_2'+g_2g_1'}$	by \S~21, (2), (3); only so does $v_1=v_2=v_3=v_4=\frac12$ with $g_1'=g_2'=1$ lead to $\vartheta_{00}^4=\vartheta_{01}^4+\vartheta_{10}^4$	both
 III	81	$\vartheta''_{g_1,g_1}$	$\vartheta''_{g_1,g_2}$		both
+III	81	$(-1)^{g_1+g_2}$	$(-1)^{g_1+g_2+g_1g_2}$	$\vartheta_{11}$ is an odd function	both
+III	81	dieser Funktion	dieser Funktionen		both
 III	82	Fundamentformeln	Fundamentalformeln		German
 III	85	$q^{4\nu-1}$	$q^{4\nu-2}$	in (7)	both
 III	86	$c^{2\pi iv\nu}$	$e^{2\pi iv\nu}$		both
 III	92	$-\omega''<v<\omega''$	$-\omega''<v''<\omega''$		both
+III	92	$q\,e^{2\pi iv}$	$q^2\,e^{\pm2\pi iv}$	the smallest $m$ is 2; this gives the limits that follow	both
 III	93	$e^{-\pi ia'_2(2u+\omega'_2)+b'_2}$	$e^{-\pi i[a'_2(2u+\omega'_2)+b'_2]}$	in (1)	both
+III	94	$T'(u,\omega_1,\omega_2)$	$T(u,\omega_1,\omega_2)$	see (9)	both
 III	96	$a, b, c, d$	$a, b, c, \partial$		both
 III	101	$L$	$\mathfrak{L}$	the group	both
 III	102	$A^{\pm\delta^\nu}$	$A^{\pm\delta^{(\nu)}}$		both
@@ -329,15 +509,20 @@ III	106	$\vartheta_{11}$	$\vartheta_{10}$	in the product on the right	both
 III	111	$\vartheta_{01}$	$\vartheta_{10}$	in (4), third factor	both
 III	111	$\vartheta_{01}\left(\frac{\nu}{n}\pm u\right)$	$\vartheta_{10}\left(\frac{\nu}{n}\pm u\right)$	in (7)	both
 III	117	$-1)=(1,1)]$	$-1]=(1,1)$		both
+III	119	$\sigma\bigl(\frac{\omega_1}2\bigr).$	$\sigma\bigl(\frac{\omega_1}2\bigr),$	in (16), a full stop for a comma	German
+III	122	$\alpha_4\mathfrak{A}'$	$\alpha_5\mathfrak{A}'$	$\alpha_3\mathfrak{A}'=\alpha_4\mathfrak{A}'$	both
 III	124	$\lambda u_1$	$\lambda u$	corrected by Weber, p.~733; in (8), four times	both
 III	131	$v'=\frac{1+\omega'}{2}$	$v'+\frac{1+\omega'}{2}$		both
+III	131	$(g_1,g_2)=(00),(01),(10)$ gehörigen Charakteristiken $(g_1',g_2')$	$(g_1',g_2')=(00),(01),(10)$ gehörigen Charakteristiken $(g_1,g_2)$	the table of \S~36 is to be read in this sense; it makes a difference for the classes III and VI	both
 III	132	$\vartheta_{01}^{\frac{n-1}{2}}$	$\vartheta_{10}^{\frac{n-1}{2}}$	in (9), the last factor	both
+III	137	von der Größe	von den Größen		German
 III	140	$\sqrt{1-\xi}$	$\sqrt{1-\zeta}$	in the line of (20)	both
 III	141	$t(v,2K,2K')$	$t(v,2K,2iK')$		both
 III	142	$e^{\frac{n^2\pi i}{4}\frac{K'}{K}-\cdots}$	$e^{\frac{n^2\pi}{4}\frac{K'}{K}-\cdots}$	in (9), by (3) with $n=1$	both
 III	144	$\operatorname{ns}^2u$	$\sn^2u$	in (13)	both
 III	145	$i$	$\frac{i}{\varkappa}$	in (21), the limit of $\sn u:\dn u$	both
 III	145	$\frac{i\varkappa'}{\varkappa}\frac{1}{\cn u}$	$-\frac{i\varkappa'}{\varkappa}\frac{1}{\cn u}$	in (19) and in the table, by (18) applied to $u+K$	both
+III	147	$L'=(1+\varkappa)K'$	$2L'=(1+\varkappa)K'$	in (26)	both
 III	152	\S\,43 (3), (15)	\S\,42 (3), (15)	\S.~43 has only (1) to (11)	both
 III	156	$v$	$0$	in (22), the lower limit	both
 III	163	$\cos\pi u$	$\cos2\pi u$	in (1)	both
@@ -351,10 +536,13 @@ III	165	$\theta$	$\Theta$	in (5), twice	both
 III	168	infinitum	infinitam	in the title of the paper of Gauss	both
 III	171	über dies	über diesen		German
 III	172	(17)	(18)	(18) gives the new modulus	both
+III	174	des vorigen Paragraphen	des \S~51		both
+III	178	\S~52	\S~53	theorem 1.	both
 III	180	$\alpha^2\beta\gamma$	$\alpha^2\beta\delta$	corrected by Weber, p.~733	both
 III	181	$\gamma_3(\omega)^{\pm1}$	$\gamma_2(\omega)^{\pm1}$	in 6.	both
 III	181	$j(\omega)$	von $j(\omega)$	in 6.	both
 III	181	$\gamma_2(\omega)\gamma_3(\omega)^{\pm1}$	$\gamma_2(\omega)^{\pm1}\gamma_3(\omega)$	in 7., by (14)	both
+III	184	\S~32	\S~37		both
 III	185	$g_3^2$	$g_2^2$	corrected by Weber, p.~733; in (5)	both
 III	186	$g_3^2$	$g_2^2$	corrected by Weber, p.~733; in (6) and (7)	both
 III	186	$\sigma'''(u)=0$	$\sigma'''(0)=0$		both
@@ -367,14 +555,17 @@ III	191	$\frac{n^2-2}{2}$	$\frac{n^2-1}{2}$		both
 III	191	$n$	$x$		both
 III	191	$\vartheta_{01}^{n^2}\vartheta_{00}$	$\vartheta_{01}^{n^2-1}\vartheta_{00}$	in I.; otherwise $A(0)$ is not $n$	both
 III	192	$\frac{i\varkappa'}{\varkappa}\frac1y$	$-\frac{i\varkappa'}{\varkappa}\frac1y$	in the table, by \S\,44, (19)	both
+III	193	aus der ersten	aus den beiden ersten	the third from the second, the fourth from the first	both
 III	194	$\left(y\sqrt{\frac{\varkappa}{\varkappa'}}\right)^2$	$\left(y\sqrt{\frac{\varkappa}{\varkappa'}}\right)^{n^2}$	in (8), row of $D$	both
 III	194	$\sqrt{\frac{\varkappa'}{\varkappa}}^{\,n^2-4}$	$\sqrt{\frac{\varkappa'}{\varkappa}}^{\,n^2}$	in (8), rows of $B$, $C$, $D$; from the first column with $x=0$	both
 III	196	$\sn^2x$	$\sn^2v$		both
 III	196	(14)	(13)		both
+III	197	\S~41	\S~46	formula (18)	both
 III	199	$p(u)^3$	$\wp(u)^3$	in (13)	both
 III	200	$\psi_{m+n}(u)$	$\psi_{m-n}(u)$	in (14), the second factor	both
 III	200	(5)	(11)		both
 III	201	$\sqrt{\frac{\varkappa}{\varkappa+i\varkappa'}}$	$\sqrt{\frac{\varkappa'}{\varkappa'+i\varkappa}}$	by $\dn^2=1-\varkappa^2\sn^2$	both
+III	202	IV, \S~57	II, \S~57	\S~57 has only I, for even, and II, for odd $n$	both
 III	203	$4\mu K'$	$4\mu K$	in 4.	both
 III	205	dieser letzteren Wurzel	dieser letzteren Wurzeln		German
 III	206	$\frac{2\nu+1}{u}$	$\frac{2\nu+1}{n}$	twice	both
@@ -393,21 +584,37 @@ III	217	sämtichen	sämtlichen		German
 III	220	$c\mu^2-(\partial-a)\mu\mu'-b\mu'^2$	$c\mu^2+(\partial-a)\mu\mu'-b\mu'^2$	by (4); so also in the two other congruences	both
 III	225	$n$	$h$	in (3), above the product sign	both
 III	226	Solche Transformationsgleichung	Solche Transformationsgleichungen		German
+III	226	Wurzel einer Transformation	Wurzel einer Transformationsgleichung		both
 III	230	$\dn k\Omega$	$\dn h\Omega$	in (8)	both
+III	231	(2), (3)	(2), (4)	these two define the functions $P$	both
 III	232	\S\,33, (15), (18)	\S\,38, (15), (18)	\S.~33 has only (1) to (9)	both
 III	233	$\alpha=\alpha a'+c\beta$	$\alpha=a\alpha'+c\beta'$		both
 III	240	(9)	(15)		both
+III	240	(3)	(4)	(4) is the expansion in powers of $q$	both
+III	242	$F_p[x,j(\omega)]$	$F_p[x,j(\omega)]=0$		both
+III	244	(29)	(30)		both
 III	249	(16)	(18)		both
 III	252	$a'$	$a_2$		both
 III	253	$q^{-\frac{7}{15}}$	$q^{-\frac{2}{15}}$		both
+III	253	$a\equiv\partial\equiv e\equiv1$, $a_2\equiv\partial_2\equiv e_2\equiv1$	$a\equiv\partial\equiv e$, $a_2\equiv\partial_2\equiv e_2$	in (12); only $a:e$ and $\partial:e$ are squares; for $n=9$ there is the case $a=\partial=e=3$	both
 III	259	$\beta'$	$\partial'$		both
 III	259	$+(\alpha^2-1)\beta\delta$	$-(\alpha^2-1)\beta\delta$	in $\varrho$, as on p.~260	both
+III	267	$\varepsilon^h2^{\frac{h+k-p-1}2}a_{p+1-h,\,p+1-k}=a_{h,k}$	$a_{p+1-h,\,p+1-k}=\varepsilon^h2^{\frac{h+k-p-1}2}a_{h,k}$	in (10), by (9); (11) has the coefficients in this form	both
+III	267	$\beta\leqq\frac{p+1}{2s}$	$\beta\leqq\frac{p-1}{2s}$	in (13), because $h$ and $k$ are at most $p$	both
+III	271	nach Potenzen $q$	nach Potenzen von $q$		German
 III	272	$v_1^2u$	$v_1^2u^2$	in (17)	both
 III	273	$\frac{\sqrt2}{v^3}$	$\left(\frac2n\right)\frac{\sqrt2}{v^3}$	in (19), by \S\,75, (1)	both
+III	274	$2xy-2x^3y^3$	$-2xy+2x^3y^3$	in (21); it then agrees with \S~10, (12) in the sign as well	both
+III	274	$(x^2-y^2)^3=4xy\,x'^4y'^4$	$(x^2-y^2)^3=-4xy\,x'^4y'^4$	for $n=5$, (1) and (19) give $xx'yy'=-\frac{2}{(uv)^3}$	both
+III	274	$-4xy(1-x^4y^4)$	$+4xy(1-x^4y^4)$	in (22), by the sign in the line before	both
 III	275	$c_2''$	$c_1''$	in (5)	both
+III	278	\S~72	\S~73	p.~262	both
+III	280	$A^2+B^2$	$A^2B^2$	in the equation for $n=105$; found by calculation	both
 III	281	genüge die Größe	genügen die Größen		German
 III	282	$z\xi$	$z\eta$	in (7)	both
 III	282	$\varrho$	$\zeta$	in (8)	both
+III	283	$\varrho$	$\zeta$	in (10), three times	both
+III	286	$(z'z'')$	$(z',z'')$	in (14), a comma is missing	German
 III	290	$c$	$p$		both
 III	306	$\begin{pmatrix}0,&\xi\\ \xi^{-1},&0\end{pmatrix}$	$\begin{pmatrix}0,&\xi\\ -\xi^{-1},&0\end{pmatrix}$	in (7); the determinant is $1$	both
 III	311	$j(w)$	$j(\omega)$		both
@@ -424,13 +631,18 @@ III	323	$\pm p,\ p',\ p'',\ \dots$	$\pm p\,p'\,p''\cdots$		both
 III	323	$(-1)^{\frac{p-1}{4}}$	$(-1)^{\frac{p-1}{2}}$		both
 III	325	$\left(\frac{p'}{p}\right)$	$\left(\frac{p}{p'}\right)$	the second time	both
 III	325	$-1$	$\mp1$	the value of $(-p,\pm8)$, by (3) and (5)	both
+III	325	(12)	(13)	(12) is already proved and is used here	both
 III	330	$\omega$	$\omega_2$	in (3)	both
 III	333	äquivalent. Wenn	äquivalent, wenn	corrected by Weber, p.~733	both
+III	333	$\varepsilon$ und $\varepsilon\eta$	$\eta$ und $\varepsilon\eta$		both
+III	334	(9) und (10)	(10) und (11)		both
 III	337	(17)	(12)		both
 III	339	mit ganzem rationalen	mit ganzen rationalen		German
 III	339	(3)	(4)		both
-III	340	$a_{12}$	$a_{22}$		both
+III	340	$a_{12}$	$a_{22}$	corrected by Weber, p.~733	both
+III	340	(1), (2)	(5), (6)	there the two values of $\Delta$ stand	both
 III	342	der Diskriminanten	der Diskriminante		German
+III	343	eine rationale ganze Zahl	eine rationale ganze Zahl $x$	the $x$ of (3)	both
 III	344	$p$	$p^k$		both
 III	345	$m$	$\mathfrak{m}$		both
 III	348	$-\beta-\delta\omega$	$-\beta+\delta\omega$	in (5), by (2)	both
@@ -446,6 +658,7 @@ III	360	$q$	$\mathfrak{q}$		both
 III	360	$+\varrho_2O_0\cdots+\varrho_\nu O_0$	$+\varrho_2O_0+\cdots+\varrho_\nu O_0$	in (6)	both
 III	361	$+\cdots\sigma_jO'$	$+\cdots+\sigma_jO'$	in (11)	both
 III	361	bestimmt wird	bestimmt werden		German
+III	361	$[O']$	$O'$		both
 III	363	$EO$	$\overline{E}O$	in (2)	both
 III	364	$a_uBC$	$a_\mu BC$	in (6)	both
 III	365	der numerischen Einheit in	der numerischen Einheiten in		German
@@ -455,28 +668,39 @@ III	366	$2h'=h$	$h'=2h$	by (14)	both
 III	367	$\Delta\equiv1$	$\Delta\equiv5$	the second time	both
 III	367	$\sqrt D$	$\sqrt\Delta$	in $\varepsilon$; $\sqrt D$ belongs to $\varepsilon^\lambda$	both
 III	368	der Diskriminanten	der Diskriminante		German
+III	368	4	2	$\frac14D$ is a discriminant; 4 then divides $Q^2$	both
 III	370	$\lambda$, $\mu$, $\nu$	$\mu$, $\nu$, $\lambda$	as $\lambda=\mu\nu$, $C=AB$	both
 III	371	$a_1a_2c$	$-a_1a_2c$		both
 III	372	durch $a$	durch $\mathfrak{a}$		both
 III	373	$a^nc$	$a^{n-1}c$	in 5., by (18)	both
+III	373	Diskriminante $\Delta$	Diskriminante $D$	$\Delta$ is the discriminant of the field	both
 III	374	$Q$	$[Q]$		both
 III	374	$b$	$\mathfrak{b}$		both
 III	376	diese Klasse	diese Klassen		both
 III	377	$\psi(D,m'),\ \psi(D,m'')$	$\psi(D,m')\,\psi(D,m'')$	in (6)	both
 III	378	$\psi(D,q)$	$\psi(D,m)$		both
+III	378	(5)	(6)		both
 III	379	$\frac{n}{e^2}$	$\frac{m}{e^2}$		both
+III	380	der in $D$ aufgehenden verschiedenen Primzahlen	der in $D$ aufgehenden verschiedenen Primzahlen, im Falle 1) der ungeraden,	for $D=20$ the only fundamental divisors are 1 and 5	both
 III	382	relaliv	relativ		German
+III	383	1.	4.	4.\ says that the character depends only on the class	both
+III	384	\S~103 (8)	\S~85 (8)	the rule for products	both
 III	385	$\bar e$	$e$	in (23); see (22)	both
 III	386	$\left(\frac{-2}{a}\right)$	$\left(\frac{2}{a}\right)$	in (3)	both
 III	386	mod $D$	für $D$	in (5), in the first line	both
 III	387	$\Delta\equiv-m'$, $\Delta\equiv-4m'$	$\Delta=-m'$, $\Delta=-4m'$	in (8)	both
 III	387	$\frac{\pm2}{a}$	$\frac{\mp2}{a}$	as $\pm m''\equiv1\pmod4$	both
+III	389	aus $M$	aus $Z$	$A$ contains $M$	both
 III	390	$P$, die Gruppen	$P$ die Gruppe		both
 III	391	jeder quadratischer	jeder quadratische		German
 III	393	$\equiv1\pmod8$	$\equiv1\pmod4$	the case $\frac14D\equiv5\pmod8$ would be missing	both
 III	393	$b+ax$	$b+2ax$	here and in the following congruence	both
-III	394	$+1,-5\pmod4$	$+1,+5\pmod8$	in b)	both
+III	394	$+1,-5\pmod4$	$+1,+5\pmod8$	in b); corrected by Weber, p.~733, where the $-5$ is struck out	both
+III	394	\S~99, Bd.~II, \S~21	\S~98, Bd.~II, \S~2	in the note	both
+III	395	\S~98, 12.	\S~100, 12.		both
 III	398	$x=\pm2$, $y=0$	$x_1=\pm2$, $x_2=0$		both
+III	400	\S~98	\S~97	formula (9)	both
+III	402	des Gebietes $F_t$	des Gebietes $F_1$	the area of $F_t$ is $tV$	both
 III	404	von $r$	$r$ von $Q$		both
 III	405	$y$	(12)		both
 III	408	$\sin\frac{mk\pi}{-\Delta}$	$\sin\frac{2nk\pi}{-\Delta}$		both
@@ -487,13 +711,18 @@ III	416	(10)	(7)		both
 III	416	genügt	genügen		German
 III	418	$\eta$	$\xi$		both
 III	421	bedeutete	bedeuten		German
+III	421	$F_n(u,u)$	$F_n(u,u)=0$		both
 III	422	(1)	(12)		both
 III	423	Klassenvarianten	Klasseninvarianten		German
+III	423	$F_n(u,u)$	$F_n(u,u)=0$		both
 III	425	$n=\delta x'$	$x=\delta x'$		both
 III	427	$F_k(u,u)$	$F_n(u,u)$		both
 III	428	$\frac12(b_2^2+m)$	$\frac14(b_2^2+m)$		both
 III	429	$(a_2,b,ca)$	$(a_2,b,ca_1)$		both
+III	434	einer Diskriminante	dieser Diskriminante	namely of $-m$, by (18)	both
 III	438	(7)	\S\,120, (10)		both
+III	438	$+\gamma p^\varepsilon$	$-\gamma p^\varepsilon$	by (4)	both
+III	438	$p^\varepsilon\gamma=-cx$	$\gamma=-cx$	in (6), by comparison with (5)	both
 III	439	der Kongruenz	die Kongruenz		German
 III	439	(16)	(8)	here and twice below the numbers of \S\,121 are cited as if they were higher by 8	both
 III	440	(18)	(10)		both
@@ -505,6 +734,7 @@ III	446	(17)	(16)	at the first place: the product of two factors stands in (16)	
 III	446	(14)	(17)		both
 III	446	(19), (20)	(20), (19)		both
 III	448	und Körper	im Körper		German
+III	449	5.	7.	only 7.\ shows that the field is of degree $2h$	both
 III	451	$A'^2c$	$A'c^2$	in (8)	both
 III	453	$gp$	$\gamma p$		both
 III	454	(3)	(15)		both
@@ -512,12 +742,27 @@ III	455	so sind nach den Resultaten	so ist nach den Resultaten		German
 III	461	kommen einer	kommt einer		German
 III	462	$\gamma_3(\omega)$	$\gamma_2(\omega)$	see \S\,125	both
 III	462	$\frac{-1+\sqrt{-27}}{3}$	$\frac{-1+\sqrt{-27}}{2}$		both
+III	466	$B$ gerade	$B$ durch 4 teilbar	as before; for $\omega=-1+\sqrt{-2}$, where $B=2$, the theorem fails	both
+III	468	1.	3.	the theorem on $f(\omega)^8$	both
 III	469	(3)	(2)	$A\omega^2+2B\omega+C=0$	both
+III	473	$2n\delta$	$n\delta$	by (26) with (2); then $\alpha\delta-\beta\gamma=1$ gives (24)	both
+III	473	4. bis 8.	4. bis 9.	case 6) of the table rests on 9.	both
+III	483	$\vartheta_{10}^4[f(\omega)^8+f_1(\omega)^8]$	$\vartheta_{01}^4[f(\omega)^8+f_2(\omega)^8]$	in the note; $f_1(\omega)^8$ begins with $q^{-\frac13}$	both
+III	484	$e^{-\frac{5r\pi i}{24}}\eta$	$e^{\frac{5r\pi i}{24}}\eta$	in the second of equations (34); only so do $\sqrt2\,\xi\eta=x^2$ and (35) hold	both
 III	485	$f(\sqrt{-41})$	$f(\sqrt{-41})^2$	twice, in (37); by calculation	both
 III	486	$\frac{(-1)^{\frac{m+1}{8}}}{x}$	$\frac{(-1)^{\frac{m+1}{8}}}{x^2}$	in $B$; by calculation	both
+III	490	$e^{\frac{r\pi i}{24}}$	$e^{-\frac{r\pi i}{24}}$	in both lines; $f(\omega+2)=e^{-\frac{\pi i}{12}}f(\omega)$	both
 III	491	$B^2$	$B^3$	the first term for $m=19$	both
+III	495	bleibt ungeändert	geht über in $(-1)^\nu A_\nu$	by the identity on p.~494	both
+III	496	$i\sqrt7$, $-i\sqrt{11}$	$-i\sqrt7$, $i\sqrt{11}$	the quadratic residues have the minus sign in the sums	both
+III	496	$q^{-\frac17}\varrho^{3\nu}$, $-q^{-\frac5{22}}\varrho^{5\nu}$	$-q^{-\frac17}\varrho^{3\nu}$, $q^{-\frac5{22}}\varrho^{5\nu}$	in (18)	both
+III	496	$-1$	$+1$	by (18) with the right signs	both
 III	497	$\sqrt2\,v_3$, $\sqrt2\,v_5$	$\sqrt[4]2\,v_3$, $\sqrt[4]2\,v_5$	in (24)	both
 III	497	$u=\sqrt2$	$u=\sqrt[4]2$		both
+III	497	$A_7=-\bigl(u^{12}-\frac{64}{u^{12}}\bigr)^2$	$A_7=\bigl(u^{12}-\frac{64}{u^{12}}\bigr)^2$	in (25)	both
+III	498	$=\bigl(u^{12}-\frac{64}{u^{12}}\bigr)^2$	$=-\bigl(u^{12}-\frac{64}{u^{12}}\bigr)^2$	in (28), whose left side is $-A_7$	both
+III	498	$u^{12}-\frac{64}{u^{12}}$	$i\bigl(u^{12}-\frac{64}{u^{12}}\bigr)$	in (29), by (28); the sign of $z$ is free	both
+III	499	$A_{11}=\bigl(u^{12}-\frac{2^6}{u^{12}}\bigr)^3\cdots$	$A_{11}=-\bigl(u^{12}-\frac{2^6}{u^{12}}\bigr)^3\cdots$	$-A_{11}$ is the product of the $w_\nu$, which by (18) begins with $+q^{-\frac52}$	both
 III	500	Größe	Größen		German
 III	500	$a, b, c$	$a, \partial, c$		both
 III	502	Transformatoren	Transformationen		German
@@ -534,13 +779,15 @@ III	511	$ixm$, $ix'm$	$2ixm$, $2ix'm$	three times; $\sqrt D=2im$	both
 III	512	$\Phi(-i,Mu)$	$\Phi(-iM,u)$	in (23)	both
 III	512	aus den	aus dem		German
 III	512	(2)	(1)		both
+III	512	$D\equiv1\pmod8$	$D\equiv5\pmod8$		both
 III	513	$2i\sqrt{m'm''}$	$4i\sqrt{m'm''}$	in (5)	both
 III	514	$\frac{m''+1}{2}$, $\frac{m''-1}{2}$	$-\frac{m''+1}{2}$, $-\frac{m''-1}{2}$	in (9), as in (8)	both
 III	515	$n$	$u$	four times, in $\Psi(\pm\sqrt{m'},n)$ and the like	both
 III	515	$m''\equiv1$	$m''\equiv3$		both
 III	516	$\sqrt{m''}$	$\sqrt{m'}$	the second time	both
 III	518	(16)	(17)		both
-III	525	$Ax$	$Ax^2$	in (1)	both
+III	519	ausschließlich	einschließlich	the number of the genera requires $\sqrt2$	both
+III	525	$Ax$	$Ax^2$	in (1); corrected by Weber, p.~733	both
 III	526	$M$	$M_s$	in (6)	both
 III	527	$A_s$	$A^s$	in (8)	both
 III	530	$e_t$	$e^t$	in (24)	both
@@ -572,41 +819,63 @@ III	565	$(2m+1)!$	$(4m+1)!$	in the series for $\wp(u)$; the factors $2^{-m}$ of 
 III	570	$P_u(x)$	$P_\mu(x)$	in (11)	both
 III	570	$0$	$27\cdot64$	see 5.	both
 III	571	$64\cdot27$	$0$	see 4.	both
+III	572	$\Phi,\Psi$	$\Psi,\Phi$	$\Psi$, the numerator, belongs to $R$, $\Phi$ to $P$	both
 III	573	$\equiv\pm i\frac{\nu'}{\mu}$	$,\ \pm i\frac{\nu'}{\mu}$	in the case (1) b)	both
+III	575	in $\Omega$	in $\mathfrak{K}(\Delta)$	by 3.\ and by the sentence after 5.\ the coefficients lie in the class field	both
+III	577	$\frac12(m^2-1)$	$m^2-1$	of degree $\frac12(m^2-1)$ in $x^2$	both
+III	578	$\frac{2h+1}2$	$\frac{2\nu+1}2$	in the exponent of $q$	both
 III	579	$m^2-2$	$m^2-1$	in (14), by (13)	both
+III	582	$\varkappa_{\mu,\mu'}$	$x_{h,h'}$	the factors in (10)	both
 III	583	$2(lm+h'n)\,iK'$	$2(l'm+h'n)\,iK'$		both
 III	585	3.	1.	see p.~584	both
+III	585	$\sn\frac{\omega}{\sqrt\varkappa}$	$\sn\frac{w}{\sqrt\varkappa}$	in (12)	both
+III	585	$\mu\,\sn\frac{w}{\sqrt\varkappa}$	$\mu\sqrt\varkappa\,\sn\frac{w}{\sqrt\varkappa}$	in (12), in the denominator; by (10)	both
+III	586	(8)	(10)		both
+III	588	$A_{m-1}$	$A_{m-2}$	$m$ and the indices are odd	both
+III	589	$\frac{2\varrho}{\mu_2}$	$\frac{2\varrho}{\mu}$	in (25)	both
+III	591	S.~589	S.~587		both
 III	592	deren Koeffizient ganze Zahlen	deren Koeffizienten ganze Zahlen		German
 III	592	von Graden	vom Grade		German
+III	592	(8)	(9)	(8) defines $\alpha_1$	both
 III	593	ist ein Körper $\mathfrak{L}$, ein Hauptideal	ist im Körper $\mathfrak{L}$ ein Hauptideal		German
+III	593	des Produktes (1), des Produktes (2)	des Produktes (2), des Produktes (1)	$\tau_0$, the product (2), divides $\mu$, the product (1)	both
 III	595	$4\psi(\boldsymbol{s})^4$	$4\varphi(\boldsymbol{s})^4$	one of the two	both
 III	595	$\varphi'(\boldsymbol{s})\psi(\boldsymbol{s})$	$\varphi(\boldsymbol{s})\psi'(\boldsymbol{s})$	the second time	both
 III	595	ein Quadrat erheben	ins Quadrat erheben		German
 III	601	$A$	$t$		both
 III	601	$\pi$	$2\pi$	the area is $\frac{2\pi}{\sqrt{-\Delta}}$; so also in (5) and (7)	both
+III	601	in $\overline{E}A$ enthaltenen ganzen Hauptideale	durch $\mathfrak{m}$ teilbaren ganzen Zahlen in $A$	the ideals follow only in the remark after (7)	both
 III	602	unter der	unter den		German
 III	603	$0,\infty$	$1,\infty$	in (8)	both
+III	604	der Idealklasse	der Idealklassen		both
+III	604	$h$ Summe	$h$ Summen		German
 III	605	$hG$	$hg$	in (17); by (11) and (21)	both
 III	606	$\prod\,\frac{s-1}{\prod}$	$\frac{s-1}{\prod}$	the first sign of a product is to be struck out	both
 III	607	$N_{\mathfrak{K}}(\mathfrak{p}_1)$	$N_\Omega(\mathfrak{p}_1)$	in (2); $N_{\mathfrak{K}}(\mathfrak{p}_1)=p^n$	both
+III	609	$\mathfrak{K}(\xi)$	$\Omega(\xi)$		both
 III	611	$k$	$\varkappa$	above the sum	both
 III	612	$Q_k$	$Q_\varkappa$		both
 III	612	$\chi_\varkappa(A_i')$	$\chi_\varkappa(\overline{A_i'})$	in (3)	both
 III	617	$O$	$O'$		both
 III	623	transcendentes	transcendantes		both
 III	623	Nr.~88	S.~88		both
+III	623	Bd.~92, 1881; Bd.~92, 1879	Bd.~92, 1882	vol.~92 appeared in 1882; Kummer's jubilee was in 1881	both
+III	625	in bezug auf $\theta$	in bezug auf $z$	so on p.~668	both
 III	626	$x_2^{(2)}\theta$	$x_1^{(2)}\theta$	in (7)	both
 III	628	der Determinante	der Determinanten		German
 III	629	$\eta_{f-1}\theta^{f-1}$	$\eta_{f-1}\theta$	in (11)	both
+III	629	Zahl	Funktion		both
 III	630	$\theta_k$	$\theta^k$		both
 III	630	$\theta^{e-1}$	$\theta^{f-1}$	$k$ runs to $f-1$ in (15)	both
 III	631	$S(x\xi)$	$S(x\zeta)$	in (21)	both
 III	633	$y_{r+n-1}$	$y_{r+n-2}$	in (10), the last term of $x_{1,r}$	both
 III	634	$(-1)^{\frac12n(n+1)}$	$(-1)^{\frac12n(n-1)}$	here and in (16) and (17)	both
+III	634	(2)	(4)		both
 III	636	$\psi(t)$	$\chi(t)$		both
 III	642	in der der Nenner	in dem der Nenner		German
 III	642	$t_2^{n-1}$	$t^{n-1}$	in (6)	both
 III	642	$t^{n-2},\cdots+$	$t^{n-2}+\cdots+$	in (6)	both
+III	642	$\overline{x}_{i,n}$	$\overline{x}_{i,k}$		both
 III	643	$x_{2,2}$	$\overline{x}_{2,2}$	in (7)	both
 III	646	$\beta v$	$\gamma v$	in $\varepsilon_1$	both
 III	646	3.	2.		both
@@ -614,11 +883,13 @@ III	647	$\omega$	$\overline{\omega}$		both
 III	647	$N_a(\omega)$	$N_a(\overline{\omega})$		both
 III	647	ganz rationale Funktionen	ganze rationale Funktionen		German
 III	648	das	daß		German
+III	648	$\Omega$	$\overline{\Omega}$		both
 III	649	$\alpha_n$	$\alpha_m$		both
 III	649	$+a_mE_m$	$+\cdots+a_m\mu^{m-1}E_m$	in (5)	both
 III	650	$\omega$	$\overline{\omega}$		both
 III	650	$\omega\pi_2\pi_3\ldots$	$\overline{\omega}\pi_1\pi_2\ldots$	in $\overline{\omega}_3$	both
 III	651	mit dem $\omega$	mit den $\omega$		German
+III	651	Zahlen	Funktionen		both
 III	652	konstanten Koeffizienten	konstante Koeffizienten		German
 III	653	$\omega_n=c_n$	$\omega_n\equiv c_n$		both
 III	654	$+\cdots x_n\omega_n$	$+\cdots+x_n\omega_n$	in (8)	both
@@ -627,11 +898,14 @@ III	656	(12)	(22)		both
 III	656	$(t-\tau_2)^{e_1}$	$(t-\tau_1)^{e_1}$	in (23), the last row	both
 III	657	$u_{k,1},u_{k,2},\ldots,u_{k,n}$	$u_{1,k},u_{2,k},\ldots,u_{n,k}$	in (25) and after it; see (26)	both
 III	658	$-S(\tau)$, $-S(\omega)$	$S(\tau)$, $S(\omega)$	in (31) and after it, by \S\,172, (20)	both
+III	658	(20)	(25)		both
 III	661	$z^2$	$z_1^2$	in (5), first line	both
+III	661	Zahlen	Funktionen		both
 III	662	$\Phi'(r_1)$	$\Phi'(\tau_1)$	in the derivative of (10)	both
 III	665	mit konstantem Koeffizienten	mit konstanten Koeffizienten		German
 III	666	bilden	bildet		German
 III	673	in höhere Ordnung	in höherer Ordnung		German
+III	673	1.	(1)	formula (1), not theorem 1.	both
 III	674	$c_2\eta_1'$	$c_2\eta_2'$	in (11)	both
 III	675	die vorangehende	die vorangehenden		German
 III	678	3. 3)	4. 3)		both
@@ -652,6 +926,7 @@ III	702	$a_0$	$a_0z$		both
 III	704	$x^{-m+2}$	$z^{-m+2}$	in (10)	both
 III	706	$\mathfrak{P}_r$	$\mathfrak{P}_p$	in (19)	both
 III	706	$\mathfrak{P}_n$	$\mathfrak{P}_p$		both
+III	706	in $z$	von $\sigma$		both
 III	711	$\vartheta_{11}$	$\vartheta'_{11}$	in (11), the first factor	both
 III	712	$2i$	$-2i$	in (16)	both
 III	714	$-\tg\pi v$	$\tg\pi v$	in (6)	both
@@ -684,3 +959,4 @@ III	725	$f(\sqrt{-357})^6$	$f(\sqrt{-357})^{12}$		both
 III	726	$5+\sqrt{26}$	$(5+\sqrt{26})^2$	for $m=520$	both
 III	726	$2$	$2^4$	for $m=760$	both
 III	728	366	376	proper representability is defined on p.~376	both
+III	732	$<\sum\delta_sg_s+\alpha u$	$<\varkappa\sum\delta_sg_s+\alpha u$	in the correction to Volume~II, p.~697	both

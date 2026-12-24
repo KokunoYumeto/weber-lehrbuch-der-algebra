@@ -1,37 +1,36 @@
 % !PRINTED 531
 \weberpage{531}
-
 %<<CONT
-can be carried out, and with regard to the value $2i\sqrt m$ of $A(\omega_1+\omega_2)$ it gives:
+integration. Using the value $2i\sqrt m$ of $A(\omega_1+\omega_2)$, this gives:
 \[
 \varphi_\pm(\nu) = \frac{A}{2\pi\sqrt m\,y}\,e^{2\pi i y\nu\omega},
 \]
-in which $\omega=\omega_1$ or $=\omega_2$ is to be set, according as the upper or the lower sign is taken in $\varphi_\pm(\nu)$. By carrying out the summation with respect to $y$ there follows from this:
+where we are to put $\omega=\omega_1$ or $=\omega_2$, according as the upper or lower sign is taken in $\varphi_\pm(\nu)$. Summing over $y$ gives:
 \[
 \sum\limits_{1,\,\infty}^{\nu}\sum\limits_{1,\,\infty}^{y}\varphi_\pm(\nu) = -\frac{A}{2\pi\sqrt m}\sum\limits_{1,\,\infty}^{\nu}\log\left(1-e^{2\pi i\nu\omega}\right),
 \]
-and the sum with respect to $\nu$ can be reduced to the function $\eta(\omega)$, since by \S\,24, (8):
+and the sum over $\nu$ can be reduced to the function $\eta(\omega)$, since by \S~24, (8), we have:
 \[
-\eta(\omega) = e^{\frac{\pi i \omega}{12}}\prod\limits_{1,\,\infty}^{\nu}\left(1-e^{2\pi i\nu\omega}\right)
+\eta(\omega) = e^{\frac{\pi i \omega}{12}}\prod\limits_{1,\,\infty}^{\nu}\left(1-e^{2\pi i\nu\omega}\right).
 \]
-holds. Accordingly there results, always for $s=1$,
+Thus, still for $s=1$, we get:
 \[
 \sum\limits_{1,\,\infty}^{\nu}\sum\limits_{1,\,\infty}^{y}\varphi_\pm(\nu) = -\frac{A}{2\pi\sqrt m}\left(\log\eta(\omega) - \frac{\pi i \omega}{12}\right).
 \]
 
-If we introduce this result into (19), after having set $s=1$ there, we obtain the limiting value of $Q_s$:
+Putting this result into (19), after setting $s=1$ there, we get the limit of $Q_s$:
 \weq{26}{Q = -\frac{2\pi}{\sqrt m}\log\eta(\omega_1)\eta(\omega_2) - \frac{\pi^2}{3A}.}
 
-Accordingly we obtain from (4), (25), (26) the following limit formula, the derivation of which was the aim of this discussion:
+From (4), (25), (26) we thus get the following limit formula, which was the aim of this investigation:
 \weq{27}{\begin{aligned}
 \Lim\limits_{s=1}\sum\limits^{x,y}\frac{1}{(Ax^2+2Bxy+Cy^2)^s} - \frac{\pi}{(s-1)\sqrt m}\\
 = -\frac{2\pi\Gamma'(1)}{\sqrt m} + \frac{\pi}{\sqrt m}\log\frac{A}{4m} - \frac{2\pi}{\sqrt m}\log\eta(\omega_1)\eta(\omega_2).
 \end{aligned}}
 
-From (27) there follows, in agreement with \S\,140, (5):
+In agreement with \S~140, (5), (27) gives:
 \[
 \Lim (s-1)\sum\limits^{x,y}\frac{1}{\psi^s} = \frac{\pi}{\sqrt m},
 \]
-hence depending only on $m$, not on the particular form $\psi$. If we now understand $A, 2B, C$ to be integers and let $\psi$ run through a complete system of representatives of the classes of forms belonging to the discriminant $-4m$, then it follows
+which thus depends only on $m$, not on the particular form $\psi$. If we now take $A, 2B, C$ to be integers and let $\psi$ run through a complete system of representatives of the form classes belonging to discriminant $-4m$, it follows that
 \weq{28}{\Lim\limits_{s=1}(s-1)\sum\limits^{\psi}\sum\limits^{x,y}\frac{1}{\psi^s} = \frac{\pi h}{\sqrt m},}
-where $h$ is the class number belonging to the discriminant $-4m$.
+where $h$ is the class number for discriminant $-4m$.

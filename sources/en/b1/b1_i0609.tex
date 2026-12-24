@@ -1,9 +1,6 @@
 % !PRINTED 584
 \weberpage{584}
-
-To form the biquadratic equation whose roots are $\eta$,
-$\eta_1$, $\eta_2$, $\eta_3$, we first seek the quadratic equation
-with the roots $\eta$, $\eta_2$, and obtain it from
+To form the biquadratic equation with roots $\eta$, $\eta_1$, $\eta_2$, $\eta_3$, we first look for the quadratic equation with roots $\eta$, $\eta_2$, and get it from
 \[
 \begin{aligned}
 2(\eta+\eta_2)&=-1+\sqrt{n}\\
@@ -11,38 +8,31 @@ with the roots $\eta$, $\eta_2$, and obtain it from
 \end{aligned}
 \]
 
-If we square these two equations and subtract the
-second from the first, then by (30), (31) and (33) it follows that
+If we square these two equations and subtract the second from the first, then by (30), (31), and (33) we get
 \weq{35}{16\,\eta\,\eta_2=1+n-2\sqrt{n}-2n(-1)^f-2a(-1)^f\sqrt{n}.}
 
-But by (29) and (35) the coefficients of the quadratic
-equation sought are determined. It reads:
+Now (29) and (35) determine the coefficients of the quadratic equation we are looking for. It is
 \[
 \eta^2+\frac{\eta}{2}+\frac{1+n-2n(-1)^f}{16}=\left(\frac{\eta}{2}+\frac{a(-1)^f+1}{8}\right)\sqrt{n},
 \]
-and the biquadratic equation for the four periods is obtained
-by squaring both sides:
+and we get the biquadratic equation for the four periods by squaring both sides:
 \weq{36}{\left(\eta^2+\frac{\eta}{2}+\frac{1+n-2n(-1)^f}{16}\right)^2-n\left(\frac{\eta}{2}+\frac{a(-1)^f+1}{8}\right)^2=0.}
 
-If we seek the coefficient of the first power of $\eta$, which
-must be an integer, we find for it
-\weq{37}{\frac{1+n-2n(-1)^f}{16}-n\,\frac{a(-1)^f+1}{8};}
-$f$ is even when $n\equiv 1$, odd when $n\equiv 5 \pmod{8}$,
-and accordingly
+If we look for the coefficient of the first power of $\eta$, which must be an integer, we find
+\weq{37}{\frac{1+n-2n(-1)^f}{16}-n\,\frac{a(-1)^f+1}{8}.}
+Now $f$ is even if $n\equiv 1$ and odd if $n\equiv 5 \pmod{8}$, so
 \[
 1+n-2n(-1)^f\equiv 0 \pmod{8}.
 \]
 
-But from this it follows by (37) that $a(-1)^f+1$ must be
-divisible by 4, hence
+But then (37) requires $a(-1)^f+1$ to be divisible by 4, so
 \weq{38}{a\equiv -(-1)^f \pmod{4},}
-and from this it is further to be concluded, by (34), that $b$ must
-be even, hence
+and from this, by (34), we can further conclude that $b$ must be even, that is,
 \weq{39}{b\equiv 0 \pmod{2}.}
 
-The biquadratic equation takes a simpler form under the substitution
-\weq{40}{4\eta+1=\zeta}
-and by (36) becomes:
+The biquadratic equation takes a simpler form if we set
+\weq{40}{4\eta+1=\zeta.}
+By (36) it then becomes
 \weq{41}{[\zeta^2+n(1-2(-1)^f)]^2-4n[\zeta+(-1)^f a]^2=0,}
-or, if we separate the two cases $n\equiv 1$ or $\equiv 5 \pmod{8}$:
+or, if we separate the two cases $n\equiv 1$ and $\equiv 5 \pmod{8}$,
 \weq{42}{\begin{aligned}(\zeta^2-n)^2-4n(\zeta+a)^2&=0\\(\zeta^2+3n)^2-4n(\zeta-a)^2&=0.\end{aligned}}

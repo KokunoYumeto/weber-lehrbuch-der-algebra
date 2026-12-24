@@ -2,8 +2,9 @@
 \weberpage{129}
 %<<CONT
 \weq{6}{f(\alpha+h)=f(\alpha)+h f'(\alpha)+\frac{h^2}{1\cdot2}f''(\alpha)+\cdots}
+we set
 \weq{7}{h=-\delta\frac{f(\alpha)}{f'(\alpha)},}
-and obtain
+and get
 \weq{8}{\begin{aligned}
  &f(\alpha+h)=(1-\delta)f(\alpha) \\
  &\quad+\delta^2\left\{\frac{f(\alpha)^2f''(\alpha)}{1\cdot2\cdot f'(\alpha)^2}
@@ -12,28 +13,28 @@ and obtain
 
 Now by (2)
 \[
-f'(\alpha)=n(\alpha-\beta_1)(\alpha-\beta_2)\ldots(\alpha-\beta_{n-1});
+f'(\alpha)=n(\alpha-\beta_1)(\alpha-\beta_2)\ldots(\alpha-\beta_{n-1}).
 \]
-therefore, if the absolute values of $(\alpha-\beta_1),(\alpha-\beta_2) \ldots (\alpha-\beta_{n-1})$ are denoted by $r_1,r_2 \ldots r_{n-1}$,
+So if we denote the absolute values of $(\alpha-\beta_1),(\alpha-\beta_2)\ldots (\alpha-\beta_{n-1})$ by $r_1,r_2 \ldots r_{n-1}$, then
 \[
  |f'(\alpha)|=nr_1r_2\ldots r_{n-1}.
 \]
-Since $\alpha$ lies outside the circle $\varrho_1$ drawn about $\beta_1$, we have $r_1>\varrho_1,r_2>\varrho_2\ldots$, and consequently
+Since $\alpha$ lies outside the circle $\varrho_1$ drawn around $\beta_1$, we have $r_1>\varrho_1,r_2>\varrho_2\ldots$, and consequently
 \[
  |f'(\alpha)|>n\varrho_1\varrho_2\ldots\varrho_{n-1}.
 \]
-Thus $|f'(\alpha)|$ is greater than a positive number $k$ independent of the position of $\alpha$ in $G$. It follows that one can choose a sufficiently large positive number $Q$, likewise independent of the position of $\alpha$ and of the proper fraction $\delta$, so that
+Thus $|f'(\alpha)|$ is greater than a positive number $k$ independent of the position of $\alpha$ within $G$. It follows that we can choose a sufficiently large positive number $Q$, also independent of the position of $\alpha$ and of the proper fraction $\delta$, so that
 \weq{9}{\left|\frac{f(\alpha)^2f''(\alpha)}{1\cdot2\cdot f'(\alpha)^2}
  -\frac{\delta}{1\cdot2\cdot3}\,\frac{f(\alpha)^3f'''(\alpha)}{f'(\alpha)^3}+\cdots\right|<Q.}
 
-One can obtain $Q$ by replacing in the denominators on the left of (9) $f'(\alpha)$ by $k$, replacing $\delta$ by $1$, replacing all the other terms by their absolute values, replacing finally the absolute value of $\alpha$ by the greater value $R$, and then making the number so obtained arbitrarily larger. From (8) one then obtains
+To get $Q$, on the left side of (9) we can replace $f'(\alpha)$ in the denominators by $k$, replace $\delta$ by $1$ and all the other terms by their absolute values, and finally replace the absolute value of $\alpha$ by the larger value $R$, then increase the number so found by as much as we please. Then (8), in turn, gives
 \weq{10}{|f(\alpha+h)|<(1-\delta)|f(\alpha)|+\delta^2Q.}
 
-Assume now $Q$ so chosen that, for every $\alpha$ in $G$,
+Let us now choose $Q$ so that for every $\alpha$ inside $G$ we have
 \[
- 2Q>|f(\alpha)|=a
+ 2Q>|f(\alpha)|=a,
 \]
-which is plainly compatible with the above determination. We may then put
+which is plainly compatible with how we chose it above. We can then set
 \[
 \delta=\frac{a}{2Q},\qquad
 h=-\frac{a f(\alpha)}{2Q f'(\alpha)}

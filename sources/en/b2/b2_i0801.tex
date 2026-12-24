@@ -4,44 +4,34 @@
 \[
 Q(s) = \frac{1}{m(s-1)} \sum\limits^{A} \chi(A) + \sum\limits^{A} \chi(A)\, C(s),
 \]
-and from this the theorem:
+and from it the following theorem:
 
-2. \gesperrt{The sums $Q_2, \ldots, Q_\mu$ take finite values for $s=1$,}
-$Q_1$ \gesperrt{becomes infinite, and indeed we have}
+2. \gesperrt{The sums $Q_2, \ldots, Q_\mu$ take finite values at $s=1$;} $Q_1$ \gesperrt{becomes infinite, and in fact we have}
 \[
 \Lim\limits_{s=1} (s-1)\, Q_1(s) = \frac{\mu}{m}.
 \]
 
-In order to transform the sums $Q(s)$, we denote by $p$ every prime that does
-not divide $m$, and multiply all the infinite series of the form
+To rewrite the sums $Q(s)$, we let $p$ denote each prime number not dividing $m$ and multiply together all the infinite series of the form
 \[
 1 + \frac{\chi(p)}{p^s} + \frac{\chi(p^2)}{p^{2s}} + \cdots
-= \frac{1}{1 - \chi(p)\, p^{-s}}
+= \frac{1}{1 - \chi(p)\, p^{-s}}.
 \]
-with one another. In this way we obtain [cf. \S\,192, (8)]:
+This gives us [cf. \S~192, (8)]:
 \weq{11}{Q(s) = \prod\limits^{p} \frac{1}{1 - \chi(p)\, p^{-s}}.}
 
-Now if $p$ belongs to the exponent $f$, that is, if $f$ is the least positive
-number satisfying the congruence
-\weq{12}{p^f \equiv 1 \pmod{m}}
-and if $\mu = ef$, then among the $\chi(p)$ every $f$th root of unity occurs
-exactly $e$ times, and we have therefore (for a variable $x$):
+Now if $p$ belongs to the exponent $f$, that is, if $f$ is the least positive number satisfying the congruence
+\weq{12}{p^f \equiv 1 \pmod{m},}
+and $\mu = ef$, then each $f^{\text{th}}$ root of unity occurs exactly $e$ times among the $\chi(p)$, and so (for a variable $x$)
 \[
-\prod\limits^{\chi} [1 - \chi(p)\, x] = (1 - x^f)^e,
+\prod\limits^{\chi} [1 - \chi(p)\, x] = (1 - x^f)^e.
 \]
-and accordingly there follows from (11):
+Thus (11) gives
 \weq{13}{Q_1 Q_2 \ldots Q_\mu = \prod\limits^{p} \frac{1}{(1-p^{-fs})^e}.}
 
-We now introduce, without assuming the irreducibility of the cyclotomic
-equation, the cyclotomic field $\Omega_m$, whose still unknown degree we shall
-denote by $\nu$. But since the primitive $m$th root of unity $r$ satisfies a
-rational equation of degree $\mu$, we have
+Without assuming the irreducibility of the cyclotomic equation, we now introduce the cyclotomic field $\Omega_m$, whose as yet unknown degree we denote by $\nu$. But since the primitive $m^{\text{th}}$ root of unity $r$ satisfies a rational equation of the $\mu^{\text{th}}$ degree, we have
 \weq{14}{\nu \leqq \mu.}
 
-The numbers $\omega$ of the field $\Omega_m$ can all be represented in the form
+The numbers $\omega$ of the field $\Omega_m$ can all be written in the form
 \weq{15}{a\omega = a_0 + a_1 r + \cdots + a_{\nu-1} r^{\nu-1}}
-with integral rational coefficients $a, a_0, a_1, \ldots, u_{\nu-1}$;
-and if
-$\omega$ is an \gesperrt{integer}, we can set for $a$ a fixed integer, a closer
-knowledge of which is not necessary.
+with rational integer coefficients $a, a_0, a_1, \ldots, a_{\nu-1}$, and if $\omega$ is an \gesperrt{integer} of the field, we can take $a$ to be a fixed integer whose precise value we need not
 %CONT>>

@@ -1,7 +1,6 @@
 % !PRINTED 94
 \weberpage{94}
-
-We shall form the principal term of the determinant $C$ from (6). Let $s_1,s_2\ldots s_n$ be mutually independent summation letters which run from $1$ to $n$. Then
+We shall form the principal term of the determinant $C$ from (6), using $s_1,s_2\ldots s_n$ to denote independent summation indices, each running from $1$ to $n$:
 \weq{12}{\begin{aligned}
 c_1^{(1)}c_2^{(2)}\ldots c_n^{(n)}&=\sum\limits^{s_1}a_1^{(s_1)}b_1^{(s_1)}
 \sum\limits^{s_2}a_2^{(s_2)}b_2^{(s_2)}\ldots
@@ -10,7 +9,7 @@ c_1^{(1)}c_2^{(2)}\ldots c_n^{(n)}&=\sum\limits^{s_1}a_1^{(s_1)}b_1^{(s_1)}
 b_1^{(s_1)}b_2^{(s_2)}\ldots b_n^{(s_n)}.
 \end{aligned}}
 
-The permutation of the lower indices of the $c$ corresponds to the permutation of the lower indices of the $a$, and if, with regard to the rule of signs, one therefore forms the determinant $C$, one obtains
+Permuting the lower indices of the $c$'s corresponds to permuting the lower indices of the $a$'s, and so if we form the determinant $C$ according to the rule of signs, we get
 \weq{13}{\begin{aligned}
  &\sum \pm c_1^{(1)}c_2^{(2)}\ldots c_n^{(n)} \\
  &\quad=\sum\limits^{s_1,s_2\ldots s_n} b_1^{(s_1)}b_2^{(s_2)}\ldots b_n^{(s_n)}
@@ -21,20 +20,20 @@ Now
 \[
 \sum\pm a_1^{(s_1)}a_2^{(s_2)}\ldots a_n^{(s_n)}
 \]
-is, by \S\,21, VI, always zero if the same digit occurs twice among $s_1,s_2 \ldots s_n$; hence only those terms in (13) keep a non-zero value for which $s_1,s_2 \ldots s_n$ is an arrangement of the indices $1,2 \ldots n$. This value is $+A$ or $-A$ according as this arrangement belongs to the first or the second kind (\S\,21, IV).
+is always zero by \S~21, VI, whenever the same digit occurs twice among $s_1,s_2\ldots s_n$. Thus the only terms in (13) that retain a nonzero value are those in which $s_1,s_2\ldots s_n$ is an arrangement of the indices $1,2\ldots n$, and this value is $+A$ or $-A$ according as the arrangement is of the first or second kind (\S~21, IV).
 
-Therefore the right-hand side of (13) becomes
+The right-hand side of (13) thus becomes
 \[
 A\sum\limits^{s_1,s_2\ldots s_n}\pm b_1^{(s_1)}b_2^{(s_2)}\ldots b_n^{(s_n)},
 \]
-where the sum is extended over all permutations $s_1,s_2 \ldots s_n$. But this sum is precisely the determinant $B$, and hence the formula
+with the sum taken over all permutations $s_1,s_2\ldots s_n$. But this sum is precisely the determinant $B$, and the formula
 \[
 C=AB
 \]
-is proved.
+is therefore proved.
 
-The law of formation of the elements $c_i^{(h)}$ contained in formula (6) can be expressed in words as follows:
+We can state in words the rule given in formula (6) for forming the elements $c_i^{(h)}$:
 
-\gesperrt{To obtain the elements of the determinant $C$, which is the product of the two determinants $A,B$, one multiplies the elements of each column of $A$ by the corresponding elements of a column of $B$ and adds the products.}
+\gesperrt{To get the elements of the determinant $C$, which is the product of the two determinants $A,B$, we multiply the elements of a column of $A$ by the corresponding elements of a column of $B$ and add the products.}
 
-By the theorems on determinants the form of $C$ can be varied in many ways. We record the following.
+The theorems on determinants allow us to vary the form of $C$ in many ways. We make the following remarks about this.

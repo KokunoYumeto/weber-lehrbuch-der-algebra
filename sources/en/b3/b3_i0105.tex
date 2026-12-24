@@ -1,13 +1,11 @@
 % !PRINTED 84
 \weberpage{84}
 %<<CONT
-then $q$ is a quantity whose absolute value is a proper fraction. The \gesperrt{convergent}
-infinite product
+$q$ is a quantity whose absolute value is less than one. The \gesperrt{convergent} infinite product
 \[
 P(v) = \prod\limits_{1,\,\infty}^{\nu} (1 + q^{2\nu-1}e^{2\pi i v})(1 + q^{2\nu-1}e^{-2\pi i v})
 \]
-therefore vanishes at \gesperrt{all and only} those points at which $\vartheta_{00}(v)$
-vanishes, and moreover
+thus vanishes at \gesperrt{all and only} those points at which $\vartheta_{00}(v)$ vanishes, and moreover
 \[
 \begin{gathered}
 P(v+1) = P(v)\\
@@ -15,21 +13,18 @@ P(v+\omega) = \frac{1+q^{-1}e^{-2\pi i v}}{1+qe^{2\pi i v}}P(v) = q^{-1}e^{-2\pi
 \end{gathered}
 \]
 
-But by \S\,20, (1) this is the period property of the function $\vartheta_{00}(v)$, and
-we therefore have:
+But by \S~20, (1) this is the periodicity property of the function $\vartheta_{00}(v)$, so we have
 \weq{1}{\vartheta_{00}(v) = Q\prod\limits_{1,\,\infty}^{\nu}(1 + q^{2\nu-1}e^{2\pi i v})(1 + q^{2\nu-1}e^{-2\pi i v}),}
-where $Q$ is a factor independent of $v$. By the formulae (8) of \S\,21 one obtains from
-this, on putting in place of $v$
+where $Q$ is a factor independent of $v$. From formulas (8) of \S~21 we then get, on replacing $v$ by
 \[
-v + \frac{1}{2}, \qquad v + \frac{\omega}{2}, \qquad v + \frac{1+\omega}{2}
+v + \frac{1}{2}, \qquad v + \frac{\omega}{2}, \qquad v + \frac{1+\omega}{2},
 \]
-respectively:
-\weq{2}{\vartheta_{01}(v) = Q\prod\limits_{1,\,\infty}^{\nu}(1 - q^{2\nu-1}e^{2\pi i v})(1 - q^{2\nu-1}e^{-2\pi i v}),}
-\weq{3}{\vartheta_{10}(v) = Qq^{\frac{1}{4}}(e^{\pi i v} + e^{-\pi i v})\prod\limits_{1,\,\infty}^{\nu}(1 + q^{2\nu}e^{2\pi i v})(1 + q^{2\nu}e^{-2\pi i v}),}
+the formulas
+\weq{2}{\vartheta_{01}(v) = Q\prod\limits_{1,\,\infty}^{\nu}(1 - q^{2\nu-1}e^{2\pi i v})(1 - q^{2\nu-1}e^{-2\pi i v});}
+\weq{3}{\vartheta_{10}(v) = Qq^{\frac{1}{4}}(e^{\pi i v} + e^{-\pi i v})\prod\limits_{1,\,\infty}^{\nu}(1 + q^{2\nu}e^{2\pi i v})(1 + q^{2\nu}e^{-2\pi i v});}
 \weq{4}{\vartheta_{11}(v) = -iQq^{\frac{1}{4}}(e^{\pi i v} - e^{-\pi i v})\prod\limits_{1,\,\infty}^{\nu}(1 - q^{2\nu}e^{2\pi i v})(1 - q^{2\nu}e^{-2\pi i v}).}
 
-If one sets $v = 0$ in these formulae, in the last one after a single differentiation,
-there follows
+If we set $v = 0$ in these formulas, in the last one after differentiating once, we get
 \weq{5}{\begin{gathered}
 \vartheta_{00} = Q\prod\limits_{1,\,\infty}^{\nu}(1 + q^{2\nu-1})^2,\\
 \vartheta_{01} = Q\prod\limits_{1,\,\infty}^{\nu}(1 - q^{2\nu-1})^2,\\
@@ -37,8 +32,8 @@ there follows
 \vartheta_{11}' = 2\pi Qq^{\frac{1}{4}}\prod\limits_{1,\,\infty}^{\nu}(1 - q^{2\nu})^2.
 \end{gathered}}
 
-Accordingly, it is possible by means of (5), \S\,23:
+From these, with the help of (5) of \S~23,
 \[
-\vartheta_{11}' = \pi\vartheta_{00}\vartheta_{01}\vartheta_{10}
+\vartheta_{11}' = \pi\vartheta_{00}\vartheta_{01}\vartheta_{10},
 \]
 %CONT>>

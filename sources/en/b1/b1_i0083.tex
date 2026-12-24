@@ -4,25 +4,23 @@
 \[
 \frac{\Pi(n)}{\Pi(\alpha_1)\Pi(\alpha_2)\ldots},
 \]
-whence it follows that in (4) any product $x_1^{\alpha_1}x_2^{\alpha_2}\ldots$ occurs exactly
+so that in (4) any product $x_1^{\alpha_1}x_2^{\alpha_2}\ldots$ occurs exactly
 \[
 \frac{\Pi(n)}{\Pi(\alpha_1)\Pi(\alpha_2)\ldots}
 \]
-times. If one further fixes that $A_{\nu_1,\nu_2\ldots\nu_n}$ shall not change when the indices are permuted in any way, then the notations (2) and (4) prove to be identical if, by collecting equal factors,
+times. If we also stipulate that $A_{\nu_1,\nu_2\ldots\nu_n}$ is not to change when the indices are permuted arbitrarily, then notations (2) and (4) are seen to be identical if, on collecting equal factors, we set
 \[
 x_{\nu_1}x_{\nu_2}\ldots x_{\nu_n}=x_1^{\alpha_1}x_2^{\alpha_2}\ldots x_m^{\alpha_m}
 \]
 and
 \[
-A_{\nu_1,\nu_2\ldots\nu_n}=A_{\alpha_1,\alpha_2\ldots\alpha_m}
+A_{\nu_1,\nu_2\ldots\nu_n}=A_{\alpha_1,\alpha_2\ldots\alpha_m}.
 \]
-are put.
 
-If the number of terms that occur in the function $\Phi$ [according to (2)] is denoted by $(m,n)$, then, by first counting the terms which have the factor $x_1$ and then the remaining ones, which form a homogeneous function of order $n$ of the remaining $m-1$ variables, one finds the recursion formula
+Let $(m,n)$ denote the number of terms in the function $\Phi$ [as in (2)]. By counting first the terms that have the factor $x_1$ and then the remaining terms, which form a homogeneous function of order $n$ in the remaining $m-1$ variables, we find the recurrence formula
 \weq{5}{(m,n)=(m,n-1)+(m-1,n),}
-with whose aid one proves by complete induction the expression
+which we can use to verify by complete induction the expression
 \weq{6}{(m,n)=\frac{m(m+1)\ldots(m+n-1)}{1\cdot2\ldots n}
- =\frac{\Pi(m+n-1)}{\Pi(n)\Pi(m-1)}}
-to be correct.
+ =\frac{\Pi(m+n-1)}{\Pi(n)\Pi(m-1)}.}
 
-Integral homogeneous functions are also called \gesperrt{forms}. According to the number of variables one distinguishes \gesperrt{unary forms} (simple powers), \gesperrt{binary, ternary, quaternary forms}. It is the binary forms that especially interest us here; their theory is essentially identical with the theory of integral rational functions of one variable. One passes from the binary forms back to these functions by regarding one of the homogeneous variables as constant, for example by giving it the value $1$.
+Homogeneous integral functions are also called \gesperrt{forms}. According to the number of variables, we distinguish \gesperrt{unary} forms (simple powers), \gesperrt{binary, ternary, and quaternary forms}. It is binary forms that particularly interest us here: their theory is essentially identical to the theory of integral rational functions of one variable. We get back from binary forms to these functions by treating one of the homogeneous variables as constant, for example by giving it the value $1$.

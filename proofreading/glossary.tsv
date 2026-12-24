@@ -34,8 +34,10 @@ Doppeltangente	double tangent	II	327	today: bitangent	George Salmon, A Treatise 
 eigentlich, uneigentlich äquivalent	properly, improperly equivalent	III	348		George Ballard Mathews, Theory of Numbers, part I, Deighton, Bell and Co., Cambridge 1892.	p. 62
 einfache Gruppe	simple group	I	511		Florian Cajori, An Introduction to the Modern Theory of Equations, Macmillan, New York 1904 (printing of 1921).	p. 122
 Einheit	unit	II	510		James Pierpont, Weber's Algebra (review of volumes I and II), Bulletin of the American Mathematical Society 4 (1898), 200–234.	p. 227
+Einheit der Gruppe, Einheitsgruppe	identity, identity group	II	5	literally “unit”	George Abram Miller, Hans Frederik Blichfeldt and Leonard Eugene Dickson, Theory and Applications of Finite Groups, John Wiley and Sons, New York 1916.	p. 11 (identity)
 Einheitswurzel	root of unity	I	114		Leonard Eugene Dickson, Elementary Theory of Equations, John Wiley and Sons, New York 1914.	p. 28
 einhellige Formen	concordant forms	III	429		Leonard Eugene Dickson, History of the Theory of Numbers, volume III, Quadratic and Higher Forms, with a chapter on the class number by G. H. Cresse, Carnegie Institution of Washington 1923.	p. 69
+einstufig isomorph	simply isomorphic	II	16	today: isomorphic	Leonard Eugene Dickson, Introduction to the Theory of Algebraic Equations, John Wiley and Sons, New York 1903.	p. 66
 elliptisches Differential erster Gattung	elliptic differential of the first kind	III	21		Harris Hancock, Lectures on the Theory of Elliptic Functions, volume I, Analysis, John Wiley and Sons, New York 1910.	p. 158 (integral of the first kind)
 Endgleichung	final equation	I	157		George Salmon, Lessons Introductory to the Modern Higher Algebra, fourth edition, Hodges, Figgis and Co., Dublin 1885.	p. 67 (eliminant)
 Exkludent	excludent	III	596	numbers and ideals not prime to it are left out	Keith Conrad, History of Class Field Theory, expository paper, University of Connecticut.	p. 9 (modulus)
@@ -51,7 +53,8 @@ ganze Function	integral function	I	23	today: polynomial	Leonard Eugene Dickson, 
 Gauss'sche Summen	Gauss sums	I	575		George Ballard Mathews, Theory of Numbers, part I, Deighton, Bell and Co., Cambridge 1892.	p. 203 (Gauss's summations)
 Geschlecht der Formen	genus of the forms	III	382		Leonard Eugene Dickson, History of the Theory of Numbers, volume III, Quadratic and Higher Forms, with a chapter on the class number by G. H. Cresse, Carnegie Institution of Washington 1923.	p. 87
 Geschlecht des Körpers	genus of the field	III	685		Richard Dedekind and Heinrich Weber, Theory of Algebraic Functions of One Variable, translated and introduced by John Stillwell, History of Mathematics 39, American Mathematical Society and London Mathematical Society 2012. The references are to the headings of its sections.	§ 24, p. 118
-Grad einer Gruppe	degree of a group	II	4	today: order	William Burnside, Theory of Groups of Finite Order, Cambridge University Press 1897, Project Gutenberg eBook 40395.	§ 15 (order)
+Grad einer Gruppe	order of a group	II	4	literally “degree”	William Burnside, Theory of Groups of Finite Order, Cambridge University Press 1897, Project Gutenberg eBook 40395.	§ 15 (order)
+Grad eines Elementes	order of an element	II	10	literally “degree”	William Burnside, Theory of Groups of Finite Order, Cambridge University Press 1897, Project Gutenberg eBook 40395.	§ 15 (order of the operation)
 Grundform	fundamental form	II	207		James Pierpont, Weber's Algebra (review of volumes I and II), Bulletin of the American Mathematical Society 4 (1898), 200–234.	p. 218
 Grundideal	fundamental ideal	II	579	today: different	Keith Conrad, The Different Ideal, expository paper, University of Connecticut.	p. 1 (different)
 Grundzahl	fundamental number	II	529	today: discriminant of the field	Legh Wilber Reid, The Elements of the Theory of Algebraic Numbers, with an introduction by David Hilbert, Macmillan, New York 1910.	p. 287 (discriminant of the realm)
@@ -97,6 +100,7 @@ Modulargleichung	modular equation	III	36		Alfred George Greenhill, The Applicati
 Modulfunktion	modular function	III	177		James S. Milne, Modular Functions and Modular Forms, version 1.31, March 2017.	p. 7
 Multiplikator	multiplier	III	31		Alfred George Greenhill, The Applications of Elliptic Functions, Macmillan, London and New York 1892.	p. 305
 Näherungsbruch	convergent	I	363		George Chrystal, Algebra, an Elementary Text-Book for the Higher Classes of Secondary Schools and for Colleges, part II, second edition, Adam and Charles Black, London 1906.	p. 432
+natürliche Primzahl	natural prime	II	516	today: rational prime	James Pierpont, Weber's Algebra (review of volumes I and II), Bulletin of the American Mathematical Society 4 (1898), 200–234.	p. 230
 Nebengruppe	coset	I	502	literally “subsidiary group”	George Abram Miller, Hans Frederik Blichfeldt and Leonard Eugene Dickson, Theory and Applications of Finite Groups, John Wiley and Sons, New York 1916.	p. 24 (co-set)
 Normalbasis	normal basis	III	678	not the normal basis of Galois theory	Richard Dedekind and Heinrich Weber, Theory of Algebraic Functions of One Variable, translated and introduced by John Stillwell, History of Mathematics 39, American Mathematical Society and London Mathematical Society 2012. The references are to the headings of its sections.	§ 22, p. 110
 Normalform	normal form	III	9		Harris Hancock, Lectures on the Theory of Elliptic Functions, volume I, Analysis, John Wiley and Sons, New York 1910.	p. 191
@@ -151,7 +155,8 @@ syzygetisch, azygetisch	syzygetic, azygetic	II	362		George Abram Miller, Hans Fr
 Teilungsgleichung	division equation	III	202		Henri Cohen and Peter Stevenhagen, Computational Class Field Theory, arXiv:0802.3843v2, 2008.	p. 22 (division polynomial)
 Teilungskörper	division field	III	575	today: ray class field	Henri Cohen and Peter Stevenhagen, Computational Class Field Theory, arXiv:0802.3843v2, 2008.	p. 21 (ray class field)
 Theiler, Divisor einer Gruppe	divisor of a group	II	7	today: subgroup	William Burnside, Theory of Groups of Finite Order, Cambridge University Press 1897, Project Gutenberg eBook 40395.	§ 22 (sub-group)
-theilerfremd, relativ prim	prime to one another, coprime, relatively prime	I	35		Legh Wilber Reid, The Elements of the Theory of Algebraic Numbers, with an introduction by David Hilbert, Macmillan, New York 1910.	p. 9 (prime to each other)
+Theiler eines Körpers	divisor of a field	I	463	today: subfield	James S. Milne, Fields and Galois Theory, version 5.10, September 2022.	p. 16 (subfield)
+theilerfremd, relativ prim	coprime, relatively prime	I	35		Legh Wilber Reid, The Elements of the Theory of Algebraic Numbers, with an introduction by David Hilbert, Macmillan, New York 1910.	p. 9 (prime to each other)
 Theilnenner	partial denominator	I	361		George Chrystal, Algebra, an Elementary Text-Book for the Higher Classes of Secondary Schools and for Colleges, part II, second edition, Adam and Charles Black, London 1906.	p. 424 (partial quotient)
 Theta-Funktion	theta function	III	53		Edmund Taylor Whittaker and George Neville Watson, A Course of Modern Analysis, third edition, Cambridge University Press 1920.	p. 462
 Totalresolvente, Partialresolvente	total resolvent, partial resolvent	I	512	the total one solves the equation, the partial one only reduces its group to a normal divisor	Leonard Eugene Dickson, Introduction to the Theory of Algebraic Equations, John Wiley and Sons, New York 1903.	p. 69 (resolvent equation)

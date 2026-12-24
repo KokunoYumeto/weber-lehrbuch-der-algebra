@@ -1,22 +1,22 @@
 % !PRINTED 141
 \weberpage{141}
 %<<CONT
-the sum obtained by replacing $x$ in $\varphi(x)$ successively by each of the variables $\alpha_1,\alpha_2\ldots\alpha_n$ and adding the functions so formed, thus
+the sum we get by replacing $x$ in $\varphi(x)$ by each of the variables $\alpha_1,\alpha_2\ldots\alpha_n$ and adding the functions thus formed, that is,
 \[
 S[\varphi(\alpha)]=\varphi(\alpha_1)+\varphi(\alpha_2)+\cdots+\varphi(\alpha_n).
 \]
-Accordingly, for example,
+Thus, for example,
 \[
 S(\alpha^\nu)=s_\nu
 \]
-is the $\nu$th power sum.
+is the $\nu^{\text{th}}$ power sum.
 
-We now divide $f(x)$, by \S\,4, by an arbitrary linear function $x-\alpha$ and obtain
+We now divide $f(x)$ by an arbitrary linear function $x-\alpha$ as in \S~4 and get
 \weq{2}{\begin{aligned}
 \frac{f(x)}{x-\alpha}=x^{n-1}+f_1(\alpha)x^{n-2}+f_2(\alpha)x^{n-3}+\cdots+f_{n-1}(\alpha)& \\
  {}+\frac{f(\alpha)}{x-\alpha},&
 \end{aligned}}
-where, by \S\,4, (8),
+where we have [\S~4, (8)]
 \weq{3}{\begin{aligned}
 f_1(\alpha)&=\alpha+a_1 \\
 f_2(\alpha)&=\alpha^2+a_1\alpha+a_2 \\
@@ -25,23 +25,23 @@ f_3(\alpha)&=\alpha^3+a_1\alpha^2+a_2\alpha+a_3 \\
 f_{n-1}(\alpha)&=\alpha^{n-1}+a_1\alpha^{n-2}+a_2\alpha^{n-3}+\cdots+a_{n-1}.
 \end{aligned}}
 
-We put in (2), for $\alpha$, each of the quantities $\alpha_1,\alpha_2\ldots\alpha_n$, whereby $f(\alpha)=0$, and form the sum $S$.
+In (2) we now substitute each of the quantities $\alpha_1,\alpha_2\ldots\alpha_n$ for $\alpha$, so that $f(\alpha)=0$, and form the sum $S$.
 
-The left hand side then gives, by \S\,14, (11),
+By \S~14, (11), the left side then gives
 \weq{4}{\begin{aligned}
 S\left(\frac{f(x)}{x-\alpha}\right)&=f'(x) \\
- &=nx^{n-1}+(n-1)a_1x^{n-2}+(n-2)a_2x^{n-3}+\cdots+a_{n-1}
+ &=nx^{n-1}+(n-1)a_1x^{n-2}+(n-2)a_2x^{n-3}+\cdots+a_{n-1},
 \end{aligned}}
-whereas the right hand side becomes
+while the right side becomes
 \weq{5}{n x^{n-1}+x^{n-2}S[f_1(\alpha)]+x^{n-3}S[f_2(\alpha)]+\cdots+S[f_{n-1}(\alpha)].}
-The comparison of coefficients of like powers of $x$ in (4) and (5) gives
+Comparing the coefficients of equal powers of $x$ in (4) and (5) gives
 \weq{6}{\begin{aligned}
 S[f_1(\alpha)]&=(n-1)a_1 \\
 S[f_2(\alpha)]&=(n-2)a_2 \\
 \cdot\ \cdot\ \cdot&\ \cdot\ \cdot\ \cdot\ \cdot \\
 S[f_{n-1}(\alpha)]&=a_{n-1}.
 \end{aligned}}
-But by (1) and (3)
+But by (1) and (3) we have
 \[
 \begin{aligned}
 S[f_1(\alpha)]&=s_1+na_1 \\

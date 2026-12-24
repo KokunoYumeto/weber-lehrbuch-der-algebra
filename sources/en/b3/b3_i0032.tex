@@ -1,8 +1,7 @@
 % !PRINTED 11
 \weberpage{11}
-
 %<<CONT
-results in the three cases:
+we get in the three cases:
 \[
 \begin{array}{ll}
 1) & \dfrac{dx}{\sqrt{-x(1-x)(1-\lambda^2x)}}, \\[10pt]
@@ -11,9 +10,9 @@ results in the three cases:
 \end{array}
 \]
 
-\weberpar{4}{The \gesperrt{Legendre} normal form.}
+\weberpar{4}{\gesperrt{Legendre}'s normal form.}
 
-If the function $f(x)$, which stands under the root sign in the elliptic differential, has real coefficients, then three cases are possible:
+If the function $f(x)$ under the square root sign in the elliptic differential has real coefficients, three cases are possible:
 
 1. $f(x)$ has four real roots $x_1$, $x_2$, $x_3$, $x_4$;
 
@@ -21,21 +20,21 @@ If the function $f(x)$, which stands under the root sign in the elliptic differe
 
 3. $f(x)$ has two pairs of conjugate imaginary roots $x_1$, $x_2$ and $x_3$, $x_4$.
 
-In all three cases the elliptic differential can be brought by a real linear transformation into the form:
+In all three cases the elliptic differential can be brought by a real linear transformation to the form
 \weq{1}{\dfrac{dz}{\sqrt{(z^2-\alpha)(z^2-\beta)}},}
-in which $\alpha$ and $\beta$ are real (positive or negative) constants.
+where $\alpha$ and $\beta$ are real (positive or negative) constants.
 
-We determine the linear dependence between the variables $x$ and $z$ in such a way that the following values correspond to one another:
+We determine the linear relation between the variables $x$ and $z$ by requiring the following values to correspond:
 \weq{2}{\begin{array}{ccccc}
 x, & x_1, & x_2, & x_3, & x_4, \\
-z, & \sqrt{\alpha}, & -\sqrt{\alpha}, & \sqrt{\beta}, & -\sqrt{\beta},
+z, & \sqrt{\alpha}, & -\sqrt{\alpha}, & \sqrt{\beta}, & -\sqrt{\beta}.
 \end{array}}
-and obtain a substitution of the form:
+This gives a substitution of the form
 \weq{3}{h\,\dfrac{x-x_1}{x-x_2} = \dfrac{z-\sqrt{\alpha}}{z+\sqrt{\alpha}}.}
 
-In order to determine $h$ we set $x = x_3$, $x = x_4$ and correspondingly $z = \sqrt{\beta}$, $z = -\sqrt{\beta}$, and obtain
+To determine $h$, we put $x = x_3$, $x = x_4$ and correspondingly $z = \sqrt{\beta}$, $z = -\sqrt{\beta}$, and get
 \[
 h\,\dfrac{(x_3x_1)}{(x_3x_2)} = \dfrac{\sqrt{\beta}-\sqrt{\alpha}}{\sqrt{\beta}+\sqrt{\alpha}}, \quad h\,\dfrac{(x_4x_1)}{(x_4x_2)} = \dfrac{\sqrt{\beta}+\sqrt{\alpha}}{\sqrt{\beta}-\sqrt{\alpha}}.
 \]
-From this, by multiplication and division,
+By multiplication and division we get from this
 \weq{4}{h = \sqrt{\dfrac{(x_3x_2)(x_4x_2)}{(x_3x_1)(x_4x_1)}}, \quad \dfrac{\sqrt{\alpha}-\sqrt{\beta}}{\sqrt{\alpha}+\sqrt{\beta}} = \sqrt{\dfrac{(x_3x_1)(x_4x_2)}{(x_3x_2)(x_4x_1)}}.}

@@ -1,27 +1,27 @@
 % !PRINTED 78
 \weberpage{78}
 %<<CONT
-\weq{2}{a_{\alpha_1}^{(\beta_1)}a_{\alpha_2}^{(\beta_2)}\ldots a_{\alpha_\nu}^{(\beta_\nu)}\,         A_{\alpha_1,\alpha_2\ldots\alpha_\nu}^{\beta_1,\beta_2\ldots\beta_\nu}}
-the aggregate of those terms of the determinant which contain the product of these elements as a factor.
+\weq{2}{a_{\alpha_1}^{(\beta_1)}a_{\alpha_2}^{(\beta_2)}\ldots a_{\alpha_\nu}^{(\beta_\nu)}\,         A_{\alpha_1,\alpha_2\ldots\alpha_\nu}^{\beta_1,\beta_2\ldots\beta_\nu}.}
 
-By rearranging rows and columns, whereby at most the sign of the determinant is changed, one can always cause the elements
+By rearranging rows and columns, which at most changes the sign of the determinant, we can always make the elements
 \weq{3}{a_{\alpha_1}^{(\beta_1)},
         a_{\alpha_2}^{(\beta_2)}\ldots a_{\alpha_\nu}^{(\beta_\nu)}}
-to take the place of the elements.
+take the places of the elements
 \[
         a_1^{(1)},a_2^{(2)}\ldots a_\nu^{(\nu)}.
 \]
-Then rule I applies to the determination of $A_{\alpha_1,\alpha_2\ldots\alpha_\nu}^{\beta_1,\beta_2\ldots\beta_\nu}$, and one obtains:
+But then we can apply rule I to find $A_{\alpha_1,\alpha_2\ldots\alpha_\nu}^{\beta_1,\beta_2\ldots\beta_\nu}$, and we get:
 
-II. \gesperrt{Apart from sign, $A_{\alpha_1,\alpha_2\ldots\alpha_\nu}^{\beta_1,\beta_2\ldots\beta_\nu}$ is obtained as an $(n-\nu)$-rowed determinant by deleting from $A$ all rows and all columns which meet in one of the elements (3), and by leaving the remaining rows and columns in their order.}
+II. \gesperrt{Apart from its sign, we get $A_{\alpha_1,\alpha_2\ldots\alpha_\nu}^{\beta_1,\beta_2\ldots\beta_\nu}$ as a determinant with $(n-\nu)$ rows by leaving out of $A$ all the rows and columns that intersect at one of the elements (3), and leaving the remaining rows and columns in their original order.}
 
-For the determination of the sign, however, the following rule results.
+As for the sign, the following rule gives it.
 
 Arrange the lower and upper indices $1,2\ldots n$ in the orders
 \weq{4}{\alpha_1,\alpha_2\ldots\alpha_\nu,\alpha_{\nu+1}\ldots\alpha_n}
+and
 \weq{5}{\beta_1,\beta_2\ldots\beta_\nu,\beta_{\nu+1}\ldots\beta_n,}
-where $\alpha_{\nu+1}\ldots\alpha_n$, and likewise $\beta_{\nu+1}\ldots\beta_n$, are taken \gesperrt{in order of magnitude}.
+taking $\alpha_{\nu+1}\ldots\alpha_n$, and likewise $\beta_{\nu+1}\ldots\beta_n$, \gesperrt{in increasing order}.
 
-III. \gesperrt{The $(n-\nu)$-rowed determinant described in II receives the positive or negative sign according as the two arrangements (4), (5) of the digits $1,2\ldots n$ both belong to the same kind or to different kinds}.
+III. \gesperrt{The $(n-\nu)$-row determinant described in II is given a positive or a negative sign according as the two arrangements (4) and (5) of the digits $1,2\ldots n$ are of the same kind or of different kinds.}
 
-Indeed, the determinant changes its sign through each interchange of two lower or two upper indices.  In order to reduce the general case (2) to the special case (1), one has to make just so many transpositions of upper and lower indices that the permutations (4) and (5) both pass into the original arrangement $1,2,3\ldots n$; the same number of changes of sign has then taken place.
+For the determinant changes sign at each interchange of two lower or two upper indices. To reduce the general case (2) to the special case (1), we must make as many transpositions of upper and lower indices as it takes to bring both permutations (4) and (5) back to the original order $1,2,3\ldots n$, and the sign changes just as many times.

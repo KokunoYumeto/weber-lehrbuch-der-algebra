@@ -7,31 +7,31 @@ a_1^{(2)},&a_2^{(2)}&\ldots&a_\nu^{(2)}\\
 \cdot&\cdot&\cdot&\cdot\\
 a_1^{(\nu)},&a_2^{(\nu)}&\ldots&a_\nu^{(\nu)}
 \end{vmatrix},}
-denote its subdeterminants by $B_k^{(h)}$, where $h,k$ run only through the values from $1$ to $\nu$, and now suppose that \gesperrt{all $(\nu+1)$-rowed subdeterminants of $A$ vanish}.
+denote its subdeterminants by $B_k^{(h)}$, where $h,k$ run only through the values from $1$ to $\nu$, and now assume that \gesperrt{all the $(\nu+1)$-row subdeterminants of $A$ vanish}.
 
-If we multiply the first $\nu$ equations of the system (1) by $B_k^{(1)},B_k^{(2)}\ldots B_k^{(\nu)}$, and add, it follows [\S\,22, (2), (6)]:
+If we multiply the first $\nu$ equations of system (1) by $B_k^{(1)},B_k^{(2)}\ldots B_k^{(\nu)}$ and add them, we get [\S~22, (2), (6)]:
 \weq{7}{Bx_k=\sum\limits_{1,\,\nu}^{i}B_k^{(i)}y_i-
 \sum\limits_{\nu+1,\,n}^{s}x_s\sum\limits_{1,\,\nu}^{i}B_k^{(i)}a_s^{(i)}.}
 
-Hereby $\nu$ of the unknowns $x$ are determined by the others, and, to see how far equations (1) are thereby satisfied, we substitute the expressions in (1). For this purpose we multiply (7) by $a_k^{(\lambda)}$, where $\lambda$ runs through the values $1,2\ldots n$, and sum with respect to $k$. Thus follows:
+This determines $\nu$ of the unknowns $x$ in terms of the others, and to see how far this satisfies equations (1), we substitute the expressions in (1). For this we multiply (7) by $a_k^{(\lambda)}$, where $\lambda$ runs through the values $1,2\ldots n$, and sum over $k$. It follows that
 \weq{8}{B\sum\limits_{1,\,\nu}^{k}a_k^{(\lambda)}x_k
  =\sum\limits_{1,\,\nu}^{i,k}B_k^{(i)}a_k^{(\lambda)}y_i
  -\sum\limits_{\nu+1,\,n}^{s}x_s\sum\limits_{1,\,\nu}^{i,k}B_k^{(i)}a_s^{(i)}a_k^{(\lambda)},}
-and if we add to both sides
+and if we add
 \[
 B\sum\limits_{\nu+1,\,n}^{k}a_k^{(\lambda)}x_k
 \]
-we obtain:
+to both sides, we get
 \weq{9}{B\sum\limits_{1,\,n}^{k}a_k^{(\lambda)}x_k
  =\sum\limits_{1,\,\nu}^{i,k}B_k^{(i)}a_k^{(\lambda)}y_i
  +\sum\limits_{\nu+1,\,n}^{s}x_s\left(Ba_s^{(\lambda)}-
 \sum\limits_{1,\,\nu}^{i,k}B_k^{(i)}a_s^{(i)}a_k^{(\lambda)}\right).}
 
-Now, by \S\,23, (12), the coefficient of $x_s$ on the right-hand side is a $(\nu+1)$-rowed subdeterminant of $A$, and hence is zero by the hypothesis. According to (1),
+Now by \S~23, (12), the coefficient of $x_s$ on the right is a $(\nu+1)$-row subdeterminant of $A$, and so is zero by assumption. By (1) we are to have
 \[
-\sum\limits_{1,\,n}^{k}a_k^{(\lambda)}x_k=y_\lambda
+\sum\limits_{1,\,n}^{k}a_k^{(\lambda)}x_k=y_\lambda,
 \]
-is to hold, and consequently the expressions (7) satisfy equations (1) if and only if
-\weq{10}{By_\lambda=\sum\limits_{1,\,\nu}^{i,k}B_k^{(i)}a_k^{(\lambda)}y_i}
-holds. This equation is always satisfied when $\lambda\leqq\nu$, by \S\,22, (2), (6). But if $\lambda=\nu+1,\nu+2\ldots n$, then (10) contains $n-\nu$ conditions on the $y$'s which, since each
+so the expressions (7) satisfy equations (1) if and only if
+\weq{10}{By_\lambda=\sum\limits_{1,\,\nu}^{i,k}B_k^{(i)}a_k^{(\lambda)}y_i.}
+When $\lambda\leqq\nu$, this equation is always satisfied by \S~22, (2), (6). But if $\lambda=\nu+1,\nu+2\ldots n$, then (10) contains $n-\nu$ conditions on the $y$'s, which are independent of one another since each
 %CONT>>

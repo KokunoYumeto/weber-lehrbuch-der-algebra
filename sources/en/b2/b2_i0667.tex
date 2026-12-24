@@ -1,35 +1,34 @@
 % !PRINTED 646
 \weberpage{646}
+In the rest of the proof we now have to make a small distinction according as $m$ is odd or even.
 
-In the further course of the proof a small distinction must now be made, according as $m$ is odd or even.
-
-If $m$ is, to begin with, \gesperrt{odd}, then in (2) we can assume the exponent $h$ to be even, since we can if necessary replace it by $h + m$. Further, in formula (2) only the upper sign is admissible. For if the lower sign stood there, it would follow that:
+Suppose first that $m$ is \gesperrt{odd}. We can take the exponent $h$ in (2) to be even, since we can replace it by $h + m$ if necessary. Moreover, in formula (2) only the upper sign is admissible. For with the lower sign it would follow that
 \[
 \mathcal{E}(r) \equiv \mathcal{E}(1) \equiv -\mathcal{E}(1), \quad 2\,\mathcal{E}(1) \equiv 0\ [\mathrm{mod}\ (1 - r)].
 \]
 
-By \S\,169, however, $1 - r$ is a divisor of $q$, hence relatively prime to 2, and therefore $\mathcal{E}(1)$, and consequently also $\mathcal{E}(r)$, is divisible by $(1 - r)$. But this contradicts the assumption that $\mathcal{E}(r)$ is to be a unit.
+But by \S~169, $1 - r$ is a divisor of $q$ and is therefore relatively prime to 2, so $\mathcal{E}(1)$, and hence $\mathcal{E}(r)$ as well, is divisible by $(1 - r)$. But this contradicts the assumption that $\mathcal{E}(r)$ is a unit.
 
-Accordingly, from (2) we obtain:
+Thus (2) gives
 \[
 r^{-\frac{1}{2}h}\, \mathcal{E}(r) = r^{\frac{1}{2}h}\, \mathcal{E}(r^{-1}),
 \]
-from which it follows that $r^{-\frac{1}{2}h}\, \mathcal{E}(r)$ is a real unit. If we denote it by $e(r)$, we thus have
+from which it follows that $r^{-\frac{1}{2}h}\, \mathcal{E}(r)$ is a real unit. If we denote it by $e(r)$, then
 \weq{3}{\mathcal{E}(r) = r^{\frac{1}{2}h}\, e(r),}
-by which Theorem 1 is proved for this case.
+which proves theorem 1 for this case.
 
-But if, secondly, $m$ \gesperrt{is a power of 2}, then $\mu = \tfrac{1}{2} m$ and $r^\mu = -1$, and together with $r$, $-r$ is also an $m$th root of unity. If we replace $h$ if necessary by $h + \tfrac{1}{2} m$, we can assume the upper sign in (2) and set:
+But if, secondly, $m$ is \gesperrt{a power of 2}, then $\mu = \tfrac{1}{2} m$ and $r^\mu = -1$, and both $r$ and $-r$ are $m^{\text{th}}$ roots of unity. By replacing $h$ by $h + \tfrac{1}{2} m$ if necessary, we can take the upper sign in (2) and set
 \weq{4}{\mathcal{E}(r) = r^h\, \mathcal{E}(r^{-1}).}
 
-It is now a matter of proving that $h$ must be even.
+We must now show that $h$ is even.
 
-If we represent $\mathcal{E}(r)$ by the basis $1, r, r^2, \ldots r^{\mu-1}$, we obtain
+Expressing $\mathcal{E}(r)$ in terms of the basis $1, r, r^2, \ldots r^{\mu-1}$ gives
 \weq{5}{\mathcal{E}(r) = \sum\limits_{0,\,\mu-1}^{s} x_s\, r^s,}
-in which the $x_s$ are integral rational numbers. But by (4) we then have
+where the $x_s$ are rational integers. But then by (4) we have
 \[
-\sum\limits_{0,\,\mu-1}^{s} x_s\, r^s = \sum\limits_{1,\,\mu-1}^{s} x_s\, r^{h-s},
+\sum\limits_{0,\,\mu-1}^{s} x_s\, r^s = \sum\limits_{0,\,\mu-1}^{s} x_s\, r^{h-s},
 \]
-and from this it follows that $x_s = \pm x_{s'}$ when $s + s' \equiv h \pmod{\mu}$. Now if $h$ is \gesperrt{odd}, then of two numbers so connected the one is even, the other odd (since $\mu$ is a power of 2). The expression (5) therefore yields for $\mathcal{E}(r)$ an aggregate of terms of the form
+from which it follows that $x_s = \pm x_{s'}$ whenever $s + s' \equiv h \pmod{\mu}$. Now if $h$ is \gesperrt{odd}, then of two numbers paired in this way one is even and the other odd (since $\mu$ is a power of 2). So expression (5) gives $\mathcal{E}(r)$ as a sum of terms of the form
 \[
 x_s\,(r^s \pm r^{s'}).
 \]

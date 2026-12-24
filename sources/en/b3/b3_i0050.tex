@@ -1,26 +1,21 @@
 % !PRINTED 29
 \weberpage{29}
-The most general integral (2) belonging to the fundamental curve passes,
-through the introduction of homogeneous variables $z = x_3 : x_4$, into the
-following form:
+On introducing homogeneous variables $z = x_3 : x_4$, the most general integral (2) belonging to the base curve takes the form
 \[
-\int F(x,y,z)\,\frac{x_3\,dx_4 - x_4\,dx_3}{x_4^2},
+-\int F(x,y,z)\,\frac{x_3\,dx_4 - x_4\,dx_3}{x_4^2},
 \]
-or, if one sets
+or, if we put
 \[
-F(x,y,z) = x_4^2\,\frac{F(x_1,x_2,x_3,x_4)}{\varphi_1\psi_2 - \varphi_2\psi_1}
+F(x,y,z) = -x_4^2\,\frac{F(x_1,x_2,x_3,x_4)}{\varphi_1\psi_2 - \varphi_2\psi_1},
 \]
-it passes into
+the form
 \[
 \int F(x_1,x_2,x_3,x_4)\,\frac{x_3\,dx_4 - x_4\,dx_3}{\varphi_1\psi_2 - \varphi_2\psi_1},
 \]
-in which $F$ is a homogeneous function of degree 0. The simplest case is
-$F=1$, and so we consider the integral of the first kind:
+where $F$ is a homogeneous function of degree zero. The simplest case is $F=1$, so we consider the integral of the first kind:
 \weq{26}{u = \int \frac{x_3\,dx_4 - x_4\,dx_3}{\varphi_1\psi_2 - \varphi_2\psi_1}\,.}
 
-Now, by the multiplication theorem of determinants, we form the
-product $K(x_3\,dx_4 - x_2\,dx_4)$,
-and hence, since $\varphi=0$, $\psi=0$:
+Now, using the theorem on multiplying determinants, we form the product $K(x_3\,dx_4 - x_4\,dx_3)$, which, since $\varphi=0$, $\psi=0$, is
 \[
 \begin{vmatrix}
 \varphi_1, & \varphi_2, & \varphi_3, & \varphi_4 \\
@@ -45,19 +40,18 @@ dx_1, & dx_2, & dx_3, & dx_4
 \[
 = (\varphi_1\psi_2 - \varphi_2\psi_1)(\Phi\,d\Psi - \Psi\,d\Phi),
 \]
-and consequently there results from (26) and (23)
-\weq{27}{u = \int \frac{\Phi\,d\Psi - \Psi\,d\Phi}{K} = \int \frac{\Phi\,d\Psi - \Psi\,d\Phi}{\sqrt{f(\Phi,-\Psi)}}\,.}
+and consequently from (26) and (23) we get
+\weq{27}{u = \int \frac{\Phi\,d\Psi - \Psi\,d\Phi}{K} = \int \frac{\Phi\,d\Psi - \Psi\,d\Phi}{\sqrt{f(\Psi,-\Phi)}}\,.}
 
-If one applies to this the transformation of \S\,5, replacing $x,y$
-by $\Phi, -\Psi$, there follows
+If we apply the transformation of \S~5 to this, replacing $x,y$ by $\Psi, -\Phi$, we get
 \[
 u = \sqrt{3}\int \frac{f\,dH - H\,df}{\sqrt{-(H^3 - 48\,Af^2H - 64\,Bf^3)f}},
 \]
-and if in \S\,5, (17) one takes $\mu = 3$, so that
+and if in \S~5, (17) we put $\mu = 3$, that is,
 \[
-z = -\frac{3H}{4f}
+z = -\frac{3H}{4f},
 \]
-one obtains:
+we get
 \[
 u = 3\int \frac{dz}{\sqrt{4z^3 - g_2 z - g_3}},
 \]

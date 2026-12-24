@@ -1,31 +1,30 @@
 % !PRINTED 752
 \weberpage{752}
-
 %<<CONT
-have gradually been so completely removed that the proof can now be carried out by wholly elementary means and in the simplest way.
+gradually removed these difficulties so completely that the proof can now be given by quite elementary means and in the simplest way.
 
-If, as already before, we denote by $\Pi(n)$ the product
+If, as before, we use $\Pi(n)$ to denote the product
 \[
-\Pi(n) = 1.2.3\dots n
+\Pi(n) = 1.2.3\dots n,
 \]
-then, if $x$ is an arbitrary quantity,
+then, for an arbitrary quantity $x$,
 \weq{1}{\frac{x^n}{\Pi(n)}}
-will approach the limit zero as $n$ increases indefinitely, and indeed more strongly than the terms of a decreasing geometric series.
+approaches the limit zero as $n$ increases without bound, and does so faster than the terms of a decreasing geometric series.
 
-For if $k$ is an integer greater than the absolute value of $x$, then the absolute value of $x : h$ is a proper fraction whenever $h$ is equal to or greater than $k$. Consequently
+For if $k$ is an integer greater than the absolute value of $x$, the absolute value of $x : h$ is always a proper fraction whenever $h$ is equal to or greater than $k$. Consequently
 \[
 \left|\frac{x^n}{\Pi(n)}\right| = \left|\frac{x^k}{\Pi(k)}\, \frac{x}{k+1}\, \frac{x}{k+2} \cdots \frac{x}{n}\right| < \left|\frac{x^k}{\Pi(k)}\right| \left|\frac{x}{k}\right|^{n-k}.
 \]
 
-From this it follows that the infinite series
+It follows that the infinite series
 \weq{2}{e^x = 1 + x + \frac{x^2}{\Pi(2)} + \frac{x^3}{\Pi(3)} + \cdots}
-converges for all values of $x$, and by it we define the exponential function $e^x$, whose simplest properties we here assume from analysis. In particular, for any two values $x, y$ the relation
+converges for all values of $x$, and by it we define the exponential function $e^x$, whose simplest properties we take here as known from analysis. In particular, for any two values $x, y$ we have the relation
 \[
 e^{x+y} = e^x e^y,
 \]
-holds, from which it then follows that, for a positive integer $n$, $e^n$ is the $n$th power of the number
-\weq{3}{e = 2 + \frac{1}{\Pi(2)} + \frac{1}{\Pi(3)} + \frac{1}{\Pi(4)} + \cdots = 2{,}718281828459\cdots\,.}
+and from this it follows that for a positive integer $n$, $e^n$ is the $n^{\text{th}}$ power of the number
+\weq{3}{e = 2 + \frac{1}{\Pi(2)} + \frac{1}{\Pi(3)} + \frac{1}{\Pi(4)} + \cdots = 2.718281828459\cdots\,.}
 
-If now $r$ denotes any positive integer, we can represent formula (2) in the following way:
+Now if $r$ is any positive integer, we can write formula (2) as follows:
 \weq{4}{\Pi(r)\, e^x = \Pi(r) + \frac{\Pi(r)}{\Pi(1)} x + \frac{\Pi(r)}{\Pi(2)} x^2 + \cdots + x^r + x^r\, U_r,}
 %CONT>>

@@ -2,14 +2,14 @@
 \weberpage{87}
 \weberpar{25}{Elimination from linear equations.}
 
-It sometimes happens that, for a given system of linear equations, the question concerns not so much the actual determination of the unknowns as the decision whether their solution is possible, that is, the setting up of the condition equations which must hold among the \gesperrt{coefficients} if solutions, or solutions of a specified kind, are to exist at all. The setting up of these condition equations is called \gesperrt{elimination}. The solution of this problem is already contained implicitly in what precedes; but we shall return explicitly to some questions belonging here.
+Sometimes, with a given system of linear equations, the point is not so much to find the unknowns as to decide whether the system can be solved, that is, to set up the equations expressing the conditions that must hold among the \gesperrt{coefficients} if solutions, or solutions of a particular kind, are to exist at all. Setting up these equations is called \gesperrt{elimination}. The problem has already been solved implicitly in what precedes, but we want to return explicitly to a few questions that belong here.
 
-As in the preceding section, we consider a system of $m$ linear equations with $n$ \gesperrt{homogeneously} occurring unknowns, and ask: when does this system have a solution in which not all the unknowns vanish? We have already seen that this is always the case if $n>m$.
+As in the preceding section, we consider a system of $m$ linear equations in $n$ unknowns that occur \gesperrt{homogeneously}, and ask: when does this system have a solution in which not all the unknowns vanish? We have already seen that it always does if $n>m$.
 
-But if $n\leqq m$, the \gesperrt{necessary} and \gesperrt{sufficient} condition for such a solution is that all the $n$-rowed determinants of the matrix vanish. For if one of them does not vanish, then by \S\,24, II the values of the unknowns are necessarily zero; whereas, if they all vanish, a number $\nu<n$ can be found such that all $(\nu+1)$-rowed determinants of the matrix are zero while at least one of the $\nu$-rowed determinants does not vanish, so that by \S\,24, III a solution of the required kind exists.
+But if $n\leqq m$, the \gesperrt{necessary} and \gesperrt{sufficient} condition for such a solution is that all the $n$-row determinants of the matrix vanish. For if one of them does not vanish, the values of the unknowns are necessarily zero by \S~24, II, whereas if they all vanish, we can find a number $\nu<n$ such that all the $(\nu+1)$-row determinants of the matrix are zero and at least one of the $\nu$-row determinants does not vanish. Thus by \S~24, III, there is a solution of the required kind.
 
-From the matrix \S\,24, (3) one can now form, when $n\leqq m$,
+Now, if $n\leqq m$, we can form
 \[
         \frac{m(m-1)\ldots(m-n+1)}{1\cdot2\ldots n}
 \]
-$n$-rowed determinants, and this, therefore, would be the number of conditions. If $n=m$, this number is $=1$, and we obtain the case \S\,24, II and, as was to be expected, \gesperrt{one} condition. In general, however, although all these conditions must be fulfilled, their number is greater than necessary, because some of them are necessary consequences of the others.
+$n$-row determinants from the matrix in \S~24, (3), so that would be the number of conditions. If $n=m$, this number is $=1$, and we get the case of \S~24, II, and, as was to be expected, \gesperrt{one} condition. In general, however, although all the conditions must be met, their number is greater than necessary, because some necessarily follow from the others.

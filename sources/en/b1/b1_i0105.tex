@@ -1,34 +1,34 @@
 % !PRINTED 80
 \weberpage{80}
 %<<CONT
-apart from sign, agrees with the subdeterminant of the $(n-\nu)$th order
+agrees, apart from its sign, with the $(n-\nu)$th-order subdeterminant
 \[
         A_{\alpha_{\nu+1}\ldots\alpha_n}^{\beta_{\nu+1}\ldots\beta_n}.
 \]
-Thus the complex of terms (6) is denoted by
+The collection of terms (6) is thus denoted by
 \weq{7}{A_{\alpha_1,\alpha_2\ldots\alpha_\nu}^{\beta_1,\beta_2\ldots\beta_\nu}         B_{\alpha_1,\alpha_2\ldots\alpha_\nu}^{\beta_1,\beta_2\ldots\beta_\nu}.}
 
-If now, for $\alpha_1,\alpha_2\ldots\alpha_\nu$, one chooses each combination of $\nu$ of the digits $1,2\ldots n$, whose number (according to \S\,7) is $B_\nu^{(n)}$, while $\beta_1,\beta_2\ldots\beta_\nu$ is held fixed, one obtains the same number of complexes of the form (7), and every term of the determinant $A$ occurs in one and only one of them.
+If we now choose for $\alpha_1,\alpha_2\ldots\alpha_\nu$ every combination of $\nu$ of the digits $1,2\ldots n$, of which there are (by \S~7) $B_\nu^{(n)}$, then, keeping $\beta_1,\beta_2\ldots\beta_\nu$ fixed, we get just as many collections of the form (7), and each term of the determinant $A$ occurs in one and only one of these collections.
 
-V. \gesperrt{Consequently, by summing all expressions (7), one obtains the determinant $A$:}
+V. \gesperrt{Thus, if we sum all the expressions (7), we get the determinant $A$:}
 \weq{8}{A=\sum\limits^{\alpha}
         A_{\alpha_1,\alpha_2\ldots\alpha_\nu}^{\beta_1,\beta_2\ldots\beta_\nu}
         B_{\alpha_1,\alpha_2\ldots\alpha_\nu}^{\beta_1,\beta_2\ldots\beta_\nu}.}
 
-Of course one may also keep the combination of the $\alpha$'s fixed and sum with respect to the $\beta$'s.
+Of course we can also keep the combination of the $\alpha$'s fixed and sum over the $\beta$'s.
 
 This is \gesperrt{Laplace's theorem}.
 
-Another representation of the determinant $A$ by the first and second subdeterminants is obtained as follows.
+We can get yet another expression for the determinant $A$ in terms of the first and second subdeterminants as follows.
 
-Choose in $A$ a row and a column which intersect in an element, say $a_\nu^{(\mu)}$. In every term of $A$ there occurs \gesperrt{one} element with lower index $\nu$ and \gesperrt{one} element with upper index $\mu$. Thus in $A$ we have first the complex $a_\nu^{(\mu)}A_\nu^{(\mu)}$, and furthermore the various complexes $a_\nu^{(i)}a_k^{(\mu)}A_{\nu,k}^{i,\mu}$, in which $i$ may denote any index different from $\mu$, and $k$ any index different from $\nu$.
+Choose any row and column in $A$ that intersect at an element, say at $a_\nu^{(\mu)}$. Each term of $A$ contains \gesperrt{one} element with the lower index $\nu$ and \gesperrt{one} element with the upper index $\mu$. Thus in $A$ we have first the collection $a_\nu^{(\mu)}A_\nu^{(\mu)}$ and then the various collections $a_\nu^{(i)}a_k^{(\mu)}A_{\nu,k}^{i,\mu}$, where $i$ can be any index other than $\mu$ and $k$ any index other than $\nu$.
 
-VI. \gesperrt{We can therefore put:}
+VI. \gesperrt{We can therefore write:}
 \weq{9}{A=a_\nu^{(\mu)}A_\nu^{(\mu)}+
         \sum\limits^{i,k} a_\nu^{(i)}a_k^{(\mu)}A_{\nu,k}^{i,\mu},}
-or, according to IV,
+or, by IV,
 \weq{10}{A=a_\nu^{(\mu)}A_\nu^{(\mu)}-
         \sum\limits^{i,k} a_\nu^{(i)}a_k^{(\mu)}A_{\nu,k}^{\mu,i}.}
 
-We further observe concerning this theorem that $A_{\nu,k}^{\mu,i}$ is the \gesperrt{first subdeterminant}, corresponding to the element $a_k^{(i)}$, of the $(n-1)$-rowed determinant $A_\nu^{(\mu)}$; for $A_{\nu,k}^{\mu,i}$ is the coefficient
+We add that $A_{\nu,k}^{\mu,i}$ is the \gesperrt{first subdeterminant} of the $(n-1)$-row determinant $A_\nu^{(\mu)}$ corresponding to the element $a_k^{(i)}$; for $A_{\nu,k}^{\mu,i}$ is the coefficient
 %CONT>>

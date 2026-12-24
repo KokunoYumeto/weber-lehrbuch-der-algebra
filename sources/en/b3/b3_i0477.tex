@@ -6,48 +6,29 @@ is satisfied for
 u = (k), \quad v = (lk) \quad \text{and} \quad v = (l^{-1}k).
 \]
 
-But from what was proved at the end of \S\,69 [formula
-(32)], the congruence follows from this:
+Now from what was proved at the end of \S~69 [formula (32)], we get the congruence
 \weq{16}{[(k)^p - (lk)] [(lk)^p - (k)] \equiv 0 \pmod{p}.}
 
-If now $\mathfrak P$ is a prime ideal that divides $p$, then one of the
-two factors on the left side of (17)
-must be divisible by $\mathfrak P$.
-Which of the two assumptions thus possible we pursue further
-is immaterial, since the one passes over into the other when
-$k$ is interchanged with $l^{-1}k$ and $l$ with $l^{-1}$. So
-let
+If $\mathfrak P$ is a prime ideal dividing $p$, one of the two factors on the left-hand side of (16) must be divisible by $\mathfrak P$. It makes no difference which of the two possible assumptions we pursue, since one goes over into the other if we interchange $k$ with $l^{-1}k$ and $l$ with $l^{-1}$. Let us therefore take:
 \weq{17}{(k)^p \equiv (lk) \pmod{\mathfrak P}.}
 
-If the congruence (17) is satisfied for any one of the conjugate
-values $(k)$, then it holds for every other one as well.
-For by \S\,121:
+If congruence (17) is satisfied for any one of the conjugate values $(k)$, it holds for every other one as well. For by \S~121 we have:
 \[
 (k') = f(k, \sqrt{D}), \quad (lk') = f(lk, \sqrt{D}),
 \]
-hence
+and hence:
 \[
 (k')^p \equiv f(k^p, \sqrt{D}) \equiv f(lk, \sqrt{D}) \equiv (lk') \pmod{\mathfrak P}.
 \]
 
-It therefore follows from (14),
-if $k$ is replaced by $l^{-1}k$:
+Thus if we replace $k$ by $l^{-1}k$ in (17), it follows that
 \weq{18}{(l^{-1}k)^p \equiv (k) \pmod{\mathfrak P},}
-that is, according as the one or the other of the two classes $l$
-belonging to $p$ is put for $l$, the one or the other
-factor of (16) is divisible by $\mathfrak P$.
+that is, one or the other factor of (16) is divisible by $\mathfrak P$ according as we take $l$ to be one or the other of the two classes $l$ belonging to $p$.
 
-By repeated application of (17) there results, for any
-arbitrary positive exponent $\pi$,
+By applying (17) repeatedly we find, for any positive exponent $\pi$,
 \weq{19}{(k)^{p^\pi} \equiv (l^\pi k) \pmod{\mathfrak P}}
-(inference from $\pi$ to $\pi + 1$).
+(the step from $\pi$ to $\pi + 1$).
 
-If now $l$ belongs to the exponent $\varepsilon$, or $\varepsilon$ is the index of
-$p$, then by (19):
+Now if $l$ has exponent $\varepsilon$, or equivalently if $\varepsilon$ is the index of $p$, then by (19) we have:
 \weq{20}{(k)^{p^\varepsilon} \equiv (k) \pmod{\mathfrak P},}
-and $p^\varepsilon$ is the \gesperrt{lowest power} of $p$ that satisfies this
-condition. For if a still lower power of $p$ satisfies the congruence (19),
-it follows from (20) that two \gesperrt{different}
-class invariants $(k)$, $(k')$ are congruent with respect to the modulus $\mathfrak P$.
-Their difference $(k) - (k')$ would then be divisible by $\mathfrak P$, and consequently the
-discriminant of $H_m$ divisible by $p$, contrary to the hypothesis.
+and $p^\varepsilon$ is the \gesperrt{lowest power} of $p$ that satisfies this condition. For if a lower power of $p$ also satisfies congruence (20), it follows from (20) that two \gesperrt{distinct} class invariants $(k)$, $(k')$ are congruent modulo $\mathfrak P$. Their difference $(k) - (k')$ would then be divisible by $\mathfrak P$, and hence the discriminant of $H_m$ by $p$, contrary to the assumption.

@@ -2,48 +2,32 @@
 \weberpage{424}
 %<<CONT
 \weq{3}{\sum N' = 2\sum\limits^{\delta}\sum\limits_{\partial' > a'}^{\partial'} \frac{\partial'}{e'}\varphi(e') + \sum\limits^{n'} \varphi(\sqrt{n'}),}
-if $\delta^2$ runs through all the square factors of $n$ (with the
-possible exception of $n$ itself).
+where $\delta^2$ runs through all square factors of $n$ (with the possible exception of $n$ itself).
 
 If we now set
 \[
 \partial'\delta = \partial, \quad a'\delta = a, \quad e'\delta = e,
 \]
-then $a\partial = n$, and $e$ is the greatest common divisor of $a$ and
-$\partial$; at the same time $\partial' > a'$ has as its consequence
-that $\partial > a$. Conversely, from every decomposition $a\partial$
-of $n$ and from every divisor $e'$ of $e$ one obtains a decomposition
-$a'\partial'$ of $n'$, where
+then $a\partial = n$, and $e$ is the greatest common divisor of $a$ and $\partial$; at the same time $\partial' > a'$ implies that $\partial > a$. Conversely, from each decomposition $a\partial$ of $n$ and each divisor $e'$ of $e$, we get a decomposition $a'\partial'$ of $n'$, in which
 \[
-\delta = \frac{e}{e'}, \quad \partial' = \frac{\partial e'}{e}, \quad a' = \frac{a e'}{e}
+\delta = \frac{e}{e'}, \quad \partial' = \frac{\partial e'}{e}, \quad a' = \frac{a e'}{e}.
 \]
-holds. Accordingly
+Accordingly,
 \weq{4}{\sum N' = 2\sum\limits_{\partial>a} \frac{\partial}{e} \sum \varphi(e') + \sum\limits^{n'} \varphi(\sqrt{n'}).}
 
-In this we now make use of the number-theoretic relation:
-$\sum \varphi(\partial) = n$, in which the sum refers to all divisors
-of $n$. If we first assume that $n$ is not a square, then none of the
-$n'$ are squares either, and $\varphi(\sqrt{n'})=0$. Hence, since
-$\sum \varphi(e') = e$, we obtain
+Here we use the number-theoretic relation $\sum \varphi(\partial) = n$, in which the sum extends over all divisors of $n$. Let us first assume that $n$ is not a square. Then none of the $n'$ is a square either, and $\varphi(\sqrt{n'})=0$. Hence, since $\sum \varphi(e') = e$, we get
 \weq{5}{\sum N' = 2\sum\limits_{\partial>\sqrt{n}} \partial.}
 
-If on the other hand $n$ is a square, then $e'$ still runs through all
-the divisors of $e$, but $\sqrt{n'}$ runs through all the divisors of
-$\sqrt{n}$, with the exception of 1; from this there follows for this
-case:
+If, on the other hand, $n$ is a square, $e'$ still runs through all the divisors of $e$, while $\sqrt{n'}$ runs through all the divisors of $\sqrt{n}$ except 1. In this case we get:
 \weq{6}{\sum N' = 2\sum\limits_{\partial>\sqrt{n}} \partial + \sqrt{n} - 1.}
 
-In both cases $\partial$ runs through all the divisors of $n$ that are
-\gesperrt{greater than} $\sqrt{n}$.
+In both cases $\partial$ runs through all divisors of $n$ that are \gesperrt{greater than} $\sqrt{n}$.
 
-We have now still to form the sum of the expressions $\sum k h$ for
-the various values of $n'$ or $\delta$. But if we set
-$n = \delta^2 n'$, then from every proper solution of
-\weq{7}{4n' = y'^2 + m x'^2}
-we obtain, by multiplication by $\delta^2$, a solution (improper, if
-$\delta > 1$) of
+We still have to sum the expressions $\sum k h$ for the different values of $n'$ or $\delta$. But if we set $n = \delta^2 n'$, then from each proper solution of
+\weq{7}{4n' = y'^2 + m x'^2,}
+by multiplying by $\delta^2$, we get a solution of
 \weq{8}{4n = y^2 + m x^2,}
-namely
+(an improper one if $\delta > 1$), namely:
 \[
 y = \delta y', \quad x = \delta x'.
 \]

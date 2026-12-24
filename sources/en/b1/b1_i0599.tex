@@ -1,30 +1,24 @@
 % !PRINTED 574
 \weberpage{574}
-
-If we set $t \equiv g^s \pmod{n}$, then $s$ runs through a system of residues with respect to the modulus $m$, and we obtain
+If we set $t \equiv g^s \pmod{n}$, then $s$ runs through a system of residues modulo $m$, and we have
 \[
 \sum\limits_{1,\,n-1}^{t} t^{\mu+h} \equiv \sum\limits_{0,\,m-1}^{s} g^{s(\mu+h)} \pmod{n}.
 \]
 
-But by the summation formula for the geometric series
+But by the formula for the sum of a geometric series,
 \[
 (g^{\mu+h} - 1) \sum\limits_{0,\,m-1}^{s} g^{s(\mu+h)} = g^{m(\mu+h)} - 1 \equiv 0 \pmod{n},
 \]
-and consequently
+so
 \weq{15}{\sum\limits_{0,\,m-1}^{s} g^{s(\mu+h)} \equiv 0 \pmod{n},}
-except when $\mu + h \equiv 0 \pmod{m}$, and in this case
+except when $\mu + h \equiv 0 \pmod{m}$, in which case
 \weq{16}{\sum\limits_{0,\,m-1}^{s} g^{s(\mu+h)} \equiv m \equiv -1 \pmod{n}.}
 
-If we take $\lambda, \mu$ between $0$ and $m$, then
-\begin{quote}
-1) when $\lambda + \mu < m$, \quad $\nu = m - \lambda - \mu$,\\
-2) when $\lambda + \mu > m$, \quad $\nu = 2m - \lambda - \mu$.
-\end{quote}
-The exponent $\mu + h$ in the sum (14) therefore runs, in case 1), through the values $\mu + h = \mu, \mu + 1, \ldots m - \lambda$, and in case 2) through $\mu, \mu + 1, \ldots 2m - \lambda$.
+If we take $\lambda, \mu$ between $0$ and $m$, then \begin{quote} 1) if $\lambda + \mu < m$, \quad $\nu = m - \lambda - \mu$,\\ 2) \dito{} $\lambda + \mu > m$, \quad $\nu = 2m - \lambda - \mu$. \end{quote} In the sum (14), then, the exponent $\mu + h$ runs in case 1) through the values $\mu + h = \mu, \mu + 1, \ldots m - \lambda$, and in case 2) through $\mu, \mu + 1, \ldots 2m - \lambda$.
 
-In case 1), therefore, the case $\mu + h \equiv 0 \pmod{m}$ assumed in (16) does not occur at all; in case 2) it occurs once, for $h = m - \mu$.
+In case 1), then, the condition $\mu + h \equiv 0 \pmod{m}$ assumed in (16) is never met; in case 2) it is met once, for $h = m - \mu$.
 
-Accordingly, from (14), having regard to (15) and (16), if for the binomial coefficient $B_h^{(\nu)}$ the value $\dfrac{\Pi(\nu)}{\Pi(h)\,\Pi(\nu-h)}$ is put, we have
+Hence, using (15) and (16) in (14), and putting $\dfrac{\Pi(\nu)}{\Pi(h)\,\Pi(\nu-h)}$ for the binomial coefficient $B_h^{(\nu)}$, we have
 \weq{17}{
 \begin{aligned}
 &\text{1)}\quad \psi_{\lambda,\mu}(g) \equiv 0, \quad \lambda + \mu < m\\
@@ -32,7 +26,7 @@ Accordingly, from (14), having regard to (15) and (16), if for the binomial coef
 \end{aligned}
 \pmod{n}.}
 
-\weberpar{171}{The Gauss sums.}
+\weberpar{171}{Gauss sums.}
 
-In \S\,169 it is shown that, if $n - 1 = ef$, the periods $\eta, \eta_1, \ldots \eta_{e-1}$ of an equation of degree $e$ with integral coefficients
+In \S~169 we showed that if $n - 1 = ef$, the periods $\eta, \eta_1, \ldots \eta_{e-1}$ satisfy an equation of the $e^{\text{th}}$ degree
 %CONT>>

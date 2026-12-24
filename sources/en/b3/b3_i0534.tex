@@ -1,49 +1,33 @@
 % !PRINTED 503
 \weberpage{503}
+To establish the theorem completely, we still have to prove that in the exceptional case just considered, the symmetric functions of $M_1$, $M_2$, $M_3$ are rational functions of $j(\omega)$. This requires us to examine what becomes of (6) when, for a singular value $u$ of $v$, the denominator $F'(v)$ vanishes, and, since $M$ remains finite, the numerator vanishes as well. We first let $\omega$ vary again and denote the roots of (4) by
+\weq{11}{v_1,\, v_2,\, v_3,\, \ldots,\, v_\nu.}
 
-To establish the theorem completely, we must still prove that the symmetric functions of $M_1$, $M_2$, $M_3$ are, in
-the exceptional case last considered, rational functions of
-$j(\omega)$. This requires us to investigate what becomes of (6)
-when, for a singular value $u$ of $v$, the denominator $F'(v)$ vanishes, and,
-since $M$ remains finite, the numerator as well. We again let
-$\omega$ be variable to begin with, and denote the roots of
-(4) by
-\weq{11}{v_1,\, v_2,\, v_2,\, \ldots,\, v_\nu.}
-
-Now let, for the particular value of $\omega$ under consideration,
+Now let
 \weq{12}{v_1,\, v_2,\, \ldots,\, v_\lambda}
-become equal to one another, while the remaining $v_{\lambda+1}, \ldots, v_\nu$ stay
-different from them. We take any symmetric function of the quantities (12), for example, for an indeterminate $t$:
-\weq{13}{\sigma = (t - v_1),\, (t - v_2),\, \ldots,\, (t - v_\lambda);}
-if we carry out in $\sigma$ all permutations of the quantities (11), we
-determine $r$ values
+become equal to one another for the particular value of $\omega$ under consideration, while the remaining $v_{\lambda+1}, \ldots, v_\nu$ stay distinct from them. We take any symmetric function of the quantities (12), for example, for indeterminate $t$:
+\weq{13}{\sigma = (t-v_1)(t-v_2)\cdots,\, (t - v_\lambda).}
+If we carry out all permutations of the quantities (11) in $\sigma$, we get $r$ values
 \weq{14}{\sigma_1,\, \sigma_2,\, \ldots,\, \sigma_r,}
-when
+where
 \[
 r = \frac{\nu!}{\lambda!\,(\nu - \lambda)!}
 \]
-denotes the number of combinations of $\nu$ quantities taken $\lambda$ at a time (without repetition). We can choose $t$ in such a way that, even for
-the singular value $\omega$, \gesperrt{only one} of the quantities (14) becomes equal to the
-first $\sigma$. The $\sigma$ are the roots of an equation
+is the number of combinations of $\nu$ quantities taken $\lambda$ at a time (without repetition). We can choose $t$ so that even for the singular value of $\omega$ \gesperrt{only one} of the quantities (14) equals the first $\sigma$. The $\sigma$ are the roots of an equation
 \[
 \Phi(x, u) = 0
 \]
-of degree $r$, and for the singular value $x = \sigma$ the quantity $\Phi'(\sigma)$
-remains different from zero.
+of degree $r$, and for the singular value $x = \sigma$, $\Phi'(\sigma)$ remains nonzero.
 
-If we now consider a symmetric function $S$ of the quantities
-corresponding to (12)
+Now if we consider a symmetric function $S$ of the quantities
 \[
-M_1,\, M_2,\, \ldots,\, M_\lambda,
+M_1,\, M_2,\, \ldots,\, M_\lambda
 \]
-then, through the $\nu$ combinations of the numbers $a$, $\partial$, $c$ that
-lead to the values (11), it likewise takes $r$ values $S_1, S_2, \ldots, S_r$,
-and the sum
+corresponding to (12), then through the $\nu$ combinations of the numbers $a$, $\partial$, $c$ that lead to the values (11), it likewise takes $r$ values $S_1, S_2, \ldots, S_r$, and the sum
 \[
 \Phi(x, u) \sum \frac{S}{x - \sigma} = \Theta(x, u)
 \]
-is an integral rational function of $x$ and $u$. From this it follows,
-on letting $x$ pass into $\sigma$:
+is an integral rational function of $x$ and $u$. It follows, on letting $x$ tend to $\sigma$, that
 \[
-S = \frac{\Theta(\sigma, u)}{\Phi'(u)}.
+S = \frac{\Theta(\sigma, u)}{\Phi'(\sigma)}.
 \]

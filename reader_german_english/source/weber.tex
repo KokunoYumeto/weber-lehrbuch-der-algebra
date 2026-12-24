@@ -70,7 +70,7 @@
 \newcommand{\Signed}[1]{\par{\raggedleft #1\hspace*{2em}\par}}
 % ---- Weber's own tables of contents
 \newcommand{\TocHead}[1]{{\centering\normalfont\large\color{Ink}#1\par}\vskip 8pt}
-\newcommand{\TocBook}[2]{\par\addvspace{11pt}\needspace{5\baselineskip}{\centering\normalfont\color{Ink}\if\relax\detokenize{#1}\relax\else#1\par\nobreak\fi\large #2\par}\nobreak\vskip 3pt\nobreak}
+\newcommand{\TocBook}[2]{\par\addvspace{11pt}\needspace{10\baselineskip}{\centering\normalfont\color{Ink}\if\relax\detokenize{#1}\relax\else#1\par\nobreak\fi\large #2\par}\nobreak\vskip 3pt\nobreak}
 \newcommand{\TocChap}[3]{\par\addvspace{8pt}\needspace{4\baselineskip}{\centering\normalfont\Go{\Here-#3}{#1\enspace\bfseries\boldmath #2}\par}\nobreak\vskip 2pt\nobreak}
 \newcommand{\TocSec}[4]{\par{\small\noindent\hangindent=3.2em\hangafter=1\rightskip=3em plus 1fil\parfillskip=-\rightskip\relax\makebox[3.2em][l]{\Go{\Here-s-#1-#2}{\S~#2.}}#3\nobreak\enspace\leaders\hbox to .6em{\hss.\hss}\hfill\nobreak\makebox[2.4em][r]{\Go{\Here-f-#1-#4}{#4}}\par}}
 \newcommand{\TocLine}[3]{\par{\small\noindent\hangindent=3.2em\hangafter=1\rightskip=3em plus 1fil\parfillskip=-\rightskip\relax #2\nobreak\enspace\leaders\hbox to .6em{\hss.\hss}\hfill\nobreak\makebox[2.4em][r]{\Go{\Here-f-#1-#3}{#3}}\par}}
@@ -107,11 +107,17 @@
 \newcommand{\Sic}[1]{\ifmmode\hbox{\SicMark{#1}}\else\SicMark{#1}\fi}
 \newcommand{\Mis}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.5pt\footnotesize\Dest{sic-#1}\parbox[t]{.095\linewidth}{\sffamily\Go{de-f-#2-#3}{\VolNo{#2}, \strut #3}}\parbox[t]{.285\linewidth}{\raggedright\strut #4\strut}\hspace{.01\linewidth}\parbox[t]{.285\linewidth}{\raggedright\strut #5\strut}\hfill\parbox[t]{.31\linewidth}{\raggedright\strut #6\strut}\vskip 2.5pt\end{minipage}\par\nointerlineskip\Rule}
 \renewcommand{\GuideHeader}{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries Heinrich Weber}\quad Editorial appendix\hfil
- \Go{list-1}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{editions}{Second editions}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}}\kern4pt\Rule}}
-\newcommand{\ContentsLine}{\hbox to\textwidth{\normalfont\sffamily\small\color{Ink}\Go{cover}{Title}\hfill\Go{list-1}{Volume I}\quad\Go{list-2}{Volume II}\quad\Go{list-3}{Volume III}\hfill\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}\hfill\thepage}}
+ \Go{list-1}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{editions}{Second editions}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}\quad\Go{translation}{Translation}}\kern4pt\Rule}}
+\newcommand{\ContentsLine}{\hbox to\textwidth{\normalfont\sffamily\small\color{Ink}\Go{cover}{Title}\hfill\Go{list-1}{Volume I}\quad\Go{list-2}{Volume II}\quad\Go{list-3}{Volume III}\hfill\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}\quad\Go{translation}{Translation}\hfill\thepage}}
 \def\ps@contents{\let\@oddhead\@empty\let\@evenhead\@empty\def\@oddfoot{\ContentsLine}\let\@evenfoot\@oddfoot}
 \renewcommand{\ContentsFoot}{}
 \makeatother
+\newsavebox{\webercutbox}
+% a determinant with the dotted strokes of the print, which cut off its first subdeterminants (Volume I, page 256)
+\newcommand{\webercut}[1]{\sbox{\webercutbox}{$\displaystyle#1$}\vcenter{\hbox{\begin{tikzpicture}[x=\wd\webercutbox,y=\dimexpr\ht\webercutbox+\dp\webercutbox\relax,line width=.5pt,dash pattern=on .5pt off 1.4pt]
+\node[inner sep=0pt,anchor=south west] at (0,0) {\usebox{\webercutbox}};
+\draw (.03,.815)--(.175,.815)--(.175,.99) (.03,.61)--(.402,.61)--(.402,.99) (.03,.405)--(.61,.405)--(.61,.99);
+\end{tikzpicture}}}}
 \newcommand{\NoGo}[1]{#1}
 \input{names}
 \input{figures}

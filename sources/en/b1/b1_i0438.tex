@@ -1,19 +1,19 @@
 % !PRINTED 413
 \weberpage{413}
 %<<CONT
-$p^\pi$, a divisor of $p^{\pi-1}$; that is, every non-primitive root of unity of degree $p^\pi$ is at the same time a root of unity of degree $p^{\pi-1}$. But since there are $p^\pi$ roots of unity of degree $p^\pi$ and only $p^{\pi-1}$ roots of unity of degree $p^{\pi-1}$, there must be
+$p^\pi$, it is a divisor of $p^{\pi-1}$. That is, every nonprimitive root of unity of degree $p^\pi$ is also a root of unity of degree $p^{\pi-1}$. But since there are $p^\pi$ roots of unity of degree $p^\pi$ and only $p^{\pi-1}$ roots of unity of degree $p^{\pi-1}$, there must be
 \[
 p^\pi - p^{\pi-1} = p^\pi \left(1 - \frac{1}{p}\right)
 \]
-primitive roots of unity of degree $p^\pi$. From this, by (5), one obtains the number of all primitive $n$th roots of unity
+primitive roots of unity of degree $p^\pi$. From this we get, by (5), the number of all primitive $n^{\text{th}}$ roots of unity
 \weq{6}{\varphi(n) = n\,\prod\left(1 - \frac{1}{p}\right),}
-in which the product sign $\prod$ extends over all the mutually distinct primes dividing $n$. Only in the case $n = 1$ does the formula (6) no longer apply; in this case $\varphi(1) = 1$ is to be set. The number $\varphi(n)$ is therefore never equal to zero. Since, by this, for every degree $n$ there is at least one primitive root of unity $r$, all $n$th roots of unity can be represented by the powers of $r$:
+where the product sign $\prod$ extends over all the distinct primes dividing $n$. Only when $n = 1$ does formula (6) no longer apply; in this case we are to set $\varphi(1) = 1$. Thus the number $\varphi(n)$ is never zero. Since for every degree $n$ there is, then, at least one primitive root of unity $r$, all the $n^{\text{th}}$ roots of unity can be represented by the powers of $r$:
 \weq{7}{1, r, r^2, r^3 \ldots r^{n-1}.}
 
-If $r^k$ is any power of $r$, then $r^{km} = 1$ will hold if and only if $km$ is divisible by $n$. If, then, $n = n'n''$ and $n'$ is the greatest common divisor of $k$ and $n$, then $m$ must be divisible by $n''$, and $n''$ is the exponent of the lowest power of $r^k$ which becomes equal to 1; that is, $r^k$ is a primitive $n''$th root of unity. From this follows the theorem:
+If $r^k$ is any power of $r$, then $r^{km} = 1$ if and only if $km$ is divisible by $n$. So if $n = n'n''$ and $n'$ is the greatest common divisor of $k$ and $n$, then $m$ must be divisible by $n''$, and $n''$ is the exponent of the lowest power of $r^k$ equal to 1; in other words, $r^k$ is a primitive $n''^{\text{th}}$ root of unity. From this we get the theorem:
 
-III. \gesperrt{If $r$ is a primitive $n$th root of unity, then $r^k$ is a primitive $n$th root of unity if and only if $k$ is relatively prime to $n$}.
+III. \gesperrt{If $r$ is a primitive $n^{\text{th}}$ root of unity, then $r^k$ is a primitive $n^{\text{th}}$ root of unity if and only if $k$ is relatively prime to $n$}.
 
-If we take $k$ from the sequence of numbers $1, 2, 3 \ldots n$, there results the theorem of number theory \gesperrt{that $\varphi(n)$ is equal to the number of the numbers which are not greater than $n$ and relatively prime to $n$}. This is the original definition of the symbol $\varphi(n)$ in general use in number theory.
+If we take $k$ from the sequence of numbers $1, 2, 3 \ldots n$, we get the theorem of number theory \gesperrt{that $\varphi(n)$ counts the numbers that are no greater than $n$ and are relatively prime to $n$}. This is the original definition of the symbol $\varphi(n)$ in general use in number theory.
 
-If $k$ is relatively prime to $n$, one can determine an integer $x$ so that $kx \equiv 1 \pmod{n}$. If then $r, r_1$ are two $n$th roots of unity, $r^k = r_1^k$ can hold only when $r = r_1$, as follows by raising to the power $x$. From this it follows, by III.:
+If $k$ is relatively prime to $n$, we can choose an integer $x$ so that $kx \equiv 1 \pmod{n}$. If $r, r_1$ are two $n^{\text{th}}$ roots of unity, then $r^k = r_1^k$ can hold only when $r = r_1$, as we see on raising to the power $x$. By III it follows:

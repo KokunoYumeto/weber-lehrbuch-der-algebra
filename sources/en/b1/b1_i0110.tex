@@ -1,39 +1,39 @@
 % !PRINTED 85
 \weberpage{85}
 %<<CONT
-elements of the $\mu$th column $a_\mu^{(1)},a_\mu^{(2)}\ldots a_\mu^{(\nu)}$ by $a_\lambda^{(1)},a_\lambda^{(2)}\ldots a_\lambda^{(\nu)}$.
+elements $a_\mu^{(1)},a_\mu^{(2)}\ldots a_\mu^{(\nu)}$ of the $\mu$th column with $a_\lambda^{(1)},a_\lambda^{(2)}\ldots a_\lambda^{(\nu)}$.
 
-By (7), since $A$ is different from zero, $x_1,x_2\ldots x_\nu$ are now expressed linearly in terms of $x_{\nu+1},\ldots x_n$ and the known quantities.
+Since $A$ is nonzero, (7) now expresses $x_1,x_2\ldots x_\nu$ linearly in terms of $x_{\nu+1},\ldots x_n$ and the known quantities.
 
 It remains to show
 
-III. \gesperrt{that the expressions (7) satisfy equations (1), whatever values $x_{\nu+1},\ldots x_n$ may have; thus $n-\nu$ of the unknowns remain arbitrary, and the other $\nu$ depend on them according to (7}).
+III. \gesperrt{that the expressions (7) satisfy equations (1), whatever values $x_{\nu+1},\ldots x_n$ may have, so that $n-\nu$ of the unknowns remain arbitrary, and the other $\nu$ depend on them according to (7)}.
 
-To see the truth of this theorem, we need only substitute the expressions (7) in equations (1). The calculation is greatly simplified by use of a summation sign $\sum$, to which, as above, we append the summation letters above and the limits below. We can then first write equations (7) as
+To see that this theorem is true, we need only substitute the expressions (7) in equations (1). The calculation is much simpler if we use a summation sign $\sum$, placing the summation indices above it and the limits below, as we did earlier. To begin with, we can then write equations (7) as follows:
 \weq{9}{Ax_\mu=-\sum\limits_{\nu+1,\,n}^{h}\sum\limits_{1,\,\nu}^{i}a_h^{(i)}A_\mu^{(i)}x_h,
 \qquad \mu=1,2\ldots\nu.}
 
-We multiply by $a_\mu^{(k)}$, where $k$ denotes any one of the digits $1,2\ldots m$, and sum with respect to $\mu$:
+If $k$ denotes any of the digits $1,2\ldots m$, we multiply by $a_\mu^{(k)}$ and sum over $\mu$:
 \weq{10}{A\sum\limits_{1,\,\nu}^{\mu}a_\mu^{(k)}x_\mu
  =-\sum\limits_{\nu+1,\,n}^{h}x_h\sum\limits_{1,\,\nu}^{i}\sum\limits_{1,\,\nu}^{\mu}
 a_h^{(i)}a_\mu^{(k)}A_\mu^{(i)},
 \qquad k=1,2\ldots m.}
-To both sides we add the sum
+We add the sum
 \[
 A\sum\limits_{\nu+1,\,n}^{h}a_h^{(k)}x_h
 \]
-and obtain
+to both sides and get
 \weq{11}{A\sum\limits_{1,\,n}^{\mu}a_\mu^{(k)}x_\mu
  =\sum\limits_{\nu+1,\,n}^{h}x_h\left(Aa_h^{(k)}-
 \sum\limits_{1,\,\nu}^{i}\sum\limits_{1,\,\nu}^{\mu}a_h^{(i)}a_\mu^{(k)}A_\mu^{(i)}\right).}
 
-The factor of $x_h$ in the sum on the right-hand side is, by \S\,23, (12), the determinant
+By \S~23, (12), the factor of $x_h$ in the sum on the right is the determinant
 \weq{12}{\begin{vmatrix}
 a_1^{(1)},&a_2^{(1)}&\ldots&a_\nu^{(1)},&a_h^{(1)}\\
 a_1^{(2)},&a_2^{(2)}&\ldots&a_\nu^{(2)},&a_h^{(2)}\\
 \cdot&\cdot&\cdot&\cdot&\cdot\\
 a_1^{(\nu)},&a_2^{(\nu)}&\ldots&a_\nu^{(\nu)},&a_h^{(\nu)}\\
 a_1^{(k)},&a_2^{(k)}&\ldots&a_\nu^{(k)},&a_h^{(k)}
-\end{vmatrix}}
-and therefore vanishes, if $k\leqq\nu$, by \S\,21, V, because
+\end{vmatrix}.}
+It therefore vanishes if $k\leqq\nu$, by \S~21, V, because
 %CONT>>

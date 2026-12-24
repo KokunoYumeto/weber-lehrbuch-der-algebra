@@ -1,39 +1,23 @@
 % !PRINTED 296
 \weberpage{296}
 %<<CONT
-on the idea that underlies the concept of the characteristic\,\footnote{\gesperrt{Gauss}, Demonstratio nova theorematis omnem functionem algebraicam rationalem integram unius variabilis in factores reales primi vel
-secundi gradus resolvi posse (1799). Beiträge zur Theorie der algebraischen
-Gleichungen (1849). \gesperrt{Kronecker}, Monatsberichte der Berliner Akademie,
-21 February 1878.}. We therefore fittingly close this chapter with an
-exposition of this proof.
+on the idea behind the concept of the characteristic\footnote{\gesperrt{Gauss}, Demonstratio nova theorematis omnem functionem algebraicam rationalem integram unius variabilis in factores reales primi vel secundi gradus resolvi posse (1799). Beiträge zur Theorie der algebraischen Gleichungen (1849). \gesperrt{Kronecker}, Monatsberichte der Berliner Akademie, February 21, 1878.}. It is therefore fitting to close this chapter with an account of this proof.
 
-Let, then, $z = x + yi$ and
+So let $z = x + yi$ and let
 \weq{1}{F(z) = \varphi(x, y) + i\,\psi(x, y)}
-be an integral rational function of $z$ of degree $n$ with real
-or complex coefficients, in which $z^n$ has the coefficient 1,
-thus
+be an integral rational function of $z$ of the $n^{\text{th}}$ degree with real or complex coefficients, in which $z^n$ has coefficient 1, so that
 \weq{2}{F(z) = z^n + a_1 z^{n-1} + a_2 z^{n-2} + \cdots + a_n.}
 
-We assume again that $F(z)$ and $F'(z)$ have no common
-divisor, and the proof that $F(z)$ vanishes for $n$
-values of $z$ now rests on the fact that, if we
-choose for $f$ a circle of sufficiently large radius, the
-characteristic of the system of functions $f, \varphi, \psi$ can be determined
-directly and is found to be equal to $n$. It then follows by \S\,96
-that in the circle so chosen there lie $n$ points $z$ at which
-$F(z)$ vanishes.
+We again assume that $F(z)$ and $F'(z)$ have no common divisor, and the proof that $F(z)$ vanishes for $n$ values of $z$ now rests on the fact that if we choose a circle of sufficiently large radius for $f$, we can determine the characteristic of the system of functions $f, \varphi, \psi$ directly and find it equal to $n$. It follows by \S~96 that inside the circle so chosen there are $n$ points $z$ at which $F(z)$ vanishes.
 
-We make use of polar coordinates, and set, since
-$a_1, a_2, a_3 \dots a_n$ may also be complex,
+We use polar coordinates and, since $a_1, a_2, a_3 \dots a_n$ can also be complex, set
 \[
-a_1 = p_1 e^{iq_1},\quad a_2 = p_2 e^{iq_2}, \dots a_n = p_n e^{iq_n}
+a_1 = p_1 e^{iq_1},\quad a_2 = p_2 e^{iq_2}, \dots a_n = p_n e^{iq_n},
 \]
 \[
 z = R e^{i\vartheta},
 \]
-in which $p_1, p_2, \dots p_n, R$ are positive and the angles $q_1, q_2, \dots q_n, \vartheta$
-can be chosen in any interval of extent $2\pi$.
-Hereby we obtain
+where $p_1, p_2, \dots p_n, R$ are positive and the angles $q_1, q_2, \dots q_n, \vartheta$ can be chosen in any interval of length $2\pi$. This gives
 \weq{3}{
 \begin{aligned}
 \varphi(x, y) &= R^n \cos n\vartheta + p_1 R^{n-1} \cos[(n-1)\vartheta + q_1] \\
@@ -42,5 +26,5 @@ Hereby we obtain
 &\quad + \cdots + p_n \sin q_n,
 \end{aligned}
 }
-and we also form the derivatives taken with respect to $\vartheta$
+and we also form the derivatives with respect to $\vartheta$:
 %CONT>>

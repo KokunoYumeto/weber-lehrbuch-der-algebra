@@ -1,11 +1,8 @@
 % !PRINTED 214
 \weberpage{214}
-Equation (9), which is an identity with respect to $\tau$, remains
-valid, however, when after carrying out the indicated raising to
-powers $\tau^k$ is replaced on the right by $\tau_k$, and it therefore teaches
-that between the functions $Y(t, x)$, $H(\tau, \xi)$ the relation holds
+Equation (9), which is an identity in $\tau$, remains true if, after expanding the indicated powers on the right, we replace $\tau^k$ by $\tau_k$. It thus shows that the functions $Y(t, x)$, $H(\tau, \xi)$ satisfy the relation
 \weq{12}{H(\tau, \xi) = r\, Y(t, x),}
-if we let the $t$ depend on the $\tau$ in the following way:
+if we make the $t$ depend on the $\tau$ as follows:
 
 Set
 \weq{13}{\begin{aligned}
@@ -14,39 +11,34 @@ t_{n-3} &= (\alpha\tau+\beta)^{n-3}(\gamma\tau+\delta)\\
 &\ \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\\
 t_0 &= (\gamma\tau+\delta)^{n-2},
 \end{aligned}}
-and \gesperrt{after carrying out the powers} replace $\tau^k$ by $\tau_k$.
+and replace $\tau^k$ by $\tau_k$ \gesperrt{after expanding the powers}.
 
-Now let $z$ be an arbitrary variable, and before we carry out
-the raising to powers in (13), let us multiply these equations
-in order by
+Now let $z$ be an arbitrary variable, and before expanding the powers in (13), multiply these equations in turn by
 \[
-1, \quad -(n-2)z, \quad \frac{(n-2)(n-3)}{1\,.\,2}z^2, \cdots \pm z^{n-2};
+1, \quad -(n-2)z, \quad \frac{(n-2)(n-3)}{1\,.\,2}z^2, \cdots \pm z^{n-2}.
 \]
-then on the left we obtain an integral rational function of $z$
-of degree $(n-2)$
+On the left we then get an integral rational function of $z$ of the $(n-2)^{\text{th}}$ degree,
 \weq{14}{\begin{aligned}
 T(z) &= t_{n-2} - (n-2)t_{n-3}z\\
 &\quad + \frac{(n-2)(n-3)}{1\,.\,2}t_{n-4}z^2 - \cdots \pm t_0 z^{n-2},
 \end{aligned}}
-and the right side yields, by the binomial theorem,
+while on the right the binomial theorem gives
 \[
-[(\alpha\tau+\beta) - z(\gamma\tau+\delta)]^{n-2} = [\tau(\alpha-\gamma z) + (\beta-\delta z)]^{n-2},
+[(\alpha\tau+\beta) - z(\gamma\tau+\delta)]^{n-2} = [\tau(\alpha-\gamma z) + (\beta-\delta z)]^{n-2}.
 \]
-which, if we set
-\weq{15}{z = \frac{\alpha\zeta+\beta}{\gamma\zeta+\delta}, \qquad \zeta = \frac{\delta z-\beta}{-\gamma z+\alpha}}
-goes over into
+If we set
+\weq{15}{z = \frac{\alpha\zeta+\beta}{\gamma\zeta+\delta}, \qquad \zeta = \frac{\delta z-\beta}{-\gamma z+\alpha},}
+this becomes
 \[
 (\alpha-\gamma z)^{n-2}(\tau-\zeta)^{n-2} = \frac{r^{n-2}(\tau-\zeta)^{n-2}}{(\gamma\zeta+\delta)^{n-2}}.
 \]
 
-If we carry out the power $(\tau-\zeta)^{n-2}$ here by the binomial
-theorem, and then replace $\tau^k$ by $\tau_k$, we obtain a transformation
-of the function $T(z)$. We therefore set
+If we use the binomial theorem to expand the power $(\tau-\zeta)^{n-2}$ in this expression and then replace $\tau^k$ by $\tau_k$, we get a transformation of the function $T(z)$. So we set
 \[
 \begin{aligned}
 \Theta(\zeta) &= \tau_{n-2} - (n-2)\tau_{n-3}\zeta\\
-&\quad + \frac{(n-2)(n-3)}{1\,.\,2}\tau_{n-4}\zeta^2 + \cdots \pm \tau_0\zeta^{n-2}
+&\quad + \frac{(n-2)(n-3)}{1\,.\,2}\tau_{n-4}\zeta^2 -\cdots \pm \tau_0\zeta^{n-2}
 \end{aligned}
 \]
-and obtain the identical transformation
+and get the identity
 %CONT>>

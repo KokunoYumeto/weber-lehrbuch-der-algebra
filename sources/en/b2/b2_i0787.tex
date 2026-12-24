@@ -1,6 +1,6 @@
 % !PRINTED 766
 \weberpage{766}
-Accordingly the integral rational number
+Accordingly the rational integer
 \[
 C_1\,F(z_1)+C_2\,F(z_2)+\cdots+C_m\,F(z_m)
 \]
@@ -8,8 +8,7 @@ is congruent modulo $p$ to
 \[
 c^{p-1}\left[C_1\,\varphi'(x_1)^p+C_2\,\varphi'(x_2)^p+\cdots+C_m\,\varphi'(x_m)^p\right].
 \]
-Now since $C_1, C_2, \ldots, C_p$ are integral rational numbers,
-we have $C_1^p\equiv C_1, C_2^p\equiv C_2, \ldots \pmod{p}$, and by applying the multinomial theorem it follows that:
+Now since $C_1, C_2, \ldots, C_m$ are rational integers, we have $C_1^p\equiv C_1, C_2^p\equiv C_2, \ldots \pmod{p}$, and by the multinomial theorem we get
 \[
 \begin{aligned}
 C_1\,\varphi'(x_1)^p+C_2\,\varphi'(x_2)^p+\cdots+C_m\,\varphi'(x_m)^p &\equiv \\
@@ -17,22 +16,22 @@ C_1\,\varphi'(x_1)^p+C_2\,\varphi'(x_2)^p+\cdots+C_m\,\varphi'(x_m)^p &\equiv \\
 \end{aligned}
 \]
 
-From this we therefore obtain the congruence
+We therefore have the congruence
 \weq{18}{C_1\,F(z_1)+C_2\,F(z_2)+\cdots+C_m\,F(z_m) \equiv c^{p-1}\,k^p \pmod{p}.}
 
-Now the numbers $c, k$ are independent of $p$, and we can therefore assume $p$ so large that it divides neither $c$ nor $k$.
+Now the numbers $c, k$ are independent of $p$, so we can take $p$ large enough that it divides neither $c$ nor $k$.
 
-5. \gesperrt{Then the sum $C_1\,F(z_1)+C_2\,F(z_2)+\cdots+C_m\,F(z_m)$ is an integral rational number different from zero, and therefore in absolute value at least equal to 1.}
+5. \gesperrt{Then the sum $C_1\,F(z_1)+C_2\,F(z_2)+\cdots+C_m\,F(z_m)$ is a nonzero rational integer, and hence is at least 1 in absolute value.}
 
-We now denote by $\varphi_1(x)$ the integral function which arises from $\varphi(x)$ when the negative ones among the coefficients $a, a_1, a_2, \ldots$ are replaced by their positive values. The function
+Now let $\varphi_1(x)$ denote the integral function obtained from $\varphi(x)$ by replacing the negative coefficients among $a, a_1, a_2, \ldots$ by their positive values. The function
 \[
-f_1(z) = \dfrac{\varphi_1(x)^{p-1}\,\varphi_1'(x)}{\Pi(p-1)},
+f_1(z) = \dfrac{\varphi_1(x)^{p-1}\,\varphi_1'(x)}{\Pi(p-1)}
 \]
-which arises according to (17), then has only positive coefficients, and these coefficients are in absolute value \gesperrt{certainly not smaller than the corresponding coefficients of} $f(z)$; for the coefficients of $f_1(z)$ arise by addition from the same numbers which, in the formation of the coefficients of $f(z)$, are partly added and partly subtracted.
+that we get from (17) then has only positive coefficients, and in absolute value these coefficients are \gesperrt{certainly no smaller than the corresponding coefficients of} $f(z)$, because the coefficients of $f_1(z)$ are formed by adding the very numbers of which some are added and others subtracted to form the coefficients of $f(z)$.
 
-From this, however, there follows by the formula \S\,205, (10), if we denote by $\xi$ the absolute value of $x$, for the absolute value of $Q(z)$:
+From this, however, formula (10) of \S~205 gives us, with $\xi$ denoting the absolute value of $x$, the following bound on the absolute value of $Q(z)$:
 \[
 |Q(z)| \leqq \dfrac{\varphi_1(\xi)^{p-1}\,\varphi_1'(\xi)}{\Pi(p-1)},
 \]
 
-6. \gesperrt{and therefore $Q(z)$ can, for every finite $z$, be made arbitrarily small by a sufficient increase of $p$}.
+6. \gesperrt{and so $Q(z)$ can be made arbitrarily small for every finite $z$ by increasing $p$ sufficiently}.

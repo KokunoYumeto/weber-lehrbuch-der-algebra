@@ -1,31 +1,24 @@
 % !PRINTED 629
 \weberpage{629}
 %<<CONT
-and if we apply this to every factor of $F_n(t)$, and observe
-that $p^{h+1}$ runs through the same sequence of numbers with
-respect to the modulus $m$ as $p^h$ does, it follows:
+and if we apply this to each factor of $F_n(t)$ and note that $p^{h+1}$ runs through the same sequence of numbers modulo $m$ as $p^h$, it follows that
 \[
-[F_n(t)]^p \equiv F_n(t^p) \pmod{p},
+[F_n(t)]^p \equiv F_n(t^p) \pmod{p}.
 \]
-and this congruence then naturally holds also for the modulus $\mathfrak p$.
+This congruence then holds, of course, modulo $\mathfrak p$ as well.
 
-But this is the criterion for $F_n(t)$ being congruent, with
-respect to the modulus $\mathfrak p$, to a polynomial $P_n(t)$ with integral
-rational numerical coefficients (\S\,150, 4.); thus
+But this is the criterion for $F_n(t)$ to be congruent modulo $\mathfrak p$ to a polynomial $P_n(t)$ with rational integer coefficients (\S~150, 4), so
 \weq{4}{F_n(t) \equiv P_n(t) \pmod{\mathfrak p}.}
 
-If we substitute this in (3), there results in the first place
-a congruence with respect to the modulus $\mathfrak p$, which however,
-since it is a congruence between \gesperrt{rational} functions, must also
-hold for the modulus $p$; thus
+Substituting this in (3), we first get a congruence modulo $\mathfrak p$; but since it is a congruence between \gesperrt{rational} functions, it must also hold modulo $p$. Thus
 \weq{5}{f(t) \equiv P_{\xi_1}(t)\ P_{\xi_2}(t)\ \ldots\ P_{\xi_e}(t) \pmod{p}.}
 
-By the definition (1), (4) we have
+By the definition (1), (4),
 \weq{6}{P_1(r) \equiv 0 \pmod{\mathfrak p},}
 and all the roots of this congruence are
 \weq{7}{r,\ r^p,\ \ldots,\ r^{p^{f-1}}.}
 
-In the same way the congruence
+Likewise the congruence
 \[
 P_n(t) \equiv 0 \pmod{\mathfrak p}
 \]
@@ -33,22 +26,17 @@ has the roots
 \[
 r^n,\ r^{np},\ \ldots,\ r^{np^{f-1}},
 \]
-and these roots, if one lets $n$ run through the system of numbers
-$\xi_1, \xi_2, \ldots, \xi_e$, are all incongruent with respect to the
-modulus $\mathfrak p$.
+and as we let $n$ run through the system of numbers $\xi_1, \xi_2, \ldots, \xi_e$, these roots are all incongruent modulo $\mathfrak p$.
 
-If, in the congruence
+If we make the substitution $(r, r^n)$ in the congruence
 \[
-F_1(t) \equiv P_1(t) \pmod{\mathfrak p}
+F_1(t) \equiv P_1(t) \pmod{\mathfrak p},
 \]
-one makes the substitution $(r, r^n)$, then $F_1(t)$ passes into $F_n(t)$,
-and $\mathfrak p$ into the conjugate ideal $\mathfrak p_n$, while $P_1(t)$, as a rational
-form, remains unchanged. We therefore have
+then $F_1(t)$ becomes $F_n(t)$, $\mathfrak p$ becomes the conjugate ideal $\mathfrak p_n$, and $P_1(t)$, being a rational form, remains unchanged. So we have
 \weq{8}{F_n(t) \equiv P_1(t) \pmod{\mathfrak p_n},}
-and if we set $t=r$ in this, it follows:
-\weq{9}{F_n(r) \equiv P_1(r) \pmod{\mathfrak p_n},}
-$F_n(r)$ is, however, if $n$ is not contained in $\mathfrak A$, relatively
-prime to $p$, and hence not divisible by $\mathfrak p_n$.
+and if we set $t=r$ in this, we get
+\weq{9}{F_n(r) \equiv P_1(r) \pmod{\mathfrak p_n}.}
+But if $n$ is not in $\mathfrak A$, then $F_n(r)$ is relatively prime to $p$ and hence not divisible by $\mathfrak p_n$.
 
-By (9), then, $P_1(r)$ is divisible by $\mathfrak p_1$, but by none of the
+Thus, by (9), $P_1(r)$ is divisible by $\mathfrak p_1$, but by none of the
 %CONT>>

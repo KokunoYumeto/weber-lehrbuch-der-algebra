@@ -7,7 +7,7 @@ A_1^{(2)},&A_2^{(2)}&\ldots&A_n^{(2)}\\
 \cdot&\cdot&\cdot&\cdot\\
 A_1^{(n)},&A_2^{(n)}&\ldots&A_n^{(n)}
 \end{matrix}}
-be the system of subdeterminants. If we form from (2) the determinant which we shall denote by $\Delta$, we may apply the multiplication rule to the product $A\Delta$. By \S\,22, (3) and (7), this gives
+be the system of subdeterminants. If we form the determinant of (2), which we shall denote by $\Delta$, we can apply the multiplication rule to the product $A\Delta$. By \S~22, (3) and (7), this gives
 \[
 A\Delta=\begin{vmatrix}
 A,&0&\ldots&0\\
@@ -16,16 +16,16 @@ A,&0&\ldots&0\\
  0,&0&\ldots&A
 \end{vmatrix}=A^n,
 \]
-and, by division by $A$,
+and dividing by $A$ gives
 \weq{3}{\Delta=A^{n-1}.}
 
-Thus $\Delta$ is the $(n-1)$st power of $A$. In this derivation it has indeed first been assumed that $A$ is different from zero. But since (3) is an identity with respect to the elements $a_i^{(h)}$, that is, since it also holds when these quantities are independent variables, it follows that the formula (3) still holds in this exceptional case; that is, if $A$ vanishes, then $\Delta$ also vanishes.
+Thus $\Delta$ is the $(n-1)^{\text{th}}$ power of $A$. To be sure, in this derivation we assumed at first that $A$ is nonzero. But since (3) is an identity in the elements $a_i^{(h)}$, that is, it holds even when these quantities are independent variables, it follows that formula (3) holds in this exceptional case too, that is, if $A$ vanishes, so does $\Delta$.
 
-This result is a special case of a more general theorem by which any determinant of the matrix (2) may be formed. Consider the $\nu$-rowed subdeterminant
+This result is a special case of a more general theorem that shows how to form any determinant of matrix (2). Consider the $\nu$-row subdeterminant
 \weq{4}{\Delta_\nu=\begin{vmatrix}
 A_1^{(1)},&A_2^{(1)}&\ldots&A_\nu^{(1)}\\
 A_1^{(2)},&A_2^{(2)}&\ldots&A_\nu^{(2)}\\
 \cdot&\cdot&\cdot&\cdot\\
 A_1^{(\nu)},&A_2^{(\nu)}&\ldots&A_\nu^{(\nu)}
 \end{vmatrix},}
-from which all other $\nu$-rowed subdeterminants can be derived by permutation of the upper and lower indices. One may apply the multiplication rule by transforming $\Delta_\nu$, according to the concluding remark of the last section, into an $n$-rowed determinant.
+from which all other $\nu$-row subdeterminants can be derived by permuting the upper and lower indices. We can apply the multiplication rule by turning $\Delta_\nu$ into an $n$-row determinant as in the closing remark of the last section.

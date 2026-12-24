@@ -1,41 +1,30 @@
 % !PRINTED 565
 \weberpage{565}
-If the summation with respect to $t$ is carried out first,
-then $st$ may be put in place of $t$, since $s$ is different from zero,
-and hence $st$ and $t$ run at the same time through a complete system of residues
-with respect to the modulus $n$. Thus
+If we sum over $t$ first, we may put $st$ in place of $t$, since $s$ is nonzero and so $st$ and $t$ run through a complete system of residues modulo $n$ together. This gives
 \weq{2}{(\varepsilon^\lambda, r)(\varepsilon^\mu, r) = \sum\limits^{s} \sum\limits^{t} r^{s(t+1)} \varepsilon^{(\lambda+\mu)\,\ind s} \varepsilon^{\mu\,\ind t}.}
 
-We first dispose of the special case $\mu = -\lambda$, which
-we obtain from (2) when we carry out the summation with respect to $s$
-first:
+We deal first with the special case $\mu = -\lambda$, which we get from (2) by summing over $s$ first:
 \[ (\varepsilon^\lambda, r)(\varepsilon^{-\lambda}, r) = \sum\limits^{t} \varepsilon^{-\lambda\,\ind t} \sum\limits^{s} r^{s(t+1)}. \]
 
-Herein
+Here
 \[
 \begin{aligned}
 \sum\limits^{s} r^{s(t+1)} &= -1, \quad \text{if } t = 1, 2 \ldots n-2\\
 &= n-1, \quad \text{if } t = n-1,
 \end{aligned}
 \]
-hence, since by \S\,136 $\ind(n-1) = \frac{1}{2}(n-1)$ and
-\[ \varepsilon^{\frac{n-1}{2}} = -1 \]
-holds,
+so, since by \S~136 $\ind(n-1) = \frac{1}{2}(n-1)$ and
+\[ \varepsilon^{\frac{n-1}{2}} = -1, \]
+we have
 \[ (\varepsilon^\lambda, r)(\varepsilon^{-\lambda}, r) = -\sum\limits_{1,\,n-1}^{t} \varepsilon^{-\lambda\,\ind t} + (-1)^\lambda n. \]
 
-In the sum taken with respect to $t$, $\ind t$ runs through a complete
-system of residues with respect to the modulus $n-1$, and hence, if $\lambda$ is
-assumed \gesperrt{not divisible} by $n-1$,
+In the sum over $t$, $\ind t$ runs through a complete system of residues modulo $n-1$. If we assume, then, that $\lambda$ is \gesperrt{not divisible} by $n-1$,
 \[ \sum\limits_{1,\,n-1}^{t} \varepsilon^{-\lambda\,\ind t} = 0, \]
-and therefore
-\weq{3}{(\varepsilon^\lambda, r)(\varepsilon^{-\lambda}, r) = (-1)^\lambda n,}
-while, if $\lambda$ is divisible by $n-1$, $(\varepsilon^\lambda, r) = (1, r) = -1$.
+and hence
+\weq{3}{(\varepsilon^\lambda, r)(\varepsilon^{-\lambda}, r) = (-1)^\lambda n;}
+whereas if $\lambda$ is divisible by $n-1$, then $(\varepsilon^\lambda, r) = (1, r) = -1$.
 
-We now, then, treat the sum (2) further under the
-assumption that $\lambda + \mu$ is not divisible by $(n-1)$.
-Then $\sum\limits^{s} \varepsilon^{(\lambda+\mu)\,\ind s} = 0$, and in the sum on the
-right-hand side of (2) the terms corresponding to the value $t = n-1$
-may be omitted. One thus obtains
+We now go on, then, with the sum (2), assuming that $\lambda + \mu$ is not divisible by $(n-1)$. Then $\sum\limits^{s} \varepsilon^{(\lambda+\mu)\,\ind s} = 0$, and in the sum on the right-hand side of (2) we may leave out the terms corresponding to $t = n-1$. This gives
 \weq{4}{
 \begin{aligned}
 (\varepsilon^\lambda, r)(\varepsilon^\mu, r) &= \sum\limits_{1,\,n-2}^{t} \varepsilon^{\mu\,\ind t} \sum\limits_{1,\,n-1}^{s} \varepsilon^{(\lambda+\mu)\,\ind s} r^{s(t+1)}\\
@@ -43,6 +32,5 @@ may be omitted. One thus obtains
 \end{aligned}
 }
 
-Now, for fixed $t$, $s(t+1)$ runs at the same time as $s$
-through a complete system of residues with respect to the modulus $n$, and hence
+Now with $t$ fixed, $s(t+1)$ runs through a complete system of residues modulo $n$ along with $s$, so
 %CONT>>

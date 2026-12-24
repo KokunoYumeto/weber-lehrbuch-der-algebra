@@ -1,28 +1,22 @@
 % !PRINTED 20
 \weberpage{20}
-
-For the investigation of algebraic differentials from this point of view it is
-expedient to introduce \gesperrt{homogeneous variables}. We put $x = x_1{:}x_3$, $y = x_2{:}x_3$,
-$x_3^n F(x,y) = f(x_1,x_2,x_3)$; then $f(x_1,x_2,x_3)$ is a \gesperrt{homogeneous function} of
-order $n$ in the three variables $x_1, x_2, x_3$, and
+To study algebraic differentials from this point of view, it is useful to introduce \gesperrt{homogeneous variables}. We put $x = x_1{:}x_3$, $y = x_2{:}x_3$, $x_3^n F(x,y) = f(x_1,x_2,x_3)$; then $f(x_1,x_2,x_3)$ is a \gesperrt{homogeneous function} of the $n^{\text{th}}$ order in the three variables $x_1, x_2, x_3$, and
 \weq{3}{f(x_1,x_2,x_3) = 0}
-is the equation of a curve of order $n$ in homogeneous coordinates. There results
+is the equation of a curve of the $n^{\text{th}}$ order in homogeneous coordinates. This gives
 \[
 dx = \frac{x_3\,dx_1 - x_1\,dx_3}{x_3^2}
 \]
 and
 \weq{4}{d\Omega = \Phi(x,y)\,dx = \frac{1}{x_3^2}\,\Phi\!\left(\frac{x_1}{x_3},\frac{x_2}{x_3}\right)(x_3\,dx_1 - x_1\,dx_3).}
 
-Now by \gesperrt{Euler}'s theorem on homogeneous functions, if we denote by
-$f_1, f_2, f_3$ the partial derivatives of $f$ with respect to
-$x_1, x_2, x_3$, we have
+Now by \gesperrt{Euler}'s theorem on homogeneous functions, if we denote the partial derivatives of $f$ with respect to $x_1, x_2, x_3$ by $f_1, f_2, f_3$, we have
 \[
 \begin{aligned}
 f_1x_1 + f_2x_2 + f_3x_3 &= 0,\\
-f_1\,dx_1 + f_2\,dx_2 + f_3\,dx_3 &= 0,
+f_1\,dx_1 + f_2\,dx_2 + f_3\,dx_3 &= 0.
 \end{aligned}
 \]
-hence, if $\varrho$ denotes a factor of proportionality,
+Hence, with $\varrho$ denoting a factor of proportionality, we get
 \[
 \begin{aligned}
 f_1 &= \varrho(x_2\,dx_3 - x_3\,dx_2),\\
@@ -30,20 +24,20 @@ f_2 &= \varrho(x_3\,dx_1 - x_1\,dx_3),\\
 f_3 &= \varrho(x_1\,dx_2 - x_2\,dx_1),
 \end{aligned}
 \]
-and if one denotes by $c_1, c_2, c_3$ entirely arbitrary quantities, e.\,g. constants:
+and if $c_1, c_2, c_3$ denote entirely arbitrary quantities, for example constants, we have
 \[
 c_1f_1 + c_2f_2 + c_3f_3 = \varrho\,\sum \pm c_1x_2\,dx_3,
 \]
-where, in the usual way, $\sum \pm c_1x_2\,dx_3$ denotes the determinant
+where $\sum \pm c_1x_2\,dx_3$ denotes, as usual, the determinant
 \[
 \begin{vmatrix} c_1 & c_2 & c_3 \\ x_1 & x_2 & x_3 \\ dx_1 & dx_2 & dx_3 \end{vmatrix}.
 \]
-It follows therefore:
+Thus
 \[
 x_3\,dx_1 - x_1\,dx_3 = \frac{f_2\,\sum \pm c_1x_2\,dx_3}{c_1f_1 + c_2f_2 + c_3f_3},
 \]
-and if one puts
+and if we put
 \[
-\frac{f_2}{x_3^2}\,\Phi\!\left(\frac{x_1}{x_4}, \frac{x_2}{x_3}\right) = \Psi
+\frac{f_2}{x_3^2}\,\Phi\!\left(\frac{x_1}{x_3}, \frac{x_2}{x_3}\right) = \Psi,
 \]
 %CONT>>

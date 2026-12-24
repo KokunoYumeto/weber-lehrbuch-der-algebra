@@ -1,43 +1,27 @@
 % !PRINTED 167
 \weberpage{167}
-
 %<<CONT
-divisor occur, only that here the indecomposable functions
-take over the role of the primes.
+divisor algorithm, except that here the indecomposable functions take the place of the prime numbers.
 
-We add one more theorem of this kind:
+We give one more such theorem:
 
-IV. \gesperrt{If $u$, $v$ are relatively prime and $Uu$, $Uv$ are
-divisible by $w$, then $U$ is divisible by $w$}.
+IV. \gesperrt{If $u$, $v$ are relatively prime and $Uu$, $Uv$ are divisible by $w$, then $U$ is divisible by $w$}.
 
-For if one decomposes the integral rational functions $U, u, v, w$
-into their indecomposable factors, then any factor of
-$w$, since it cannot occur in $u$ and $v$ at the same time, must
-divide $U$. If one removes it from $U$ and $w$, one can conclude
-in the same way for a next factor of $w$, and so on.
+For if we decompose the integral rational functions $U, u, v, w$ into their indecomposable factors, any factor of $w$, since it cannot occur in both $u$ and $v$, must divide $U$. We cancel it from $U$ and $w$ and argue in the same way for the next factor of $w$, and so on.
 
-We now consider integral rational functions of one variable $t$
+We now consider integral rational functions of one variable $t$,
 \[
 f(t) = u_0 t^m + u_1 t^{m-1} + \cdots + u_{m-1} t + u_m,
 \]
 whose coefficients are integral rational functions of $n$ variables $x$, of which $t$ is independent.
 
-If the coefficients $u_0, u_1 \ldots u_m$ have no common
-divisor, then $f(t)$ is called \gesperrt{primitive}; in the other case the
-greatest common divisor of the coefficients $u_0, u_1 \ldots u_m$
-is called \gesperrt{the divisor of the function} $f(t)$ (cf. \S\,2).
+If the coefficients $u_0, u_1 \ldots u_m$ have no common divisor, $f(t)$ is called \gesperrt{primitive}; otherwise the greatest common divisor of the coefficients $u_0, u_1 \ldots u_m$ is called the \gesperrt{divisor of the function} $f(t)$ (cf. \S~2).
 
-We conclude, always under the assumption of the validity
-of I:
+Still assuming that I holds, we conclude:
 
-V. \gesperrt{The product of two primitive functions $f(t)$
-and $\varphi(t)$ is again a primitive function, and
-the divisor of a product of two imprimitive
-functions is equal to the product of the divisors
-of the two factors.}
+V. \gesperrt{The product of two primitive functions $f(t)$ and $\varphi(t)$ is again a primitive function, and the divisor of a product of two imprimitive functions equals the product of the divisors of the two factors.}
 
-The proof is exactly as for the corresponding theorem
-in \S\,2.
+The proof is just the same as for the corresponding theorem in \S~2.
 
 Let
 \weq{1}{
@@ -50,11 +34,10 @@ be two primitive functions and
 \weq{2}{
 F(t) = U_0 t^{m+\mu} + U_1 t^{m+\mu-1} + \cdots + U_{m+\mu}
 }
-their product. Then, if $r$ and $s$ denote any two numbers from
-the series $0, 1 \ldots m$, and $0, 1, 2 \ldots \mu$ (\S\,2), we have
+their product. Then if $r$ denotes any digit from the sequence $0, 1 \ldots m$, and $s$ any digit from $0, 1, 2 \ldots \mu$ (\S~2), we have
 \weq{3}{
 \begin{aligned}
 U_{r+s} &= u_r v_s + u_{r-1} v_{s+1} + \cdots \\
-&\qquad + u_{r+1} v_{s-1} + \cdots
+&\qquad + u_{r+1} v_{s-1} + \cdots.
 \end{aligned}
 }

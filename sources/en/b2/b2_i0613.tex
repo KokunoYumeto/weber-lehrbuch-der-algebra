@@ -1,36 +1,36 @@
 % !PRINTED 592
 \weberpage{592}
 %<<CONT
-thus, when $t$ is a variable, assume the function $F$ in the form:
+thus, if $t$ is a variable, take the function $F$ in the form
 \[
 F(t) = t^\nu + \alpha_1 t^{\nu-1} + \alpha_2 t^{\nu-2} + \cdots + \alpha_\nu,
 \]
-whose coefficients $\alpha_1, \alpha_2, \ldots, \alpha_\nu$ are integers in $R$. By division we can then, for every other integral function $F_1(t)$, determine the quotient $Q(t)$ and the remainder $\varphi(t)$ in such a way that
+whose coefficients $\alpha_1, \alpha_2, \ldots, \alpha_\nu$ are integers in $R$. We can then use division to determine, for any other integral function $F_1(t)$, the quotient $Q(t)$ and the remainder $\varphi(t)$ so that
 \weq{5}{F_1(t) = Q(t) F(t) + \varphi(t),}
-wherein
+where
 \weq{6}{\varphi(t) = \varrho_0 + \varrho_1 t + \cdots + \varrho_{\nu-1} t^{\nu-1}}
-is a function of degree $(\nu-1)$ uniquely determined by $F_1(t)$, with integral coefficients $\varrho$.
+is a function of the $(\nu-1)^{\text{th}}$ degree with integral coefficients $\varrho$, uniquely determined by $F_1(t)$.
 
-If we set for $\Theta$ the primitive root $\gamma$, and for $F_1(t)$ a power of $t$, it results from (4), (5) and (6) that every number $\omega$ not divisible by $\mathfrak{p}$ satisfies a congruence
-\weq{7}{\omega \equiv \varrho_0 + \varrho_1 \gamma + \cdots + \varrho_{\nu-1} \gamma^{\nu-1} \pmod{\mathfrak{p}}}
-and since the $\varrho$ may also be $= 0$, this still holds for an $\omega$ divisible by $\mathfrak{p}$.
+If we take the primitive root $\gamma$ for $\Theta$ and a power of $t$ for $F_1(t)$, it follows from (4), (5), and (6) that every number $\omega$ not divisible by $\mathfrak{p}$ satisfies a congruence
+\weq{7}{\omega \equiv \varrho_0 + \varrho_1 \gamma + \cdots + \varrho_{\nu-1} \gamma^{\nu-1} \pmod{\mathfrak{p}}.}
+And since the $\varrho$ can also be $= 0$, this holds for an $\omega$ divisible by $\mathfrak{p}$ as well.
 
-The coefficients $\varrho$ in the expression (7) are completely determined by $\omega$ itself with respect to the modulus $\mathfrak{P}$, since by our assumption $\gamma$ is to satisfy no congruence in $R$ of degree lower than $\nu$ whose coefficients are not all divisible by $\mathfrak{P}$. Consequently, since each of the coefficients in (7) can have only $P$ incongruent values, there are $P^\nu$ and no more incongruent numbers $\omega$, and from this it follows that we must have $\nu = f$.
+The coefficients $\varrho$ in expression (7) are completely determined modulo $\mathfrak{P}$ by $\omega$ itself, since by our assumption $\gamma$ satisfies no congruence in $R$ of degree lower than the $\nu^{\text{th}}$ whose coefficients are not all divisible by $\mathfrak{P}$. Consequently, since each coefficient in (7) can take only $P$ incongruent values, there are $P^\nu$ incongruent numbers $\omega$ and no more, and it follows that $\nu = f$.
 
-But now from a congruence $F(\gamma) \equiv 0 \pmod{\mathfrak{p}}$ there follows, by repeated raising to powers, with regard to (1):
+Now by repeatedly raising a congruence $F(\gamma) \equiv 0 \pmod{\mathfrak{p}}$ to powers, taking (1) into account, we get
 \[
 F(\gamma^P) \equiv 0, \ F(\gamma^{P^2}) \equiv 0, \ldots \pmod{\mathfrak{p}},
 \]
-and we have thus proved the theorem (\S\,150, 2.):
+and so we have proved the theorem (\S~150, 2):
 
-\gesperrt{A primitive root $\gamma$ of $\mathfrak{p}$ satisfies, with respect to the modulus $\mathfrak{p}$, a congruence in $R$ of degree $f$, of which}
+\gesperrt{A primitive root $\gamma$ of $\mathfrak{p}$ satisfies a congruence modulo $\mathfrak{p}$ in $R$ of the $f^{\text{th}}$ degree, and}
 \[
-\gamma, \gamma^P, \gamma^{P^2}, \ldots, \gamma^{P^f-1}
+\gamma, \gamma^P, \gamma^{P^2}, \ldots, \gamma^{P^{f-1}}
 \]
-\gesperrt{are all the roots.}
+\gesperrt{are all its roots.}
 
-This theorem can also be given the expression:
+We can also state this theorem as follows:
 
 \gesperrt{The product}
-\weq{8}{(t-\gamma)(t-\gamma^P) \ldots (t-\gamma^{P^f-1})}
-\gesperrt{is congruent, with respect to the modulus $\mathfrak{p}$, to an integral function $F(t)$ in $R$.}
+\weq{8}{(t-\gamma)(t-\gamma^P) \ldots (t-\gamma^{P^{f-1}})}
+\gesperrt{is congruent modulo $\mathfrak{p}$ to an integral function $F(t)$ in $R$.}

@@ -1,19 +1,16 @@
 % !PRINTED 76
 \weberpage{76}
-
-If one orders the columns in the reverse sequence, then, according as $n$ is even or odd,
+If we put the columns in reverse order, then, according as $n$ is even or odd,
 \[
 \frac{n}{2}\quad\text{or}\quad \frac{n-1}{2}
 \]
-interchanges are necessary, so that the determinant thus ordered differs from $\Delta$ by the factor
+interchanges are needed, so the determinant in this order differs from $\Delta$ by the factor
 \[
  (-1)^{\frac{n(n-1)}{2}}.
 \]
-It comes to the same thing if one gives the opposite sign to the
-$\frac{n(n-1)}{2}$
-factors of the product (11).
+It comes to the same thing if we give the $\frac{n(n-1)}{2}$ factors of the product (11) the opposite sign.
 
-Thus, along with (11), the equality also holds:
+Thus, alongside (11), we also have the equation
 \weq{12}{\begin{vmatrix}
 a_1^{n-1},&a_1^{n-2}&\ldots&a_1,&1\\
 a_2^{n-1},&a_2^{n-2}&\ldots&a_2,&1\\
@@ -28,14 +25,14 @@ a_n^{n-1},&a_n^{n-2}&\ldots&a_n,&1
  (a_{n-1}-a_n)&.
 \end{aligned}}
 
-We still mention here a notation for the subdeterminants which is borrowed from differential calculus and is often used with advantage, especially when derivatives are to be formed.
+We should also mention here a notation for the subdeterminants, taken from differential calculus, that is often useful, especially when we need to find derivatives.
 
-If the quantities $a_i^{(k)}$ are regarded as independent variables, then the determinant $A$ is only of the first degree with respect to each of them. The derivative or differential quotient taken with respect to $a_i^{(k)}$ is therefore equal to the coefficient of $a_i^{(k)}$, hence
+If the quantities $a_i^{(k)}$ are treated as independent variables, the determinant $A$ is only of the first degree in each of them. The derivative, or differential quotient, taken with respect to $a_i^{(k)}$ is therefore the coefficient of $a_i^{(k)}$, so that
 \[
 \frac{\partial A}{\partial a_i^{(k)}}=A_i^{(k)}.
 \]
 
-If therefore, for example, the $a_i^{(k)}$ are functions of a variable $t$, then $A$ is also a function of $t$, and by the first rules of differential calculus one obtains the derivative of $A$ with respect to $t$ in the form
+If, for example, the $a_i^{(k)}$ are functions of a variable $t$, then $A$ too is a function of $t$, and by the first rules of differential calculus we get the derivative of $A$ with respect to $t$ in the form
 \[
 A'(t)=\sum A_i^{(k)}\,\frac{\partial a_i^{(k)}}{\partial t},
 \]

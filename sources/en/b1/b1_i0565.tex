@@ -1,21 +1,21 @@
 % !PRINTED 540
 \weberpage{540}
 %<<CONT
-group of the equation, then $C_e$ is this group. But $C_e$ is intransitive when $e < m$, and the equation is reducible.
+group of the equation, then $C_e$ is this group. But $C_e$, if $e > 1$, is intransitive, and the equation is reducible.
 
-The reduction carried out above can also be applied to the cyclic equations whose degree is not a prime.
+The reduction just carried out can also be applied to cyclic equations whose degree is not prime.
 
-For if $m = ef$ is any decomposition of $m$ into two factors, the permutation $\pi^e$ splits into $e$ cycles $\gamma$ of $f$ terms each:
+For if $m = ef$ is any decomposition of $m$ into two factors, the permutation $\pi^e$ decomposes into $e$ cycles $\gamma$ of $f$ elements each:
 \weq{10}{
 \begin{aligned}
 \gamma &= (\alpha, \alpha_e, \alpha_{2e} \ldots \alpha_{(f-1)e}), \\
 \gamma_1 &= (\alpha_1, \alpha_{e+1}, \alpha_{2e+1} \ldots \alpha_{(f-1)e+1}), \\
 &\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots \\
-\gamma_{c-1} &= (\alpha_{e-1}, \alpha_{2e-1}, \alpha_{3e-1} \ldots \alpha_{m-1}).
+\gamma_{e-1} &= (\alpha_{e-1}, \alpha_{2e-1}, \alpha_{3e-1} \ldots \alpha_{m-1}).
 \end{aligned}
 }
 
-Now we determine a function $\psi$ belonging to the first of these cycles, and set
+Now we determine a function $\psi$ belonging to the first of these cycles and put
 \weq{11}{
 \begin{aligned}
 \eta &= \psi(\alpha, \alpha_e, \alpha_{2e} \ldots \alpha_{(f-1)e}), \\
@@ -25,19 +25,19 @@ Now we determine a function $\psi$ belonging to the first of these cycles, and s
 \end{aligned}
 }
 
-These quantities are all different from one another, but under a cyclic permutation of their arguments they remain unchanged. By application of the permutation $\pi$ the quantities
+These quantities are all distinct, but they remain unchanged under a cyclic permutation of their arguments. Applying the permutation $\pi$ takes the quantities
 \[
 \eta, \eta_1, \eta_2 \ldots \eta_{e-1}
 \]
-pass cyclically into one another, and by the hypothesis their cyclic functions, and consequently also their symmetric functions, are therefore rational. They are thus the roots of a cyclic equation of degree $e$, while $F(x)$ splits into $e$ factors of degree $f$
+into one another cyclically, and so by assumption their cyclic functions, and hence their symmetric functions too, are rational. Thus they are the roots of a cyclic equation of the $e^{\text{th}}$ degree, while $F(x)$ decomposes into $e$ factors of the $f^{\text{th}}$ degree,
 \[
-F(x) = F(x, \eta)\, F(x, \eta_1) \ldots F(x, \eta_{e-1})
+F(x) = F(x, \eta)\, F(x, \eta_1) \ldots F(x, \eta_{e-1}),
 \]
-each of which yields a cyclic equation of degree $f$ for the roots of one of the cycles $\gamma$.
+each of which gives a cyclic equation of the $f^{\text{th}}$ degree for the roots of one of the cycles $\gamma$.
 
-For if we set, say,
+For if we put, say,
 \[
 F_1 = (x - \alpha)(x - \alpha_e) \ldots (x - \alpha_{(f-1)e}),
 \]
-then this function admits the permutations of the period of $\gamma$. Hence it also admits the permutations of the group which, after adjunction of $\eta$, becomes the \gesperrt{Galois} group of our equation, and which indeed can consist only of powers of $\gamma, \gamma_1 \ldots \gamma_{e-1}$. Hence, by the theorem of \gesperrt{Lagrange} [\S\,155, (2)], $F_1$ is rationally expressible in terms of $\eta$, so $F_1 = F(x, \eta)$. The equation
+this function admits the permutations of the period of $\gamma$. So it also admits the permutations of the group that becomes the \gesperrt{Galois} group of our equation after we adjoin $\eta$, since its permutations can be made up only of powers of $\gamma, \gamma_1 \ldots \gamma_{e-1}$. By \gesperrt{Lagrange}'s theorem [\S~155, 2], therefore, $F_1$ can be expressed rationally in terms of $\eta$, so $F_1 = F(x, \eta)$. But the equation
 %CONT>>

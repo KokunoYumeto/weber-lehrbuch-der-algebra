@@ -5,32 +5,28 @@ Then
 \weq{8}{\begin{aligned}
 \frac{2\pi}{\beta}\log f(\omega_1) f(\omega_2) &= -S_{00} + S_{10} + S_{01} - S_{11}, \\
 \frac{2\pi}{\beta}\log f_1(\omega_1)\,f_1(\omega_2) &= -S_{00} + S_{10} - S_{01} + S_{11}, \\
-\frac{2\pi}{\beta}\log f_2(\omega_1)\,f_2(\omega_2) &= -S_{00} - S_{10} + S_{01} + S_{11},
+\frac{2\pi}{\beta}\log f_2(\omega_1)\,f_2(\omega_2) &= -S_{00} - S_{10} + S_{01} + S_{11}.
 \end{aligned}}
-from which by addition:
+Adding gives
 \[
 \frac{2\pi}{\beta}\log 2 = -3\,S_{00} + S_{10} + S_{01} + S_{11},
 \]
-and if one eliminates $S_{00}$ by means of this:
+and if we use this to eliminate $S_{00}$, we get
 \weq{9}{\begin{aligned}
 \frac{2\pi}{\beta}\log f(\omega_1)\,f(\omega_2) &= \frac{2\pi}{3\,\beta}\log 2 + \tfrac{2}{3}S_{10} + \tfrac{2}{3}S_{01} - \tfrac{4}{3}S_{11}, \\
 \frac{2\pi}{\beta}\log f_1(\omega_1)\,f_1(\omega_2) &= \frac{2\pi}{3\,\beta}\log 2 + \tfrac{2}{3}S_{10} - \tfrac{4}{3}S_{01} + \tfrac{2}{3}S_{11}, \\
 \frac{2\pi}{\beta}\log f_2(\omega_1)\,f_2(\omega_2) &= \frac{2\pi}{3\,\beta}\log 2 - \tfrac{4}{3}S_{10} + \tfrac{2}{3}S_{01} + \tfrac{2}{3}S_{11}.
 \end{aligned}}
 
-These sums, however, are to be understood in such a way that in all of them at once
+These sums, however, are to be understood with the restriction
 \[
 (x-\alpha y)^2 + \beta^2 y^2 < n
 \]
-shall hold, and that $n$ then grows to infinity. Each individual sum $S$ thereby becomes
-infinite, but their combinations, as they occur in these formulae, receive
-finite limiting values.
+in all of them at once, and with $n$ then tending to infinity. Each sum $S$ on its own becomes infinite, but the combinations in these formulas have finite limits.
 
-We wish further to denote by $S'_{01}$, $S'_{10}$, $S'_{11}$ the sums which have the same
-expression as $S_{01}$, $S_{10}$, $S_{11}$ according to (6), only with the difference \gesperrt{that $x$
-and $y$ are to have no common divisor.}
+We also write $S'_{01}$, $S'_{10}$, $S'_{11}$ for the sums given by the same expressions as $S_{01}$, $S_{10}$, $S_{11}$ in (7), with the sole difference \gesperrt{that $x$ and $y$ must have no common divisor.}
 
-If we set
+If we put
 \[
 \begin{gathered}
 S_{10} + S_{01} - 2\,S_{11} = T_n,\\
@@ -38,13 +34,11 @@ S_{10} + S_{01} - 2\,S_{11} = T_n,\\
 \Lim\limits_{n=\infty} T_n = T
 \end{gathered}
 \]
-and denote by $T_n^{(p)}$ the sum which arises from $T_n$ when all terms
-are removed in which $x$ and $y$ are both divisible by the odd prime $p$, then
-there results:
+and denote by $T_n^{(p)}$ the sum formed from $T_n$ by removing all terms in which $x$ and $y$ are both divisible by the odd prime $p$, then
 \[
 T_n^{(p)} = T_n - \frac{1}{p^2}\,T_{np^{-2}}
 \]
-and by passage to the limit $n=\infty$:
+and, on passing to the limit $n=\infty$,
 \[
 T^{(p)} = T\left(1 - \frac{1}{p^2}\right).
 \]

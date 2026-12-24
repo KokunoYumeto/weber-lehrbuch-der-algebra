@@ -1,49 +1,47 @@
 % !PRINTED 349
 \weberpage{349}
-
-Now let $\varphi = (a, b, c)$, $\varphi' = (a', b', c')$ be, conversely, two
-equivalent forms \gesperrt{with positive first coefficients} $a, a'$, and
+Conversely, let $\varphi = (a, b, c)$, $\varphi' = (a', b', c')$ be two equivalent forms \gesperrt{with positive first coefficients} $a, a'$, and let
 \weq{6}{\omega = -\frac{b+\sqrt{\Delta}}{2a}, \quad \omega' = -\frac{b'+\sqrt{\Delta}}{2a'}\,.}
-Then there is a linear substitution $\begin{pmatrix} \alpha, & \beta \\ \gamma, & \delta \end{pmatrix}$ with determinant $+1$ by which $(a, b, c)$ passes into $(a', b', c')$.
+Then there is a linear substitution $\begin{pmatrix} \alpha, & \beta \\ \gamma, & \delta \end{pmatrix}$ with determinant $+1$ that takes $(a, b, c)$ into $(a', b', c')$.
 
-We then have
+Then
 \weq{7}{
 \begin{aligned}
 a' &= a\alpha^2 + b\alpha\gamma + c\gamma^2,\\
-b' &= 2a\alpha\beta + b(\alpha\delta + \beta\gamma) + c\gamma\delta,\\
+b' &= 2a\alpha\beta + b(\alpha\delta + \beta\gamma) + 2c\gamma\delta,\\
 c' &= a\beta^2 + b\beta\delta + c\delta^2,
 \end{aligned}
 }
 \weq{8}{
 \omega = \frac{\alpha\omega' + \beta}{\gamma\omega' + \delta}, \quad \omega' = \frac{\delta\omega - \beta}{-\gamma\omega + \alpha}\,,
 }
-and a short calculation shows that $\omega$ and $\omega'$ are corresponding roots, i.\,e. roots with the same sign of $\sqrt{\Delta}$.
+and a short calculation shows that $\omega$ and $\omega'$ are corresponding roots, that is, roots with the same sign of $\sqrt{\Delta}$.
 
-Accordingly, for the ideals $\mathfrak{a}, \mathfrak{a}'$ belonging to $\varphi$ and $\varphi'$ we obtain two basis forms:
+Thus for the ideals $\mathfrak{a}, \mathfrak{a}'$ belonging to $\varphi$ and $\varphi'$ we get two basis forms:
 \[
 \begin{aligned}
 \lambda &= a(x - \omega y),\\
 \lambda' &= a'(x' - \omega'y'),
 \end{aligned}
 \]
-and by (8) we have
+and by (8)
 \[
 \lambda = \frac{a[(\delta x - \beta y) + (\gamma x - \alpha y)\omega']}{\gamma\omega' + \delta}\,.
 \]
 
-If we therefore set
+So if we put
 \[
 x' = \delta x - \beta y, \quad y' = -\gamma x + \alpha y,
 \]
 it follows that
 \[
-\lambda = \frac{a}{a'(\gamma\omega' + \delta)}\,\lambda',
+\lambda = \frac{a}{a'(\gamma\omega' + \delta)}\,\lambda'.
 \]
-and since $a : a'(\gamma\omega' + \delta)$ is a number in $\Omega$, it follows that $\mathfrak{a}$ and $\mathfrak{a}'$ are equivalent.
+Since $a : a'(\gamma\omega' + \delta)$ is a number in $\Omega$, it follows that $\mathfrak{a}$ and $\mathfrak{a}'$ are equivalent.
 
-We thus have once more, in agreement with the general theorem \S\,88, 4. and at the same time in closer determination:
+We thus have, again in agreement with the general theorem of \S~88, 4, and at the same time more explicitly:
 
-6. \gesperrt{If $(a, b, c)$ $(a', b', c')$ are two equivalent forms with positive first coefficients, and if $\omega, \omega'$ are corresponding roots of these forms, then the ideals $(a, a\omega)$ and $(a', a'\omega')$ are equivalent.}
+6. \gesperrt{If $(a, b, c)$ and $(a', b', c')$ are two equivalent forms with positive first coefficients, and $\omega, \omega'$ are corresponding roots of these forms, then the ideals $(a, a\omega)$ and $(a', a'\omega')$ are equivalent.}
 
-For a negative discriminant the first coefficients of equivalent forms always have the same sign, and one considers only those forms in which this sign is positive.
+With negative discriminant the first coefficients of equivalent forms always have the same sign, and we consider only the forms in which this sign is positive.
 %CONT>>

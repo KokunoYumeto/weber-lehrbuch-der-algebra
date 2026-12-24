@@ -1,49 +1,30 @@
 % !PRINTED 10
 \weberpage{10}
-
 %<<CONT
-that $\alpha$ be the smallest positive exponent for which $a^\alpha = 1$.
-We have, always and only then,
+that $\alpha$ is the least positive exponent for which $a^\alpha = 1$. We have
 \[
-a^\mu = a^{\mu'},
+a^\mu = a^{\mu'}
 \]
-when $\mu \equiv \mu' \pmod{\alpha}$, and here the exponents may
-also be negative, if $a^{-r}$ denotes the $r$th power of the element
-$a^{-1}$, or the element opposite to $a^r$.
+if and only if $\mu \equiv \mu' \pmod{\alpha}$, and the exponents here may also be negative, with $a^{-r}$ denoting the $r^{\text{th}}$ power of the element $a^{-1}$ or the element inverse to $a^r$.
 
 The sequence
 \[
 A = 1,\ a,\ a^2 \ldots a^{\alpha-1}
 \]
-then contains $\alpha$ elements of $P$ different from one another, among
-which all powers of $a$ are represented. But the elements $A$ evidently
-form a group of degree $\alpha$, because the exponents simply add under
-composition. This group is a divisor of $P$, and hence $\alpha$ is
-\gesperrt{a divisor of $n$}. Hence for every element $a^n = 1$.
+then contains $\alpha$ distinct elements of $P$, and all powers of $a$ are represented. The elements $A$ obviously form a group of order $\alpha$, since the exponents simply add under composition. This group is a divisor of $P$, and so $\alpha$ is \gesperrt{a divisor of $n$}. Thus for every element we have $a^n = 1$.
 
-\gesperrt{The group $A$ is called the period of the element $a$, and $\alpha$ is
-also called the degree of the element $a$.}
+\gesperrt{The group $A$ is called the period of the element $a$, and $\alpha$ is also called the order of the element $a$.}
 
 \weberpar{3}{Normal divisors of a group.}
 
-If $P$ is, as above, a group and $Q$ a divisor of $P$, and further $b$ an
-element of $P$ not contained in $Q$, then the coset $Qb$ is not
-a group. On the other hand the system $b^{-1}Qb$, or written out at
-length
+Suppose, as above, that $P$ is a group and $Q$ a divisor of $P$, and that $b$ is an element of $P$ not in $Q$. Then the coset $Qb$ is not a group. On the other hand, the system $b^{-1}Qb$, or, written out,
 \[
-1,\ b^{-1}a_1 b,\ b^{-1}a_2 b \ldots b^{-1}a_{\nu-1} b
+1,\ b^{-1}a_1 b,\ b^{-1}a_2 b \ldots b^{-1}a_{\nu-1} b,
 \]
 certainly forms a group, because
 \[
-b^{-1}a_1 b\ .\ b^{-1}a_2 b = b^{-1}a_1 a_2 b
+b^{-1}a_1 b\ .\ b^{-1}a_2 b = b^{-1}a_1 a_2 b,
 \]
-and this group is isomorphic with $Q$. The group $b^{-1}Qb$ is called
-\gesperrt{the group transformed by $b$}. If $b$ itself belongs to $Q$, then
-$b^{-1}Qb$ is identical with $Q$. If one takes for $b$ the various
-elements of $P$, one obtains a whole family of such groups, which we call
-the \gesperrt{divisors of $P$ conjugate to $Q$}, or also briefly \gesperrt{conjugate groups}.
+and this group is isomorphic to $Q$. The group $b^{-1}Qb$ is called \gesperrt{the group transformed by $b$}. If $b$ itself belongs to $Q$, then $b^{-1}Qb$ is identical with $Q$. Taking the various elements of $P$ for $b$, we get a whole family of such groups, which we call the \gesperrt{divisors of $P$ conjugate to $Q$}, or simply \gesperrt{conjugate groups}.
 
-It may happen that all the conjugate divisors are identical with one
-another. We have already seen in the case of the permutation groups that
-this case is of particular importance, and we therefore now introduce in
-general the following definition:
+It may happen that all the conjugate divisors are identical. We have already seen with permutation groups that this case is especially important, and so we now introduce the following general definition:

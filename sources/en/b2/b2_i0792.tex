@@ -1,61 +1,45 @@
 % !PRINTED 771
 \weberpage{771}
-
-In order to prove the irreducibility for an arbitrarily composite $n$,
-we apply complete induction. We set
+To prove irreducibility for any composite $n$, we use complete induction. We put
 \[
 n = p^k n',
 \]
-and understand by $p$ a prime which divides $n$, but not $n'$, and
-assume the \gesperrt{irreducibility of} $f_{n'}(x)$ \gesperrt{to be already proved}. If
-then $f_n(x)$ is decomposable into two rational factors
-$\varphi(x)$, $\psi(x)$, neither of which is constant:
+take $p$ to be a prime number that divides $n$ but not $n'$, and \gesperrt{assume that the irreducibility of} $f_{n'}(x)$ \gesperrt{has already been proved}. Now if $f_n(x)$ can be decomposed into two rational factors $\varphi(x)$, $\psi(x)$, neither of which is constant,
 \weq{7}{f_n(x) = \varphi(x)\, \psi(x),}
-then from $\varphi(x)$ we derive the function $\Phi(x)$, whose roots
-are the $p^{k}$th powers of the roots of $\varphi(x)$, and which satisfies the condition
+we derive from $\varphi(x)$ the function $\Phi(x)$ whose roots are the $p^{k\,\text{th}}$ powers of the roots of $\varphi(x)$ and which satisfies the condition
 \[
-\varphi(x) \equiv \Phi(x) \pmod{p}
+\varphi(x) \equiv \Phi(x) \pmod{p},
 \]
-or also, if we denote by $\chi(x)$ a second function of $x$ with
-integral coefficients:
+or equivalently, if $\chi(x)$ denotes a second function with integer coefficients,
 \[
 \varphi(x) = \Phi(x) + p\, \chi(x).
 \]
 
-But the roots of $\Phi(x)$ are primitive roots of unity of degree
-$n'$, and therefore there must be among them at least one,
-$\alpha'$, for which $\Phi(\alpha')$ vanishes, so that
+But the roots of $\Phi(x)$ are primitive roots of unity of order $n'$, so there must be at least one among them, $\alpha'$, for which $\Phi(\alpha')$ vanishes, and thus
 \[
 \varphi(\alpha') = p\, \chi(\alpha')
 \]
-holds. On account of the presupposed irreducibility of $f_{n'}(x)$
-this equation must, however, hold for \gesperrt{all} roots of unity $\alpha'$, and
-for the same reason we have, if $\vartheta(x)$ is a function with
-integral coefficients, for all $\alpha'$:
+holds. But because we have assumed the irreducibility of $f_{n'}(x)$, this equation must hold for \gesperrt{all} roots of unity $\alpha'$, and for the same reason, with $\vartheta(x)$ a function with integer coefficients, we have for all $\alpha'$:
 \[
 \psi(\alpha') = p\, \vartheta(\alpha').
 \]
 
-Accordingly there follows from (7):
+From (7) it then follows that
 \[
 f_n(\alpha') = p^2\, \chi(\alpha')\, \vartheta(\alpha'),
 \]
-and by (4):
+and from (4) that
 \[
 1 = p\, \chi(\alpha')\, \vartheta(\alpha')\, g(\alpha').
 \]
 
-But the product $\chi(x)\, \vartheta(x)\, g(x)$ is an integral
-function of $x$ with integral coefficients, whose remainder on division by $f_{n'}(x)$ likewise has integral coefficients and may be
-denoted by $\Theta(x)$. This remainder is of lower degree than $f_{n'}(x)$, and the
-function
+But the product $\chi(x)\, \vartheta(x)\, g(x)$ is an integral function of $x$ with integer coefficients, and on division by $f_{n'}(x)$ its remainder likewise has integer coefficients and may be denoted by $\Theta(x)$. This remainder is of lower degree than $f_{n'}(x)$, and the function
 \[
 p\, \Theta(x) - 1
 \]
-vanishes for \gesperrt{all roots} of $f_{n'}(x)$. Consequently the
-equation
+vanishes for \gesperrt{all the roots} of $f_{n'}(x)$. So the equation
 \[
 p\, \Theta(x) = 1
 \]
-must be identical, which however is obviously impossible, since $\Theta(x)$ for an
+must be an identity, which is plainly impossible since for an
 %CONT>>

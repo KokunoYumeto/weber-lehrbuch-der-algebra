@@ -1,15 +1,14 @@
 % !PRINTED 494
 \weberpage{494}
-
 For if
-\weq{1}{\pi = \begin{pmatrix} 0, & 1, & 2 \dots m-1 \\ a_0, & a_1 & a_2 \dots a_{m-1} \end{pmatrix},}
-one begins with an arbitrary digit, say with 0, and continues the sequence
+\weq{1}{\pi = \begin{pmatrix} 0, & 1, & 2 \dots m-1 \\ a_0, & a_1, & a_2 \dots a_{m-1} \end{pmatrix},}
+start with any digit, say 0, and continue the sequence
 \weq{2}{0, \quad a_0 = b, \quad a_b = c \dots}
-until one strikes upon some digit for the second time. The first digit to recur must be 0, since for every digit the one preceding it in the sequence (2) is uniquely determined by (1). The digits
+until a digit is encountered a second time. The first digit to recur must be 0, since the digit preceding any given digit in the sequence (2) is uniquely determined by (1). The digits
 \weq{3}{(0, b, c \dots)}
-then form a first cycle. If not all $m$ digits of (1) are thereby exhausted, one picks out one of the remaining digits and proceeds in the same way, until all $m$ digits of (1) have been accommodated in the cycles. Since in every such cycle, for each digit, the preceding one as well as the following one is completely determined by (1), the cycles themselves are also uniquely determined. In the \gesperrt{designation} of $\pi$ by the cycles, however, not only may the various cycles be arranged arbitrarily, but in each cycle one may also begin with any one of its digits. A digit that is not changed forms by itself a one-term cycle.
+then form a first cycle. If this has not exhausted all $m$ digits of (1), pick one of those that remain and do the same, until all $m$ digits of (1) have been put into cycles. Since in each such cycle the digit before and the digit after any given digit are entirely determined by (1), the cycles themselves are uniquely determined as well. But in the \gesperrt{notation} for $\pi$ in terms of the cycles, we can not only arrange the different cycles in any order but also start each cycle with any of its digits. A digit that is left unchanged forms a one-element cycle of its own.
 
-We choose an entirely arbitrary example, by which the procedure at once becomes clear:
+Let us take an example at random, which makes the procedure clear at once:
 \[
 \pi_1 = \begin{pmatrix} 0, & 1, & 2, & 3, & 4, & 5, & 6, & 7 \\ 2, & 3, & 6, & 7, & 1, & 4, & 5, & 0 \end{pmatrix} = (0, 2, 6, 5, 4, 1, 3, 7)
 \]
@@ -20,6 +19,6 @@ We choose an entirely arbitrary example, by which the procedure at once becomes 
 \pi_3 = \begin{pmatrix} 0, & 1, & 2, & 3, & 4, & 5, & 6, & 7 \\ 7, & 2, & 3, & 6, & 5, & 0, & 1, & 4 \end{pmatrix} = (0, 7, 4, 5)(1, 2, 3, 6).
 \]
 
-The setting of the cycles side by side is equivalent to a composition in the sense used hitherto; only it is to be remarked that permutations which contain no common digit whatever can always be interchanged in the composition.
+Writing the cycles next to one another amounts to composition in the same sense as before, with just this to add: permutations that have no digit in common can always be interchanged in a composition.
 
-One-term cycles, which change nothing, are also often omitted in the designation.
+One-element cycles, which change nothing, are often left out of the notation as well.

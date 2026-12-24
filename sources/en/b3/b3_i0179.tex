@@ -1,41 +1,33 @@
 % !PRINTED 158
 \weberpage{158}
-
 %<<CONT
-forms that can be reduced to one another only with
-difficulty. First we obtain from the definition (1),
-if we now denote the parameter by $a$:
+forms that can be reduced to one another only with difficulty. First, from definition (1), if we now denote the parameter by $a$, we get:
 \weq{6}{\begin{aligned}
 &\Pi(u+v,a)-\Pi(u,a)-\Pi(v,a)\\
-&\qquad = \dfrac{1}{2}\log\dfrac{\Theta(u+v-a)}{\Theta(u+v+a)}\,\dfrac{\Theta(u+a)\,\Theta(v+a)}{\Theta(u-a)\,\Theta(v-a)},
+&\qquad = \dfrac{1}{2}\log\dfrac{\Theta(u+v-a)}{\Theta(u+v+a)}\,\dfrac{\Theta(u+a)\,\Theta(v+a)}{\Theta(u-a)\,\Theta(v-a)}.
 \end{aligned}}
-and it remains only to represent the expression standing under the
-logarithm by means of elliptic functions.
+It remains to express what stands under the logarithm in terms of elliptic functions.
 
-This is first done easily, as at the passage of the Fundamenta already
-mentioned, by means of the formula [\S\,43, (11)]:
+To begin with, this is easily done, as in the passage cited from the Fundamenta, by means of the formula [\S~43, (11)]:
 \[
 \Theta^2(0)\,\Theta(u+v)\,\Theta(u-v) = \Theta^2(u)\,\Theta^2(v)\,[1-\varkappa^2\,\sn^2u\,\sn^2v],
 \]
-if one puts therein for $u,v$ the values $u\pm a$, $v\pm a$, then $\pm a$,
-$u+v\pm a$. One thus obtains:
+if we put $u\pm a$, $v\pm a$, and then $\pm a$, $u+v\pm a$, in place of $u,v$. This gives:
 \[
 \begin{aligned}
 \Theta^2(0)\,\Theta(u+v\pm 2a)\,\Theta(u-v) &= \Theta^2(u\pm a)\,\Theta^2(v\pm a)\,[1-\varkappa^2\,\sn^2(u\pm a)\,\sn^2(v\pm a)],\\
 \Theta^2(0)\,\Theta(u+v\pm 2a)\,\Theta(u+v) &= \Theta^2(a)\,\Theta^2(u+v\pm a)\,[1-\varkappa^2\,\sn^2a\,\sn^2(u+v\pm a)],
 \end{aligned}
 \]
-from which it follows:
+from which we get:
 \weq{7}{\dfrac{\Theta(u+v-a)\,\Theta(u+a)\,\Theta(v+a)}{\Theta(u+v+a)\,\Theta(u-a)\,\Theta(v-a)} = \sqrt{\dfrac{[1-\varkappa^2\,\sn^2(u-a)\,\sn^2(v-a)]\,[1-\varkappa^2\,\sn^2a\,\sn^2(u+v+a)]}{[1-\varkappa^2\,\sn^2(u+a)\,\sn^2(v+a)]\,[1-\varkappa^2\,\sn^2a\,\sn^2(u+v-a)]}}.}
 
-A second expression is obtained from the addition formula
-(13), \S\,22, which can be put in the form:
+A second expression comes from the addition formula (13), \S~22, which can be written as follows:
 \[
-\Theta(0)\,\Theta(u\pm a)\,\Theta(v\pm a)\,\Theta(u+v) = \Theta(u)\,\Theta(v)\,\Theta(a)\,\Theta(u+v\pm a)\,[1\pm\varkappa^2\,\sn a\,\sn u\,\sn v\,\sn(u+v\pm a)],
+\Theta(0)\,\Theta(u\pm a)\,\Theta(v\pm a)\,\Theta(u+v) = \Theta(u)\,\Theta(v)\,\Theta(a)\,\Theta(u+v\pm a)\,[1\pm\varkappa^2\,\sn a\,\sn u\,\sn v\,\sn(u+v\pm a)].
 \]
-from which by division:
+Dividing gives:
 \weq{8}{\dfrac{\Theta(u+v-a)\,\Theta(u+a)\,\Theta(v+a)}{\Theta(u+v+a)\,\Theta(u-a)\,\Theta(v-a)} = \dfrac{1+\varkappa^2\,\sn a\,\sn u\,\sn v\,\sn(u+v+a)}{1-\varkappa^2\,\sn a\,\sn u\,\sn v\,\sn(u+v-a)}.}
 
-\gesperrt{Jacobi} gives yet a third expression for the
-$\Theta$-quotients in (6):
+\gesperrt{Jacobi} gives a third expression for the $\Theta$-quotients in (6):
 \weq{9}{\dfrac{\left\{1-\varkappa^2\,\sn^2\!\left(\dfrac{u-v}{2}\right)\sn^2\!\left(\dfrac{u+v}{2}+a\right)\right\}\left\{1-\varkappa^2\,\sn^2\!\left(\dfrac{u+v}{2}\right)\sn^2\!\left(\dfrac{u+v}{2}-a\right)\right\}}{\left\{1-\varkappa^2\,\sn^2\!\left(\dfrac{u-v}{2}\right)\sn^2\!\left(\dfrac{u+v}{2}-a\right)\right\}\left\{1-\varkappa^2\,\sn^2\!\left(\dfrac{u+v}{2}\right)\sn^2\!\left(\dfrac{u+v}{2}+a\right)\right\}}.}

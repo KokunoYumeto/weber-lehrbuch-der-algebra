@@ -1,25 +1,24 @@
 % !PRINTED 543
 \weberpage{543}
-
 %<<CONT
-sequence of numbers $0, 1 \ldots m-1$, then for the equations (2), (3) we can set
+sequence of numbers $0, 1 \ldots m-1$, we can write for equations (2), (3)
 \[
 m\alpha = \sum\limits^{\lambda}(\varepsilon^\lambda, \alpha), \quad m\alpha_k = \sum\limits^{\lambda}\varepsilon^{-\lambda k}(\varepsilon^\lambda, \alpha).
 \]
 
-We investigate these resolvents $(\varepsilon, \alpha)$ first as functions of the $m$ \gesperrt{independent variables} $\alpha$, and, for the sake of a simpler presentation of the formulae, we shall agree that $\alpha_m = \alpha_0 = \alpha$, and in general that $\alpha_h = \alpha_k$ shall hold whenever $h \equiv k \pmod{m}$. We then obtain the whole system of the variables $\alpha$ when in $\alpha_h$ we let the index run through a complete system of residues to the modulus $m$.
+We first examine these resolvents $(\varepsilon, \alpha)$ as functions of the $m$ \gesperrt{independent variables} $\alpha$. To simplify the formulas, we agree that $\alpha_m = \alpha_0 = \alpha$ and, more generally, that $\alpha_h = \alpha_k$ whenever $h \equiv k \pmod{m}$. We then get the whole system of variables $\alpha$ by letting the index in $\alpha_h$ run through a complete system of residues modulo $m$.
 
-For these resolvents the following theorems now hold.
+The following theorems now hold for these resolvents.
 
-1. \gesperrt{If one applies to the indices of the $\alpha$ the cyclic permutation $\pi = (0, 1, \ldots m-1)$, then $(\varepsilon, \alpha)$ passes into $\varepsilon^{-1}(\varepsilon, \alpha)$, and by the permutation $\pi^k$, $(\varepsilon, \alpha)$ passes into $\varepsilon^{-k}(\varepsilon, \alpha)$.}
+1. \gesperrt{If we apply the cyclic permutation $\pi = (0, 1, \ldots m-1)$ to the indices of the $\alpha$'s, then $(\varepsilon, \alpha)$ goes over into $\varepsilon^{-1}(\varepsilon, \alpha)$, and under the permutation $\pi^k$, $(\varepsilon, \alpha)$ goes over into $\varepsilon^{-k}(\varepsilon, \alpha)$.}
 
-This is shown immediately by the definition (1) of the resolvents.
+This is immediate from definition (1) of the resolvents.
 
-We further understand by $\nu$ an arbitrary positive exponent, and form $(\varepsilon, \alpha)^\nu$ according to the multinomial theorem. In the developed power we set $\varepsilon^m = 1$ and then arrange according to powers of $\varepsilon$. There then results an expression of the form
+Next let $\nu$ be any positive exponent, and use the multinomial theorem to form $(\varepsilon, \alpha)^\nu$. In the expanded power we put $\varepsilon^m = 1$ and then collect terms by powers of $\varepsilon$. This gives an expression of the form
 \weq{5}{\begin{split}(\varepsilon, \alpha)^\nu &= A_0^{(\nu)} + \varepsilon A_1^{(\nu)} + \varepsilon^2 A_2^{(\nu)} + \cdots + \varepsilon^{m-1}A_{m-1}^{(\nu)}\\ &= \sum\limits_{0,\,m-1}^{h} \varepsilon^h A_h^{(\nu)},\end{split}}
-in which the $A_0^{(\nu)}, A_1^{(\nu)} \ldots A_{m-1}^{(\nu)}$ are forms of degree $\nu$ with integral coefficients and the variables $\alpha$, but independent of $\varepsilon$. Here too let $A_h = A_k$ hold whenever $h \equiv k \pmod{m}$. We then prove the theorem:
+where $A_0^{(\nu)}, A_1^{(\nu)} \ldots A_{m-1}^{(\nu)}$ are forms of the $\nu^{\text{th}}$ degree in the variables $\alpha$, with integer coefficients, and independent of $\varepsilon$. Here too, let $A_h = A_k$ whenever $h \equiv k \pmod{m}$. We then prove the theorem:
 
-2. \gesperrt{If one applies to the indices of the $\alpha$ the cyclic permutation $\pi$, then the indices of the coefficients of $(\varepsilon, \alpha)^\nu$ undergo the cyclic permutation $\pi^\nu$, i.\,e. $A_h^{(\nu)}$ passes into $A_{h+\nu}^{(\nu)}$.}
+2. \gesperrt{If we apply the cyclic permutation $\pi$ to the indices of the $\alpha$'s, the indices of the coefficients of $(\varepsilon, \alpha)^\nu$ undergo the cyclic permutation $\pi^\nu$, that is, $A_h^{(\nu)}$ goes over into $A_{h+\nu}^{(\nu)}$}.
 
-To prove this, we remark that the formula (5) remains correct for every arbitrary $m$th root of unity $\varepsilon$, including $1$, and accordingly there follows from (2)
+To show this, note that formula (5) holds for any $m^{\text{th}}$ root of unity $\varepsilon$, including $1$, and so from (2) we have
 \weq{6}{mA_k^{(\nu)} = \sum\limits^{\varepsilon}\varepsilon^{-k}(\varepsilon, \alpha)^\nu.}

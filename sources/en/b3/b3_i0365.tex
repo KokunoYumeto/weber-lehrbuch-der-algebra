@@ -1,41 +1,31 @@
 % !PRINTED 344
 \weberpage{344}
-With the use of the symbol $(\Delta, p)$, which we introduced in \S\,85, we can also give these theorems the form:
+Using the symbol $(\Delta, p)$ that we introduced in \S~85, we can also give these theorems the following form:
 
 3. \gesperrt{If $(\Delta, p) = -1$, then $p$ is indecomposable in $\Omega$.}
 
-\gesperrt{\dito{} $(\Delta, p) = +1$, then $p$ splits into two different conjugate prime ideals.}
+\gesperrt{\dito{} $(\Delta, p) = +1$, then $p$ decomposes into two distinct conjugate prime ideals.}
 
 \gesperrt{\dito{} $(\Delta, p) = 0$, then $p$ is the square of a prime ideal.}
 
 \weberpar{93}{Representation of numbers as ideal norms.}
 
-A prime $p$ is the norm of an ideal only when
-$(\Delta, p) = +1$ or $= 0$, but not when $(\Delta, p) = -1$.
-In the last case it is only $p^2$ that is a norm, namely that of $p$. In
-general a positive rational integer $m$ can be represented \gesperrt{as a norm in more than one way}. We will denote the number of
-these representations for the moment by $\psi(m)$
-and determine it more closely.
+A prime $p$ is the norm of an ideal only if $(\Delta, p) = +1$ or $= 0$, but not if $(\Delta, p) = -1$. In the latter case it is only at $p^2$ that we get a norm, namely the norm of $p$. In general, a positive rational integer $m$ can be \gesperrt{represented as a norm in more than one way}. For the moment we will denote the number of these representations by $\psi(m)$ and work it out.
 
-We first take $m$ to be a prime power $p^k$. If then
-$(\Delta, p) = +1$ and $p = \mathfrak{p}\mathfrak{p}'$, one can represent $p^k$ in the following way:
+First let us take $m$ to be a prime power $p^k$. If then $(\Delta, p) = +1$ and $p = \mathfrak{p}\mathfrak{p}'$, we can represent $p^k$ as follows:
 \weq{1}{p^k = N(\mathfrak{p}^k),\ N(\mathfrak{p}^{k-1}\mathfrak{p}'),\ N(\mathfrak{p}^{k-2}\mathfrak{p}'^2),\ \ldots,\ N(\mathfrak{p}'^k),}
-and therefore
+and so
 \weq{2}{(\Delta, p) = +1:\quad \psi(p^k) = k+1.}
 
-But if $(\Delta, p) = -1$, then, when $k$ is even, $p^k = N(p^{\frac{1}{2}k})$,
-and when $k$ is odd, $p$ is not representable as a norm. Thus
+But if $(\Delta, p) = -1$, then for even $k$ we have $p^k = N(p^{\frac{1}{2}k})$, while for odd $k$, $p^k$ is not representable as a norm. Thus
 \weq{3}{(\Delta, p) = -1:\quad \psi(p^k) = 0 \text{ or } = 1,}
 according as $k$ is odd or even.
 
-If finally $(\Delta, p) = 0$, so that $p$ is contained in $\Delta$, then $p = \mathfrak{p}^2$
-and $p^k = N(\mathfrak{p}^k)$; hence:
+If, finally, $(\Delta, p) = 0$, so that $p$ divides $\Delta$, then $p = \mathfrak{p}^2$ and $p^k = N(\mathfrak{p}^k)$; thus
 \weq{4}{(\Delta, p) = 0:\quad \psi(p^k) = 1.}
 
-These three cases can be combined into a single formula:
-for the number $p^k$ has the following $k+1$ divisors:
+We can combine these three cases in one formula: the number $p^k$ has the following $k+1$ divisors:
 \weq{5}{1,\ p,\ p^2,\ \ldots,\ p^k.}
 
-And therefore the formulae (2), (3), (4) give, when $m = p^k$,
-and $n$ runs through the divisors of $m$,
+And so formulas (2), (3), (4) give, when $m = p^k$ and $n$ runs through the divisors of $m$,
 \weq{6}{\psi(m) = \sum\limits^{n}(\Delta, n).}

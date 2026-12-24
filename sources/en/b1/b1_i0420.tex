@@ -1,42 +1,33 @@
 % !PRINTED 395
 \weberpage{395}
-\weberpar{127}{The Pell equation.}
+\weberpar{127}{Pell's equation.}
 
-If $\omega$ is a reduced number belonging to the discriminant $D$, then
-by the continued fraction development one obtains
+If $\omega$ is a reduced number belonging to discriminant $D$, its continued fraction expansion gives
 \weq{1}{\omega = \dfrac{P_n \omega_n + P_{n-1}}{Q_n \omega_n + Q_{n-1}},}
-and $\omega_n = \omega$ holds always when $n$ is a multiple of the
-number of terms $\nu$ of the period. But then it follows from (1):
+and $\omega_n = \omega$ whenever $n$ is a multiple of the number of terms in the period, $\nu$. But then (1) gives
 \weq{2}{Q_n \omega^2 = (P_n - Q_{n-1}) \omega + P_{n-1}.}
 
-Now let $\omega$ satisfy the quadratic equation \S\,122, (5):
-\weq{3}{c \omega^2 = a + b \omega, \quad D = b^2 + 4 a c,}
-and from this, since $a$, $b$, $c$ are without common divisor,
-equation (2) must follow by multiplication with an integer.
-If we denote this integer by $u$, we thus have
+Now let $\omega$ satisfy the quadratic equation in \S~122, (5):
+\weq{3}{c \omega^2 = a + b \omega, \quad D = b^2 + 4 a c.}
+Since $a$, $b$, $c$ have no common divisor, (2) must come from this equation by multiplication by an integer. If we denote this integer by $u$, then
 \weq{4}{Q_n = u c, \quad P_{n-1} = u a, \quad P_n - Q_{n-1} = u b.}
 
-If we further set
+If we set in addition
 \weq{5}{P_n + Q_{n-1} = t,}
-so that $t$ too is a positive integer, then from (4) and (5) it follows that
+so that $t$ too is a positive integer, then (4) and (5) give
 \[
-P_n = \frac{t + u b}{2}, \quad Q_n = u c,
+P_n = \frac{t + u b}{2}, \quad Q_n = u c
 \]
+and
 \weq{6}{P_{n-1} = u a, \quad Q_{n-1} = \frac{t - u b}{2},}
-and hence, having regard to the equation
+and hence, using the equation
 \[
-P_n Q_{n-1} - Q_n P_{n-1} = (-1)^n\text{:}
+P_n Q_{n-1} - Q_n P_{n-1} = (-1)^n,
 \]
+we get
 \weq{7}{t^2 - D u^2 = (-1)^n 4.}
 
-Equation (7) is called the \gesperrt{Pell equation}. The
-problem is this: for a given $D$, to find all its integral
-solutions $t$, $u$. Since, if $t$, $u$ satisfy the equation,
-$\pm t$, $\pm u$ also satisfy it, we may restrict ourselves to the determination
-of its positive solutions.
+Equation (7) is called the \gesperrt{Pell equation}. The problem is to find, for a given $D$, all its integer solutions $t$, $u$. Since if $t$, $u$ satisfy the equation, then $\pm t$, $\pm u$ satisfy it too, we can confine ourselves to finding its positive solutions.
 
-The formulae (4), (5) give us an infinite number of such
-solutions; we have only to choose for $n$ an arbitrary multiple of the
-period number $\nu$, and for $u$ the greatest common
-divisor of $Q_n$, $P_{n-1}$, $P_n - Q_{n-1}$, or also simply the number
+Formulas (4), (5) give us infinitely many such solutions. We need only choose for $n$ any multiple of the period length $\nu$, take for $u$ the greatest common divisor of $Q_n$, $P_{n-1}$, $P_n - Q_{n-1}$, or simply the number
 %CONT>>

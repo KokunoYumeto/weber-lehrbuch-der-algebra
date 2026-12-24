@@ -1,32 +1,29 @@
 % !PRINTED 256
 \weberpage{256}
+When the determinant
+\weq{3}{R = \sum \pm a_{1,1}\, a_{2,2} \ldots a_{m,m}}
+vanishes, it shows that a linear transformation can turn $\varphi$ into a function of fewer than $m$ variables, so that $\varrho$ is greater than zero.
 
-The determinant
-\weq{3}{R = \sum \pm a_{1,1},\, a_{2,2} \ldots a_{m,m}}
-shows by its vanishing that $\varphi$ can be transformed by a linear transformation into a function of fewer than $m$ variables, and hence that $\varrho$ is greater than zero.
+The determinant $R$ is a symmetric determinant. Among its subdeterminants of various orders, some are again symmetric determinants: those we get from $R$ by striking out rows and columns that intersect in diagonal entries. Thus if $\alpha, \beta, \gamma \ldots$ are any of the indices $1, 2 \ldots m$, these subdeterminants can be written
+\weq{4}{\sum \pm a_{\alpha,\alpha}\, a_{\beta,\beta}\, a_{\gamma,\gamma} \ldots.}
+We will call them the \gesperrt{principal subdeterminants} of $R$.
 
-The determinant $R$ is a symmetric determinant. Among its subdeterminants of various orders there occur certain ones which are again symmetric determinants, namely those which one obtains from $R$ by striking out rows and columns which intersect in diagonal terms; those, therefore, which, if $\alpha, \beta, \gamma \ldots$ denote any of the indices $1, 2 \ldots m$, are to be denoted by
-\weq{4}{\sum \pm a_{\alpha,\alpha}\, a_{\beta,\beta}\, a_{\gamma,\gamma} \ldots}
-These we shall call the \gesperrt{principal subdeterminants} of $R$.
+Let us determine the number of principal subdeterminants.
 
-We shall now determine the number of the principal subdeterminants.
-
-The number of $\mu$-rowed principal subdeterminants is equal to the number of ways in which groups of $\mu$ different indices can be selected from the sequence of indices $1, 2, 3 \ldots m$, hence equal to the number of combinations of $m$ elements taken $\mu$ at a time, and this number is equal to the binomial coefficient $B_\mu^m$. The number of all the principal subdeterminants is therefore, if we count the determinant $R$ itself and in addition unity as a zero-rowed determinant,
+There are as many principal subdeterminants with $\mu$ rows as there are ways of choosing groups of $\mu$ distinct indices from the sequence $1, 2, 3 \ldots m$, that is, as there are combinations of $m$ elements taken $\mu$ at a time, and this number is equal to the binomial coefficient $B_\mu^m$. The total number of principal subdeterminants, then, if we count the determinant $R$ itself and also the number 1 as a determinant with zero rows, is
 \[
 1 + m + \frac{m(m-1)}{1.2} + \cdots + m + 1 = 2^m.
 \]
 
-But usually only a small part of these actually needs to be taken into account.
+But usually only a small number of these actually need to be considered.
 
-The indices $1, 2, 3 \ldots m$ can be arranged in $\Pi(m) = 1.2.3 \ldots m$ different ways; if we form the determinant with any one of these arrangements
+The indices $1, 2, 3 \ldots m$ can be arranged in $\Pi(m) = 1.2.3 \ldots m$ different ways; if we form the determinant
 \[
-\begin{vmatrix}
-a_{1,1}, & a_{1,2}, & a_{1,3} & \cdots & a_{1,m} \\
+\webercut{\begin{vmatrix} a_{1,1}, & a_{1,2}, & a_{1,3} & \cdots & a_{1,m} \\
 a_{2,1}, & a_{2,2}, & a_{2,3} & \cdots & a_{2,m} \\
 a_{3,1}, & a_{3,2}, & a_{3,3} & \cdots & a_{3,m} \\
 \cdot & \cdot & \cdot & \cdots & \cdot \\
-a_{m,1}, & a_{m,2}, & a_{m,3} & \cdots & a_{m,m}
-\end{vmatrix},
+a_{m,1}, & a_{m,2}, & a_{m,3} & \cdots & a_{m,m} \end{vmatrix}}
 \]
-then from it a series of principal subdeterminants can be
+with any one of these arrangements, we can derive from it a sequence of principal subdeterminants
 %CONT>>

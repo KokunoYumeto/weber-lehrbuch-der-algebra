@@ -1,34 +1,34 @@
 % !PRINTED 696
 \weberpage{696}
-The proof is very simply carried out by reduction to an integral. For evidently
+The proof is very simple once we reduce it to an integral. For plainly
 \[
 \frac{1}{(n+1)^s} < \int\limits_n^{n+1} \frac{dx}{x^s} < \frac{1}{n^s},
 \]
-because the first or the second value, $(n+1)^{-s}$ or $n^{-s}$, results when, under the integral sign, the too small or the too large value $(n+1)^{-s}$ or $n^{-s}$ is put in place of $x^{-s}$.
+since the first or the second value, $(n+1)^{-s}$ or $n^{-s}$, results when we replace $x^{-s}$ under the integral sign by the value $(n+1)^{-s}$, which is too small, or $n^{-s}$, which is too large.
 
-Accordingly there results from (3), for every positive $s$,
+So from (3), for every positive $s$, we get
 \[
 \alpha^s \int\limits_n^{n+1} \frac{dx}{x^s} < \frac{1}{\mu_n^s} < \beta^s \int\limits_{n-1}^n \frac{dx}{x^s}.
 \]
 
-If we put
+If we set
 \[
 R_m = \frac{1}{\mu_{m+1}^s} + \frac{1}{\mu_{m+2}^s} + \frac{1}{\mu_{m+3}^s} + \cdots,
 \]
-then there results from this
+this gives
 \[
-\alpha^s \int\limits_{m+1}^{\infty} \frac{dx}{x^s} < R_m < \beta^s \int\limits_m^{\infty} \frac{dx}{x^s}
+\alpha^s \int\limits_{m+1}^{\infty} \frac{dx}{x^s} < R_m < \beta^s \int\limits_m^{\infty} \frac{dx}{x^s},
 \]
 or
 \weq{4}{\dfrac{\alpha^s}{(s-1)(m+1)^{s-1}} < R_m < \dfrac{\beta^s}{(s-1)\,m^{s-1}}.}
 
-Thus $R_m$ remains finite, however many terms may be summed, provided $s > 1$ holds; and for series with positive terms this is a sufficient condition for convergence.
+So $R_m$ stays finite when $s > 1$, no matter how many terms we add, and for a series with positive terms this is enough for convergence.
 
-If one further puts (4) into the form
+If we also put (4) in the form
 \[
 \frac{\alpha^s}{(m+1)^{s-1}} < (s-1)\,R_m < \frac{\beta^s}{m^{s-1}},
 \]
-then one sees that the two limits can be brought arbitrarily near to $\alpha, \beta$ if $s-1$ is assumed small enough; and from this it follows that $(s-1)\,R_m$, for sufficiently small $s-1$, can no longer lie outside the limits $\alpha, \beta$, unless it approaches one of these values without limit as $s-1$ decreases. Now since $R_m$ differs from $S$ only by a part that is finite for every positive $s$, the theorem is herewith proved.
+we see that both bounds can be brought arbitrarily close to $\alpha, \beta$ by taking $s-1$ small enough. It follows that once $s-1$ is small enough, $(s-1)\,R_m$ can no longer lie outside the bounds $\alpha, \beta$ unless it approaches one of these values arbitrarily closely as $s-1$ decreases. Now $R_m$ differs from $S$ only by a part that is finite for every positive $s$, and this proves the theorem.
 
-But the theorem still holds even when the inequality (3) does not hold for all $n$, but subsists only as soon as $n$ has exceeded an arbitrarily given bound $m$. On
+The theorem still holds if inequality (3) does not hold for every $n$, but only once $n$ has passed an arbitrarily given bound $m$. With
 %CONT>>

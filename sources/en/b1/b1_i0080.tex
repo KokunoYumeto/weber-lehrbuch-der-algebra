@@ -1,29 +1,29 @@
 % !PRINTED 55
 \weberpage{55}
 %<<CONT
-then carrying out the multiplication of the two formulae (4), and seeking in the product the coefficient of $y^\nu$, gives
+then multiplying the two formulas (4) and picking out the coefficient of $y^\nu$ in the product gives
 \weq{6}{\frac{D_\nu(f\varphi)}{\Pi(\nu)}
  =u_\nu v_0+u_{\nu-1}v_1+u_{\nu-2}v_2+\cdots u_0v_\nu,}
 or
 \weq{7}{D_\nu(f\varphi)=\varphi D_\nu f+B_1^{(\nu)}D_{\nu-1}fD_1\varphi
  +B_2^{(\nu)}D_{\nu-2}fD_2\varphi+\cdots,}
-where $B_1^{(\nu)},B_2^{(\nu)}\ldots$ are the binomial coefficients. In a similar way one can, by using the multinomial coefficients, form the derivatives of a product of more than two factors.
+where $B_1^{(\nu)},B_2^{(\nu)}\ldots$ are the binomial coefficients. In much the same way, we can use the multinomial coefficients to form the derivatives of a product of more than two factors.
 
-We shall accordingly form the \gesperrt{first derivative}, which we now denote by $D$ instead of by $D_1$, for a product of $n$ factors.
+We will use this to form the \gesperrt{first derivative}, which we now denote by $D$ instead of $D_1$, for a product of $n$ factors.
 
-For two factors we obtain from (7)
+For two factors, (7) gives
 \[
 \begin{aligned}
 D(f\varphi)&=\varphi Df+fD\varphi \\
- &=\varphi f'(x)+f\varphi'(x)
+ &=\varphi f'(x)+f\varphi'(x),
 \end{aligned}
 \]
-and generally, if we denote the factors by $u_1,u_2\ldots u_n$ and their derivatives by $u'_1,u'_2\ldots u'_n$,
+and in general, if we denote the factors by $u_1,u_2\ldots u_n$ and their derivatives by $u'_1,u'_2\ldots u'_n$, we have
 \weq{8}{\begin{gathered}
 D(u_1u_2\ldots u_n) \\
  =u'_1u_2\ldots u_n+u_1u'_2\ldots u_n+\cdots+u_1u_2\ldots u'_n,
 \end{gathered}}
-or more briefly,
+or, more briefly,
 \[
 \frac{D(u_1u_2\ldots u_n)}{u_1u_2\ldots u_n}
  =\sum \frac{D u_\nu}{u_\nu}.
@@ -31,15 +31,15 @@ or more briefly,
 
 Thus if we consider a product of linear factors
 \weq{9}{f(x)=(x-\alpha_1)(x-\alpha_2)\ldots(x-\alpha_n),}
-we obtain, since the first derivatives of $x-\alpha_1$, $x-\alpha_2,\ldots x-\alpha_n$ are all equal to $1$,
+we find, since the first derivatives of $x-\alpha_1$, $x-\alpha_2,\ldots x-\alpha_n$ are all equal to $1$, that
 \weq{10}{\begin{aligned}
 f'(x)&=(x-\alpha_2)(x-\alpha_3)\ldots(x-\alpha_n) \\
  &\quad +(x-\alpha_1)(x-\alpha_3)\ldots(x-\alpha_n) \\
  &\quad\cdots \\
  &\quad +(x-\alpha_1)(x-\alpha_2)\ldots(x-\alpha_{n-1}),
 \end{aligned}}
-for which one can also write
+which can also be written as
 \weq{11}{f'(x)=\frac{f(x)}{x-\alpha_1}+\frac{f(x)}{x-\alpha_2}+\cdots+\frac{f(x)}{x-\alpha_n}.}
 
-A very important result follows from this if $x$ is put equal to one of the values $\alpha_1,\alpha_2\ldots\alpha_n$, namely
+A very important result follows when we set $x$ equal to one of the values $\alpha_1,\alpha_2\ldots\alpha_n$, namely
 %CONT>>

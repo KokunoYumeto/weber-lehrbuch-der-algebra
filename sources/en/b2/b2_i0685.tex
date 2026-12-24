@@ -1,10 +1,9 @@
 % !PRINTED 664
 \weberpage{664}
-It is then
+We then have
 \weq{11}{S_n = \sum\limits^{t} t' E\left(\frac{t n}{m}\right) \equiv \sum\limits^{t_1} t_1' \sum\limits^{t_2} E\left(\frac{n t_2}{m'} + \frac{n t_1}{m}\right) \pmod{q}.}
 
-We now assume $n < q$, and hence also $n t_1 < m$, so that
-$n t_1 : m$ is a proper fraction. Then
+Now we assume $n < q$, and hence $n t_1 < m$ as well, so that $n t_1 : m$ is a proper fraction. Then
 \[
 \begin{aligned}
 \text{a)} \quad E\left(\frac{n t_2}{m'} + \frac{n t_1}{m}\right)
@@ -13,30 +12,18 @@ $n t_1 : m$ is a proper fraction. Then
   &\quad \text{or}\quad = E\left(\frac{n t_2}{m'}\right) + 1,
 \end{aligned}
 \]
-and case b) occurs only when between
+and case b) occurs only if an integer lies between
 \[
-\frac{n t_2}{m'}\ \text{and}\ \frac{n t_2}{m'} + \frac{n t_1}{m}
+\frac{n t_2}{m'}\ \text{and}\ \frac{n t_2}{m'} + \frac{n t_1}{m}.
 \]
-there lies an integer. But this is the case only when
-the difference between $n t_2 : m'$ and the next greater
-integer is smaller than $n t_1 : m$, that is, when
+But this is so only if the difference between $n t_2 : m'$ and the next larger integer is less than $n t_1 : m$, that is, if
 \weq{12}{E\left(\frac{n t_2}{m'}\right) + 1 - \frac{n t_2}{m'} < \frac{n t_1}{m}.}
 
-If in the expression on the left-hand side of (12)
-\weq{13}{E\left(\frac{n t_2}{m'}\right) + 1 - \frac{n t_2}{m'}}
-we let $t_2$ run through all its values, we obtain nothing but positive
-rational fractions, not exceeding unity, with the
-denominator $m'$, no two of which are equal to one another. For if
-two of the values that arise from (13) by substitution of
-$t_2', t_2''$ for $t_2$ were equal to one another, then $\dfrac{n(t_2' - t_2'')}{m'}$ would have to be an
-integer, which, since $n$ is relatively prime to $m'$ and $t_2' - t_2''$ is smaller
-than $m'$, cannot be. The expressions (13) therefore run through,
-in some order, the numerical values
+If we let $t_2$ run through all its values in the expression on the left of (12),
+\weq{13}{E\left(\frac{n t_2}{m'}\right) + 1 - \frac{n t_2}{m'},}
+we get positive rational fractions with denominator $m'$, none greater than one and no two equal. For if two of the values obtained from (13) by substituting $t_2', t_2''$ for $t_2$ were equal, then $\dfrac{n(t_2' - t_2'')}{m'}$ would have to be an integer. This is impossible, since $n$ is relatively prime to $m'$ and $t_2' - t_2''$ is less than $m'$. The expressions (13) therefore run through the values
 \weq{14}{\frac{1}{m'}, \frac{2}{m'}, \dots, \frac{m'-1}{m'}, 1,}
-and if $a$ denotes an arbitrary positive fraction, then
-$E(m' a)$ is the number of the numbers of the sequence (14) that are not greater
-than $a$. By (12) the number of values of $t_2$ for
-which case b) occurs is therefore equal to $E\left(\dfrac{n t_1}{q}\right)$, and there results
+in some order, and if $a$ is any positive fraction, then $E(m' a)$ is the number of terms in (14) no greater than $a$. So by (12) the number of values of $t_2$ for which case b) occurs is $E\left(\dfrac{n t_1}{q}\right)$, and we have
 \[
-\sum\limits^{t_2} E\left(\frac{n t_2}{m'} + \frac{n t_1}{m}\right) = \sum\limits^{t_2} E\left(\frac{n t_2}{m}\right) + E\left(\frac{n t_1}{q}\right).
+\sum\limits^{t_2} E\left(\frac{n t_2}{m'} + \frac{n t_1}{m}\right) = \sum\limits^{t_2} E\left(\frac{n t_2}{m'}\right) + E\left(\frac{n t_1}{q}\right).
 \]

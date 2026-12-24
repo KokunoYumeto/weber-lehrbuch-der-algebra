@@ -1,38 +1,37 @@
 % !PRINTED 96
 \weberpage{96}
 %<<CONT
-signs, in each case a complete system of residues of $p$ (with the exclusion of 0).
+to a complete system of residues modulo $p$ (with 0 excluded).
 
-But we wish to remain with the assumption $i_1=3$, and to understand by $\varepsilon_1, \varepsilon_2, \ldots \varepsilon_\mu$ any combination of the numbers $\pm 1$. Then we can also write the congruence (3) thus
+But let us keep the assumption $i_1=3$, and let $\varepsilon_1, \varepsilon_2, \ldots \varepsilon_\mu$ stand for any combination of the numbers $\pm 1$. We can then also write congruence (3) as
 \weq{4}{\varepsilon_1\alpha_1+\varepsilon_2\alpha_2+\cdots+\varepsilon_\mu\alpha_\mu\equiv 0 \pmod{3}.}
 
-The combination of signs $\varepsilon_1, \varepsilon_2, \ldots \varepsilon_\mu$, in which one sign can be assumed arbitrarily, since the simultaneous change of all the signs in (4) alters nothing, determines the individual group $\mathfrak{A}$, and evidently these groups $\mathfrak{A}$ are also all different from one another. For if, e.\,g., in one group $\varepsilon_1=\varepsilon_2=+1$, and in another $\varepsilon_1=+1$, $\varepsilon_2=-1$, then the first contains the combination of numbers:
+The combination of signs $\varepsilon_1, \varepsilon_2, \ldots \varepsilon_\mu$, in which one sign can be chosen arbitrarily since changing all the signs at once in (4) changes nothing, determines the individual group $\mathfrak{A}$, and obviously these groups $\mathfrak{A}$ are all distinct. For example, if $\varepsilon_1=\varepsilon_2=+1$ in one group and $\varepsilon_1=+1$, $\varepsilon_2=-1$ in another, the first contains the combination of numbers:
 \[
 \alpha_1\equiv 1,\quad \alpha_2\equiv -1,\quad \alpha_3\equiv 0,\quad \ldots\ \alpha_\mu\equiv 0 \pmod{3},
 \]
 which does not occur in the second.
 
-In order to find the groups $\mathfrak{A}$ definitively, one takes as a basis a system of primitive roots $g_1, g_2, \ldots g_\mu$ of $q_1, q_2, \ldots q_\mu$ and determines $a$ to the modulus $m$ from the congruences:
+To finish finding the groups $\mathfrak{A}$, we choose a system of primitive roots $g_1, g_2, \ldots g_\mu$ of $q_1, q_2, \ldots q_\mu$ and determine $a$ modulo $m$ from the congruences:
 \weq{5}{\begin{aligned}
 a &\equiv g_1^{\alpha_1} \pmod{q_1}\\
 &\equiv g_2^{\alpha_2} \pmod{q_2}\\
 &\cdots\cdots\cdots\cdots\cdots\\
-&\equiv g_\mu^{\alpha_m} \pmod{q_\mu}.
+&\equiv g_\mu^{\alpha_\mu} \pmod{q_\mu}.
 \end{aligned}}
 
-If we set, understanding by $\sigma$ one of the residues 0, $\pm 1$,
+If we set, with $\sigma$ standing for one of the residues 0, $\pm 1$,
 \weq{6}{\sigma \equiv \varepsilon_1\nu_1+\varepsilon_2\nu_2+\cdots+\varepsilon_\mu\nu_\mu \pmod{3},}
-then $\mathfrak{A}$ consists of all numbers $a$ whose indices $\nu_1=\alpha_1, \nu_2=\alpha_2, \ldots \nu_\mu=\alpha_\mu$ satisfy the condition $\sigma=0$. The two other values $\sigma=1$, $\sigma=-1$ determine the two cosets
-$\mathfrak{A}'$, $\mathfrak{A}''$ of $\mathfrak{A}$, so that
+then $\mathfrak{A}$ consists of all numbers $a$ whose indices $\nu_1=\alpha_1, \nu_2=\alpha_2, \ldots \nu_\mu=\alpha_\mu$ satisfy the condition $\sigma=0$. The other two values $\sigma=1$, $\sigma=-1$ determine the two cosets $\mathfrak{A}'$, $\mathfrak{A}''$ of $\mathfrak{A}$, so that
 \[
-\mathfrak{N} = \mathfrak{A} + \mathfrak{A}' + \mathfrak{A}''
+\mathfrak{N} = \mathfrak{A} + \mathfrak{A}' + \mathfrak{A}''.
 \]
-holds. If $a'$ and $a''$ are each a number from $\mathfrak{A}'$ and $\mathfrak{A}''$, then $\mathfrak{A}'=\mathfrak{A}a'$, $\mathfrak{A}''=\mathfrak{A}a''$.
+If $a'$ and $a''$ are numbers taken from $\mathfrak{A}'$ and $\mathfrak{A}''$, one from each, then $\mathfrak{A}'=\mathfrak{A}a'$, $\mathfrak{A}''=\mathfrak{A}a''$.
 
-We now denote by $\eta$ the cyclotomic period that belongs to $\mathfrak{A}$, and by $\eta'$, $\eta''$ the conjugate periods, thus
+We now denote by $\eta$ the cyclotomic period that belongs to $\mathfrak{A}$, and by $\eta'$, $\eta''$ the conjugate periods, so that
 \weq{7}{\eta = \sum r^a,\quad \eta' = \sum r^{a'},\quad \eta'' = \sum r^{a''}.}
 
-If then $\varrho$ is an imaginary third root of unity, we obtain the resolvent
+If $\varrho$ is an imaginary third root of unity, we then get the resolvent
 \[
 (\varrho, \eta) = \eta + \varrho\,\eta' + \varrho^2\,\eta'',
 \]

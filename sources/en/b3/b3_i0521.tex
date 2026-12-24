@@ -1,12 +1,11 @@
 % !PRINTED 490
 \weberpage{490}
-
-By multiplication with $u^{12}v^{12}$ equation (3) passes over into a form which does not contain $u$, $v$ in the denominator, and which we denote for the moment by
-\weq{4}{F(u, v) = 0}
-so that for an indeterminate $x$ and $\omega$:
+Multiplying by $u^{12}v^{12}$ puts equation (3) into a form with neither $u$ nor $v$ in the denominator. For the moment we denote this form by
+\weq{4}{F(u, v) = 0,}
+so that for indeterminate $x$ and $\omega$ we have:
 \weq{5}{F[f(\omega), x] = [x - f(23\,\omega)] \prod \left[x - f\left(\frac{c+\omega}{23}\right)\right].}
 
-We now investigate for which values of $\omega$ the function:
+We now ask for which values of $\omega$ the function
 \weq{6}{\begin{aligned}
 F(u, u) &= F[f(\omega), f(\omega)] \\
 &= [f(\omega) - f(23\,\omega)] \prod \left[f(\omega) - f\left(\frac{c+\omega}{23}\right)\right]
@@ -15,29 +14,29 @@ vanishes. First of all, the factor
 \[
 f(\omega) - f\left(\frac{\omega}{23}\right)
 \]
-evidently vanishes for
+plainly vanishes for
 \[
 u = f(\sqrt{-23}) = f\left(\frac{\sqrt{-23}}{23}\right).
 \]
 
-If we further understand by $r$ one of the numbers $\pm 2$ or $\pm 4$, and correspondingly by
+Further, if we let $r$ stand for one of the numbers $\pm 2$ or $\pm 4$, and accordingly take
 \[
 m = 23 - r^2
 \]
-either 19 or 7, then of the factors of (6) two vanish in each case for $\omega = \sqrt{-m}$, namely:
+to be either 19 or 7, then for $\omega = \sqrt{-m}$ two factors of (6) vanish in each case, namely:
 \[
 f(\omega) - f\left(\frac{24\,r + \omega}{23}\right),
 \]
-for we have
+for we have:
 \[
 \begin{aligned}
-f\left(\frac{24\,r + \sqrt{-m}}{23}\right) &= e^{\frac{r\pi i}{24}} f\left(\frac{r + \sqrt{-m}}{23}\right) \\
-&= e^{\frac{r\pi i}{24}} f\left(\frac{1}{r - \sqrt{-m}}\right) = f(\sqrt{-m}).
+f\left(\frac{24\,r + \sqrt{-m}}{23}\right) &= e^{-\frac{r\pi i}{24}} f\left(\frac{r + \sqrt{-m}}{23}\right) \\
+&= e^{-\frac{r\pi i}{24}} f\left(\frac{1}{r - \sqrt{-m}}\right) = f(\sqrt{-m}).
 \end{aligned}
 \]
 
-We add further that
+We add that
 \[
 \frac{f(\omega) - f\left(\dfrac{24\,r + \omega}{23}\right)}{f(\omega) - f(\sqrt{-m})}
 \]
-tends to a finite limit for $\omega = \sqrt{-m}$, as one recognises by differentiation with respect to $\omega$ (\S\,54), and from this it follows that $F(u, u)$ is divisible by $[u - f(\sqrt{-m})]^2$.
+approaches a finite limit at $\omega = \sqrt{-m}$, as we see by differentiating with respect to $\omega$ (\S~54). It follows that $F(u, u)$ is divisible by $[u - f(\sqrt{-m})]^2$.

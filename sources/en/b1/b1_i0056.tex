@@ -1,13 +1,10 @@
 % !PRINTED 31
 \weberpage{31}
-
-Accordingly we also have the formula
+Thus we also have the formula
 \weq{7}{\frac{f(x)-f(\alpha)}{x-\alpha}=Q(x),}
 where $Q(x)$ is an integral function of degree $n-1$.
 
-If in expressions (6) we put the sign $x$ in place of the indeterminate
-quantity $\alpha$, there arises a sequence of integral rational functions
-of $x$, which, if for simplicity we set $a_0=1$, we write as follows:
+If in the expressions (6) we replace the indeterminate quantity $\alpha$ with the symbol $x$, we get a sequence of integral rational functions of $x$. Setting $a_0=1$ for simplicity, we write them as follows:
 \weq{8}{\begin{aligned}
 f_0&=1,\\
 f_1&=x+a_1,\\
@@ -16,32 +13,24 @@ f_2&=x^2+a_1x+a_2,\\
 f_{n-1}&=x^{n-1}+a_1x^{n-2}+a_2x^{n-3}+\cdots a_{n-1}.
 \end{aligned}}
 
-These functions $f_0,f_1\ldots f_{n-1}$ will later render us good
-service. For the present we add the following remarks.
+These functions $f_0,f_1\ldots f_{n-1}$ will serve us well later. For now we add the following remarks.
 
-According to (8), the powers $1,x,x^2\ldots x^{n-1}$ of $x$ can be
-expressed linearly in terms of the functions
-$f_0,f_1\ldots f_{n-1}$, in such a way that only integral rational
-combinations of the $a$ occur in the coefficients, for example
+By (8) we can express the powers $1,x,x^2\ldots x^{n-1}$ of $x$ linearly in terms of the functions $f_0,f_1\ldots f_{n-1}$ so that only integral rational combinations of the $a$ occur in the coefficients, for example
 \[
 \begin{aligned}
  1&=f_0,\\
 x&=f_1-a_1f_0,\\
 x^2&=f_2-a_1f_1+(a_1^2-a_2)f_0,\\
- &\cdots,
+ &\cdots.
 \end{aligned}
 \]
-and it follows that every integral rational function of $x$ whose degree
-is not greater than $n-1$ can likewise be expressed linearly in terms
-of $f_0,f_1,\ldots,f_{n-1}$ in the form
+It follows that any integral rational function of $x$ whose degree is no greater than $n-1$ can likewise be expressed linearly in terms of $f_0,f_1,\ldots,f_{n-1}$ in the form
 \weq{9}{y_0f_0+y_1f_1+\cdots+y_{n-1}f_{n-1},}
-where the coefficients $y_0,y_1\ldots y_{n-1}$ are independent of
-$x$.
+where the coefficients $y_0,y_1\ldots y_{n-1}$ are independent of $x$.
 
-Thus, if $F(x)$ is any integral rational function of $x$, then by \S\,3,
-regarding $f(x)$ as divisor, one can set
-\weq{10}{F(x)=Qf(x)+y_0f_0+y_1f_1+\cdots+y_{n-1}f_{n-1}}
+Thus if $F(x)$ is an arbitrary integral rational function of $x$, we can use $f(x)$ as the divisor and, by \S~3, write
+\weq{10}{F(x)=Qf(x)+y_0f_0+y_1f_1+\cdots+y_{n-1}f_{n-1},}
 where $Q$ is also an integral rational function of $x$.
 
-For the recursive calculation of the functions $f_\nu(x)$ there results from (8) the relation:
+For computing the functions $f_\nu(x)$ by recurrence, (8) gives the relation
 \weq{11}{f_\nu(x)-xf_{\nu-1}(x)=a_\nu.}

@@ -1,17 +1,17 @@
 % !PRINTED 102
 \weberpage{102}
 %<<CONT
-the case $m = 8$, at least two different primes must be contained in $m$.
+the case $m = 8$, at least two distinct primes must divide $m$.
 
-Let us set:
+If we set:
 \[
-m = q_1\, q_2 \cdots q_\mu,
+m = q_1\, q_2 \cdots q_\mu
 \]
-if $m$ is odd or divisible only by 4,
+when $m$ is odd or divisible by 4 but by no higher power of 2, and
 \[
-m = q_2\, q_3 \cdots q_\mu,
+m = q_2\, q_3 \cdots q_\mu
 \]
-if $m$ is divisible by 8, so that $q_1 = 4$ may occur and in the second formula $q_2 = 8$, while the remaining $q$ are odd primes; then the index moduli in the three cases are:
+when $m$ is divisible by 8, so that $q_1 = 4$ is possible and $q_2 = 8$ in the second formula, while the other $q$ are odd primes, then the index moduli in the three cases are:
 \[
 \begin{aligned}
 & q_1 - 1,\quad q_2 - 1,\ \ldots,\ q_\mu - 1\\
@@ -20,23 +20,22 @@ if $m$ is divisible by 8, so that $q_1 = 4$ may occur and in the second formula 
 \end{aligned}
 \]
 
-Since by this all the index moduli are divisible by 2, the conditions for $m$ are exhausted.
+Since all the index moduli are thus divisible by 2, this exhausts the conditions on $m$.
 
-We have [\S\,21, (11)]:
+We have [\S~21, (11)]:
 \weq{1}{\delta_{k,h} = 2,\ i_{k,h} = 1,\ c_{k,h} = \tfrac{1}{2} c_h,\ k = 1, 2,\ h = 1, 2, \ldots \mu.}
 
-Now the quantities $e_{k,h}$ are to be determined in such a way that from the matrix
+Now we must choose the quantities $e_{k,h}$ so that at least one odd determinant of two rows can be formed from the matrix
 \weq{2}{\begin{array}{cccc}
 e_{1,1}, & e_{1,2}, & \ldots & e_{1,\mu}\\
-e_{2,1}, & e_{2,2}, & \ldots & e_{2,\mu}
+e_{2,1}, & e_{2,2}, & \ldots & e_{2,\mu}.
 \end{array}}
-at least one odd two-rowed determinant can be formed.
 
-In order that $\mathfrak{A}$ be a primary divisor of $\mathfrak{N}$, the condition \S\,21, 6. is further added, where it is now to be distinguished whether $m$ is divisible by 8 or not. If $m$ is divisible by 8, the number of index moduli is greater by one than the number of prime factors of $m$, and there is an index modulus to which no prime factor of $m$ corresponds; in the other case the two numbers agree. According to \S\,21, 6. the $e_{k,h}$ are to be chosen in such a way that in none of the pairs
+For $\mathfrak{A}$ to be a primary divisor of $\mathfrak{N}$, there is also the condition in \S~21, 6, and here we must distinguish between the cases where $m$ is and is not divisible by 8. If $m$ is divisible by 8, the number of index moduli is one greater than the number of prime factors of $m$, and there is one index modulus to which no prime factor of $m$ corresponds; in the other case the two numbers agree. By \S~21, 6 we must choose the $e_{k,h}$ so that in none of the pairs
 \[
-e_{1,1}, e_{2,1};\ e_{1,2}, e_{2,2};\ \ldots\ e_{1,\mu}, e_{2,\mu},
+e_{1,1}, e_{2,1};\ e_{1,2}, e_{2,2};\ \ldots\ e_{1,\mu}, e_{2,\mu}
 \]
-to which a prime factor of $m$ corresponds are both numbers even. If $m$ is divisible by 8, there is among them a pair corresponding to the index modulus $c_k = 2$, on which no such restriction is imposed.
+that correspond to a prime factor of $m$ are both numbers even. If $m$ is divisible by 8, there is one pair among them, corresponding to the index modulus $c_k = 2$, on which no such restriction is imposed.
 
-If the numbers $e_{k,h}$ are (with respect to the modulus 2) so determined, then
+Once the numbers $e_{k,h}$ have been determined (modulo 2) in this way,
 %CONT>>

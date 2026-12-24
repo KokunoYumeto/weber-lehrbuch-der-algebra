@@ -3,41 +3,41 @@
 %<<CONT
 \gesperrt{to the product of this one element and the corresponding subdeterminant.}
 
-For if $a_\nu^{(1)},a_\nu^{(2)}\ldots a_\nu^{(n)}$, with the exception of $a_\nu^{(\mu)}$, vanish, then by (2)
+For if $a_\nu^{(1)},a_\nu^{(2)}\ldots a_\nu^{(n)}$ all vanish except $a_\nu^{(\mu)}$, then by (2) we have
 \[
 A=a_\nu^{(\mu)}A_\nu^{(\mu)};
 \]
-the value of $A$ is then wholly independent of the $a_1^{(\mu)},a_2^{(\mu)}\ldots a_n^{(\mu)}$ with the exception of $a_\nu^{(\mu)}$.
+the value of $A$ is then entirely independent of $a_1^{(\mu)},a_2^{(\mu)}\ldots a_n^{(\mu)}$ (except for $a_\nu^{(\mu)}$).
 
-To make an application of these theorems, we determine the value of the determinant
+To give an application of these theorems, let us find the value of the determinant
 \[
 \Delta=
 \begin{vmatrix}
  1,&a,&a^2\\
  1,&b,&b^2\\
  1,&c,&c^2
-\end{vmatrix}
+\end{vmatrix},
 \]
 where $a,b,c$ are arbitrary quantities.
 
-If we multiply the second column by $a$ and subtract it from the third, then multiply the first by $a$ and subtract it from the second, then by VII
+If we multiply the second column by $a$ and subtract it from the third, and then multiply the first by $a$ and subtract it from the second, it follows from VII that
 \[
 \Delta=
 \begin{vmatrix}
  1,&0,&0\\
  1,&b-a,&b(b-a)\\
  1,&c-a,&c(c-a)
-\end{vmatrix},
+\end{vmatrix};
 \]
-and by IX
+then by IX,
 \[
 \Delta=
 \begin{vmatrix}
 b-a,&b(b-a)\\
 c-a,&c(c-a)
-\end{vmatrix},
+\end{vmatrix};
 \]
-and finally by VIII
+and finally by VIII,
 \weq{10}{\Delta=(b-a)(c-a)
 \begin{vmatrix}
  1,&b\\
@@ -45,7 +45,7 @@ and finally by VIII
 \end{vmatrix}
  =(b-a)(c-a)(c-b).}
 
-In the same way one can also treat the $n$-rowed determinant
+In the same way we can treat the $n$-row determinant
 \[
 \begin{vmatrix}
  1,&a_1,&a_1^2&\ldots&a_1^{n-1}\\
@@ -54,7 +54,7 @@ In the same way one can also treat the $n$-rowed determinant
  1,&a_n,&a_n^2&\ldots&a_n^{n-1}
 \end{vmatrix}
 \]
-and finds its value equal to
+and find its value to be
 \weq{11}{\begin{aligned}
  (a_2-a_1)(a_3-a_1)\ldots(a_n-a_1)& \\
  (a_3-a_2)\ldots(a_n-a_2)& \\

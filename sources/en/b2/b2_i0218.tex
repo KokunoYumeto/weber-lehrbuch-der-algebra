@@ -1,40 +1,33 @@
 % !PRINTED 197
 \weberpage{197}
 %<<CONT
-holds. It is easy to see that this case, if $\Theta$ has a finite
-degree, cannot occur.
+It is easy to see that this case cannot arise if $\Theta$ has finite order.
 
-For if, first, $\beta$ or $\gamma = 0$, it follows from (7) that
-$\alpha = \delta$ must hold, and both can be assumed $= 1$.
+First, if $\beta$ or $\gamma = 0$, it follows from (7) that we must have $\alpha = \delta$, and both can be taken $= 1$.
 
 Now if $\Theta$ is one of the two substitutions
 \[
 \begin{pmatrix} 1, & 0 \\ \gamma, & 1 \end{pmatrix}, \quad
-\begin{pmatrix} 1, & \beta \\ 0, & 1 \end{pmatrix}
+\begin{pmatrix} 1, & \beta \\ 0, & 1 \end{pmatrix},
 \]
-then for every $\lambda$:
+then for every $\lambda$ we have
 \[
 \Theta^\lambda = \begin{pmatrix} 1, & 0 \\ \lambda\gamma, & 1 \end{pmatrix} \text{ or } \begin{pmatrix} 1, & \lambda\beta \\ 0, & 1 \end{pmatrix},
 \]
-as one easily finds by complete induction. Therefore,
-since $\beta$ and $\gamma$ cannot both be zero if $\Theta$ is not
-the identical substitution, $\Theta^\lambda$ cannot equal 1 for any positive $\lambda$,
-as it would have to if $\lambda$ were equal to the degree of
-$\Theta$.
+as one easily finds by complete induction. Since $\beta$ and $\gamma$ cannot both be zero unless $\Theta$ is the identity substitution, $\Theta^\lambda$ cannot equal 1 for any positive $\lambda$, as it would have to if $\lambda$ were the order of $\Theta$.
 
-But if $\beta$ is different from zero, then, assuming now
-$\Delta = 1$ and, by (8), $\alpha + \delta = 2$, we set
+But if $\beta$ is nonzero, we now take $\Delta = 1$ and, by (8), $\alpha + \delta = 2$, set
 \[
 L = \begin{pmatrix} \beta, & 0 \\ 1-\alpha, & \beta^{-1} \end{pmatrix},
 \]
-and obtain
+and find
 \[
 \begin{aligned}
 L^{-1}\Theta L &= \begin{pmatrix} \beta^{-1}, & 0 \\ \alpha-1, & \beta \end{pmatrix} \begin{pmatrix} \alpha, & \beta \\ \gamma, & \delta \end{pmatrix} \begin{pmatrix} \beta, & 0 \\ 1-\alpha, & \beta^{-1} \end{pmatrix} \\
-&= \begin{pmatrix} 1, & \beta^{-1} \\ 0, & 1 \end{pmatrix},
+&= \begin{pmatrix} 1, & \beta^{-1} \\ 0, & 1 \end{pmatrix}.
 \end{aligned}
 \]
-hence
+Hence
 \[
 \Theta = L \begin{pmatrix} 1, & \beta^{-1} \\ 0, & 1 \end{pmatrix} L^{-1},
 \]
@@ -42,16 +35,9 @@ and from this
 \[
 \Theta^\lambda = L \begin{pmatrix} 1, & \lambda\beta^{-1} \\ 0, & 1 \end{pmatrix} L^{-1},
 \]
-which again cannot equal 1 for any positive $\lambda$. We
-therefore have the theorem:
+which again cannot equal 1 for any positive $\lambda$. We therefore have the theorem:
 
-1. \gesperrt{Each of the $n-1$ non-identical substitutions
-of a group of degree $n$ has two poles different
-from one another.}
+1. \gesperrt{Each of the $n-1$ nonidentity substitutions of a group of the $n^{\text{th}}$ order has two distinct poles.}
 
-Every non-identical substitution of the group $G$ thus gives us
-two poles. But one and the same value can occur as a pole
-in several different substitutions. If we count
-one of these values $h$ times when it occurs as a pole in $h$ substitutions of the
-group, then the number of poles comes out
+Each nonidentity substitution of the group $G$ thus gives us two poles. But the very same value can occur as a pole of several different substitutions. If we count one of these values $h$ times when it occurs as a pole of $h$ substitutions of the group, we find that the number of poles
 %CONT>>

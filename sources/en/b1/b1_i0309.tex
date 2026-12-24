@@ -1,16 +1,15 @@
 % !PRINTED 284
 \weberpage{284}
-
 If we set
 \[
 H = \sum\limits_{0,\,n-1}^{i} \sum\limits^{k} H_{i,k}\, t_i\, t_k,
 \]
-then the coefficients $H_{i,k}$, whose determinant is to be formed, are given by the formula \S\,91, (6). Here $H_{i,k}$ is the coefficient of $t_i \tau_k$ in that formula, hence
+the coefficients $H_{i,k}$ whose determinant we are to form are given by formula \S~91, (6). Indeed, $H_{i,k}$ is the coefficient of $t_i \tau_k$ in that formula, so
 \[
 H_{i,k} = S(x-\alpha)\,f_{n-i-1}\,f_{n-k-1}.
 \]
 
-By the multiplication theorem, however, the determinant of these $n^2$ quantities can be put into the form:
+By the multiplication theorem, however, the determinant of these $n^2$ quantities can be written in the form
 \[
 \Delta =
 \begin{vmatrix}
@@ -25,11 +24,11 @@ f_0(x_1), & f_1(x_1), & \dots & f_{n-1}(x_1) \\
 f_0(x_n), & f_1(x_n), & \dots & f_{n-1}(x_n)
 \end{vmatrix},
 \]
-or also, since
+or, since
 \[
-a_0 (x_1-\alpha)(x_2-\alpha)\cdots(x_n-\alpha) = (-1)^n f(\alpha)
+a_0 (x_1-\alpha)(x_2-\alpha)\cdots(x_n-\alpha) = (-1)^n f(\alpha),
 \]
-into the form
+in the form
 \[
 \frac{(-1)^n f(\alpha)}{a_0}
 \begin{vmatrix}
@@ -39,7 +38,7 @@ f_0(x_n), & f_1(x_n) & \dots & f_{n-1}(x_n)
 \end{vmatrix}^2.
 \]
 
-The determinant of the $f_k(x_i)$ still occurring here is the product of the two following:
+The determinant of the $f_k(x_i)$ that still appears here is the product of the following two:
 \[
 \begin{vmatrix}
 a_0, & 0 & \dots & 0 \\
@@ -55,13 +54,13 @@ a_{n-1}, & a_{n-2} & \dots & a_0
 \end{vmatrix}.
 \]
 
-But the square of this product, if $D$ denotes the discriminant of the function $f(x)$ (\S\,46), is equal to $a_0^2 D$, so that for $\Delta$ we obtain
+Now if $D$ denotes the discriminant of the function $f(x)$ (\S~46), the square of this product is equal to $a_0^2 D$, so for $\Delta$ we get
 \weq{1}{\Delta = (-1)^n a_0 f(\alpha)\, D.}
 
-Since by hypothesis $D$ is not to vanish, $\Delta$ will therefore vanish only when one of the roots of $f(x) = 0$ is put for $\alpha$, and this too is to be excluded.
+Since by assumption $D$ is not to vanish, $\Delta$ will vanish only if we take one of the roots of $f(x) = 0$ for $\alpha$, and this too is to be excluded.
 
-If we denote a chain of principal subdeterminants of $\Delta$, beginning with the lowest, by
+Let us denote a chain of principal subdeterminants of $\Delta$, beginning with the one of lowest order, by
 \[
-\Delta_1(\alpha),\ \Delta_2(\alpha), \dots, \Delta_n(\alpha) = \Delta,
+\Delta_1(\alpha),\ \Delta_2(\alpha), \dots, \Delta_n(\alpha) = \Delta.
 \]
 %CONT>>

@@ -1,29 +1,29 @@
 % !PRINTED 131
 \weberpage{131}
-If we can now also prove that there are in $U$ \gesperrt{exactly $(p-1)\nu$ elements whose degree is divisible by $p$,} then we have reached our goal; for it then follows that among the elements $U$, and hence also among the elements of $P$, there are exactly
+Now if we can prove that in $U$ \gesperrt{there are exactly $(p-1)\nu$ elements whose order is divisible by $p$,} we are done; for it then follows that among the elements of $U$, and therefore also among the elements of $P$, there are exactly
 \[
 p\nu - (p-1)\nu = \nu
 \]
-whose degree is a divisor of $\nu$.
+whose order is a divisor of $\nu$.
 
-But this results from the following:
+But this follows from the following:
 
-$\beta$) \gesperrt{If $v$ is an element of $V$, then all the elements $vQ$ (whose number is $p$) belong to $V$. Among them there are $p-1$ whose degree is divisible by $p$, and one whose degree is not divisible by $p$. In $V$ there are $(p-1)r_2$ elements whose degree is divisible by $p$, and $r_2$ elements whose degree is not divisible by $p$.}
+$\beta$) \gesperrt{If $v$ is an element of $V$, then all the elements of $vQ$ (of which there are $p$) belong to $V$. Among them there are $p-1$ whose order is divisible by $p$, and one whose order is not divisible by $p$. In $V$ there are $(p-1)r_2$ elements whose order is divisible by $p$ and $r_2$ elements whose order is not divisible by $p$.}
 
-For if $a$ is an element of $Q$ different from $1$, then, since $v$ belongs to $R$, so that $v^{-1}av$ is contained in $Q$, and since $Q$ consists of the powers of $a$,
+For if $a$ is an element of $Q$ other than $1$, then, since $v$ belongs to $R$ and so $v^{-1}av$ lies in $Q$, and since $Q$ consists of the powers of $a$, we have
 \weq{1}{v^{-1}av = a^s.}
 
-By repeated application there results from this, for every exponent $h$,
+Applying this repeatedly gives, for every exponent $h$,
 \weq{2}{v^{-h}av^h = a^{s^h}.}
 
-If we take for $h$ the degree of the element $v$, which by the hypothesis is a divisor of $p\nu$, and thus set $v^h = 1$, it follows that
+If we take $h$ to be the order of the element $v$, which by assumption is a divisor of $p\nu$, so that $v^h = 1$, then we get
 \weq{3}{a = a^{s^h}, \quad s^h \equiv 1 \pmod{p}.}
 
-But no prime factors divide $h$ other than such as are equal to or greater than $p$, and hence $p-1$ is relatively prime to $h$, and one can satisfy the congruence
-\weq{4}{xh \equiv 1 \pmod{p-1}}
-accordingly, from \gesperrt{Fermat}'s theorem there results:
+But the only prime factors that divide $h$ are equal to or greater than $p$, so $p-1$ is relatively prime to $h$, and we can satisfy the congruence
+\weq{4}{xh \equiv 1 \pmod{p-1};}
+accordingly \gesperrt{Fermat}'s theorem gives
 \weq{5}{s^{xh} \equiv s \equiv 1 \pmod{p},}
-hence by (1):
-\weq{6}{av = va,}
-i.\,e.\ $a$ and $v$ are permutable. From this it follows, for every exponent $\lambda$,
+and hence by (1)
+\weq{6}{av = va;}
+that is, $a$ and $v$ commute. It follows that for every exponent $\lambda$ we have
 \weq{7}{(va)^\lambda = v^\lambda a^\lambda.}

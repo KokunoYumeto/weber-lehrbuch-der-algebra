@@ -2,7 +2,7 @@
 \weberpage{128}
 %<<CONT
 \[
--i\omega = r\,e^{i\varphi}, \qquad \alpha-\frac{\beta}{\omega} = \varrho\,e^{i\psi}
+-i\omega = r\,e^{i\varphi}, \qquad \alpha-\frac{\beta}{\omega} = \varrho\,e^{i\psi},
 \]
 \[
 -i(-\beta+\alpha\omega) = r\varrho\,e^{i(\varphi+\psi)},
@@ -21,7 +21,7 @@ and the real part of
 \sqrt{-i\omega}\ \sqrt{\alpha-\frac{\beta}{\omega}} = \sqrt{-i(-\beta+\alpha\omega)}
 = \sqrt{r\varrho}\,e^{\frac{i(\varphi+\psi)}{2}}
 \]
-is positive. Accordingly there results from (15), 1:
+is positive. So from (15), 1 we get
 \[
 \sqrt{-i\omega}\, E\!\left(\begin{matrix}\alpha, & \beta \\ \gamma, & \delta\end{matrix}, \frac{-1}{\omega}\right)
 = \left(\frac{\beta}{\alpha}\right) i^{\frac{\alpha-1}{2}}
@@ -29,30 +29,23 @@ e^{\frac{\pi i}{12}\left[\alpha(\gamma-\beta)-(\alpha^2-1)\beta\delta\right]}
 \sqrt{-i(-\beta+\alpha\omega)}.
 \]
 
-The same formula, however, is obtained, since $\left(\dfrac{-\beta}{\alpha}\right)=i^{(\alpha-1)}\left(\dfrac{\beta}{\alpha}\right)$,
-from (15), 2. for
+But since $\left(\dfrac{-\beta}{\alpha}\right)=i^{(\alpha-1)}\left(\dfrac{\beta}{\alpha}\right)$, (15), 2 gives the same formula for
 \[
 E\!\left(\begin{matrix}-\beta, & \alpha \\ -\delta, & \gamma\end{matrix}, \omega\right),
 \]
-and with that (14) is proved.
+and this proves (14).
 
-There still remains formula (13). It is enough to take account of the
-upper signs alone, that is, to prove the formula
+Formula (13) remains. It is enough to consider the upper signs alone, that is, to prove the formula
 \[
 E\!\left(\begin{matrix}\alpha+\beta, & \beta \\ \gamma+\delta, & \delta\end{matrix}, \omega\right)
-= e^{\frac{\pi i}{12}} E\!\left(\begin{matrix}\alpha, & \beta \\ \gamma, & \delta\end{matrix}, \omega+1\right)
+= e^{\frac{\pi i}{12}} E\!\left(\begin{matrix}\alpha, & \beta \\ \gamma, & \delta\end{matrix}, \omega+1\right),
 \]
-since the other case reduces to this one by the interchange of $\alpha, \gamma, \omega$
-with $\alpha+\beta, \gamma+\delta, \omega+1$. If in the first place
-$\beta$ is odd (and positive), then (13) follows from (15), 2. on the
-basis of the congruence
+since the other case reduces to this one by interchanging $\alpha, \gamma, \omega$ with $\alpha+\beta, \gamma+\delta, \omega+1$. If, first, $\beta$ is odd (and positive), (13) follows from (15), 2 by the congruence
 \[
 (\beta^2-1)(1-\beta\gamma-\alpha\delta-\beta\delta) \equiv -\beta(\beta^2-1)(2\gamma+\delta) \equiv 0 \pmod{24}.
 \]
 
-If $\beta$ is even, then $\alpha$ is odd. If we take $\alpha$ positive, then
-$\alpha+\beta$ can be positive or negative. If in the first case the
-upper signs hold, in the second the lower, then (15), 1 gives us
+If $\beta$ is even, then $\alpha$ is odd. Taking $\alpha$ positive, we see that $\alpha+\beta$ can be positive or negative. If we take the upper signs in the first case and the lower signs in the second, then (15), 1 gives us
 \weq{16}{
 e^{\frac{i\pi}{12}} E\!\left(\begin{matrix}\alpha, & \beta \\ \gamma, & \delta\end{matrix}, \omega+1\right)
 = \left(\frac{\beta}{\alpha}\right) i^{-\frac{1-\alpha}{2}}

@@ -15,29 +15,29 @@ b_1^{(2)},&b_2^{(2)}&\ldots&b_n^{(2)}\\
 b_1^{(n)},&b_2^{(n)}&\ldots&b_n^{(n)}
 \end{vmatrix},
 \]
-and if $A_i^{(k)},B_i^{(k)}$ denote the first subdeterminants, one obtains
+and denote the first subdeterminants by $A_i^{(k)},B_i^{(k)}$, we get
 \weq{3}{A x_k=\sum\limits^{i} A_k^{(i)}y_i,}
 \weq{4}{B y_i=\sum\limits^{h} B_h^{(i)}z_h,}
-and, by substitution of (4) in (3),
+and, by substituting (4) into (3),
 \weq{5}{ABx_k=\sum\limits^{h} z_h\sum\limits^{i} A_k^{(i)}B_h^{(i)}.}
 
-But one may also proceed by inserting from (1) the expressions for $y$ into (2), whereby, if
-\weq{6}{c_i^{(h)}=\sum\limits^{s} a_i^{(s)}b_h^{(s)}}
-is put, one obtains
+But we can also proceed by substituting the expressions for $y$ from (1) into (2). If we set
+\weq{6}{c_i^{(h)}=\sum\limits^{s} a_i^{(s)}b_h^{(s)},}
+this gives
 \weq{7}{\sum\limits^{i} c_i^{(h)}x_i=z_h.}
 
-Now put
+Now if we set
 \weq{8}{C=\begin{vmatrix}
 c_1^{(1)},&c_2^{(1)}&\ldots&c_n^{(1)}\\
 c_1^{(2)},&c_2^{(2)}&\ldots&c_n^{(2)}\\
 \cdot&\cdot&\cdot&\cdot\\
 c_1^{(n)},&c_2^{(n)}&\ldots&c_n^{(n)}
 \end{vmatrix}.}
-If $C_i^{(k)}$ denotes the subdeterminants of $C$, the solution of (7) gives
-\weq{9}{Cx_k=\sum\limits^{h} z_h C_k^{(h)},}
-and comparison of (5) with (9) gives
+and denote the subdeterminants of $C$ by $C_i^{(k)}$, solving (7) gives
+\weq{9}{Cx_k=\sum\limits^{h} z_h C_k^{(h)}.}
+Comparing (5) with (9) gives
 \weq{10}{AB=C,}
-and for the subdeterminants
-\weq{11}{C_k^{(h)}=\sum\limits^{i} A_k^{(i)}B^{(i)}.}
+and for the subdeterminants,
+\weq{11}{C_k^{(h)}=\sum\limits^{i} A_k^{(i)}B_h^{(i)}.}
 
-In this conclusion, however, there is still a gap, caused by the doubt whether (5) and (9) might not differ by a factor common to both sides. To remove this doubt we shall prove equation (10) directly; the correctness of (11) then follows.
+But there is still a gap in this reasoning: might not (5) and (9) differ by a factor common to both sides? To settle this doubt, we shall prove equation (10) directly; the correctness of (11) will then follow.

@@ -1,6 +1,5 @@
 % !PRINTED 560
 \weberpage{560}
-
 %<<CONT
 \[
 \begin{aligned}
@@ -9,15 +8,15 @@
 \end{aligned}
 \]
 
-If one now sums over $x$ and applies the \gesperrt{Fourier} series:
+Now summing over $x$ and applying the \gesperrt{Fourier} series
 \[
-\sum\limits^{x} \int_0^1 e^{2\pi i x\xi} f(\xi)\,d\xi = \tfrac{1}{2}[f(0)+f(1)],
+\sum\limits^{x} \int_0^1 e^{2\pi i x\xi} f(\xi)\,d\xi = \tfrac{1}{2}[f(0)+f(1)]
 \]
-then it follows:
+gives
 \[
 \frac{\Gamma(2s)}{(-2\pi i)^{2s}} \sum\limits_{-\infty,\,\infty}^{x} \frac{1}{(x+\omega y)^{2s}} = \sum\limits_{1,\,\infty}^{n} e^{2\pi i y\omega n}\,n^{2s-1},
 \]
-and by summation over $y$:
+and summing over $y$ gives
 \[
 \begin{aligned}
 \frac{\Gamma(2s)}{(-2\pi i)^{2s}} \sum\limits_{1,\,\infty}^{y} \sum\limits_{-\infty,\,\infty}^{x} \frac{1}{(x+\omega y)^{2s}} &= \sum\limits_{1,\,\infty}^{n} \frac{e^{2\pi i\omega n}}{1-e^{2\pi i\omega n}}\,n^{2s-1}\\
@@ -25,20 +24,19 @@ and by summation over $y$:
 \end{aligned}
 \]
 
-Accordingly we obtain, by passing to the limit and having regard to the definition of the function $\eta(\omega)$ [\S\,24, (8)]:
+Taking the limit and using the definition of the function $\eta(\omega)$ [\S~24, (8)], we get
 \[
 \Lim\limits_{s=1}\sum\limits_{1,\,\infty}^{y} \sum\limits^{x} \frac{1}{(x+\omega y)^{2s}} = -2\pi i\,\frac{d\log\eta(\omega)}{d\omega} - \frac{\pi^2}{6}.
 \]
 
-Furthermore we have
+Further,
 \[
 \Lim\sum \frac{1}{x^{2s}} = \frac{\pi^2}{6},
 \]
-and accordingly from (1) and (2) it follows:
+so that (1) and (2) give
 \weq{3}{\Lim\limits_{s=1}\sum\limits^{x,y} \frac{1}{(x+\omega y)^{2s}} = -4\pi i\,\frac{d\log\eta(\omega)}{d\omega}}
-[to be summed as indicated for (1)]. If one wished here to pass to the limit under the summation sign, one would obtain:
-\weq{4}{-4\pi i\,\frac{d\log\eta(\omega)}{d\omega} = \sum\limits^{x,y} \frac{1}{(x+\omega y)^2},}
-but then one would have a sum that is only conditionally convergent, and a precise manner of passing to the limit would have to be laid down. One would have to assume in the $xy$-plane a closed curve within which the points $x, y$ lie, and then let this curve move out to infinity. The value of the sum will depend on the nature of this curve. Perhaps the ellipse $|x+\omega y| = n$ presents itself for this. In itself formula (4) has no meaning.
+[to be summed as indicated for (1)]. If we were to take the limit here under the summation sign, we would get
+\weq{4}{-4\pi i\,\frac{d\log\eta(\omega)}{d\omega} = \sum\limits^{x,y} \frac{1}{(x+\omega y)^2};}
+but then the sum would be only conditionally convergent, and we would have to specify exactly how the limit was to be taken. We would have to choose a closed curve in the $xy$-plane enclosing the points $x, y$, and then move that curve out to infinity. The value of the sum will depend on the shape of the curve. Perhaps the ellipse $|x+\omega y| = n$ is the one to use. On its own, formula (4) has no meaning.
 
 \weberstrich
-

@@ -1,31 +1,21 @@
 % !PRINTED 161
 \weberpage{161}
-
-If therefore we set
-\weq{3}{\dfrac{\sigma'(u)}{\sigma(u)} = \zeta(u)}
-then $\zeta(u)$ is a single-valued function of $u$, and indeed
-an elliptic integral of the second kind:
+Thus, if we put
+\weq{3}{\dfrac{\sigma'(u)}{\sigma(u)} = \zeta(u),}
+$\zeta(u)$ is a single-valued function of $u$, specifically an elliptic integral of the second kind:
 \weq{4}{\zeta(u) = -\int \wp(u)\,du = -\int \dfrac{\wp\,d\wp}{\sqrt{4\wp^3 - g_2\wp - g_3}} \ [\S\,46,\,(19)],}
-in which the additive constant is determined by the fact that $\zeta(u)$ must be an \gesperrt{odd} function. The periodicity of the $\zeta$-function
-follows from the period equations of the $\sigma$-function
-[\S\,35, (9)]:
+with the additive constant determined by the requirement that $\zeta(u)$ be an \gesperrt{odd} function. The periodicity of the $\zeta$-function follows from the period equations for the $\sigma$-function [\S~35, (9)]:
 \weq{5}{\begin{aligned} \zeta(u+\omega_1) - \zeta(u) &= 2\eta_1, \\ \zeta(u+\omega_2) - \zeta(u) &= 2\eta_2. \end{aligned}}
-Thus $2\eta_1$ and $2\eta_2$ are represented as complete integrals of the second
-kind (analogous to the $E$, $E'$):
-\weq{6}{2\eta_1 = -\int\limits_u^{u+\omega_1} \wp(u)\,du, \quad 2\eta_2 = -\int\limits_u^{u+\omega_2} \wp(u)\,du}
-with the equation corresponding to the \gesperrt{Legendre} relation
+Thus $2\eta_1$ and $2\eta_2$ are expressed as complete integrals of the second kind (analogous to $E$, $E'$):
+\weq{6}{2\eta_1 = -\int\limits_u^{u+\omega_1} \wp(u)\,du, \quad 2\eta_2 = -\int\limits_u^{u+\omega_2} \wp(u)\,du,}
+with the equation corresponding to \gesperrt{Legendre}'s relation:
 \weq{7}{\eta_1\omega_2 - \eta_2\omega_1 = \pi i \ [\S\,35,\,(10)].}
 
-In order to form the addition theorems for the \gesperrt{Weierstrass}
-transcendents, we start from the $\sigma$-function.
-For this function we obtain from (1), using the addition formula
-for $\vartheta_{11}$, \S\,22, (4):
+To form the addition theorems for the \gesperrt{Weierstrass} transcendents, we start from the $\sigma$-function. For this function, (1) and the addition formula for $\vartheta_{11}$, \S~22, (4), give:
 \weq{8}{\dfrac{\sigma(u+v)\sigma(u-v)}{\sigma(u)^2\sigma(v)^2} = \wp(v) - \wp(u),}
 and from this, by logarithmic differentiation:
-\weq{9}{\begin{aligned} \zeta(u+v) + \zeta(u-v) - 2\zeta(u) &= \dfrac{\wp'(u)}{\wp(u) - \wp(v)}, \\ \zeta(u+v) - \zeta(u-v) - 2\zeta(v) &= \dfrac{-\wp'(v)}{\wp(u) - \wp(v)}, \end{aligned}}
+\weq{9}{\begin{aligned} \zeta(u+v) + \zeta(u-v) - 2\zeta(u) &= \dfrac{\wp'(u)}{\wp(u) - \wp(v)}, \\ \zeta(u+v) - \zeta(u-v) - 2\zeta(v) &= \dfrac{-\wp'(v)}{\wp(u) - \wp(v)}; \end{aligned}}
 \weq{10}{\zeta(u+v) = \zeta(u) + \zeta(v) + \dfrac{1}{2}\dfrac{\wp'(u) - \wp'(v)}{\wp(u) - \wp(v)}.}
 
-From this one derives, by a further differentiation, the
-addition theorem for the $\wp$-function. From (9) one obtains,
-by differentiation with respect to $u$ and $v$:
+Differentiating once more gives the addition theorem for the $\wp$-function. Differentiating (9) with respect to $u$ and $v$, we get:
 %CONT>>

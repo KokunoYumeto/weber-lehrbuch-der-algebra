@@ -1,51 +1,51 @@
 % !PRINTED 221
 \weberpage{221}
+The coefficients $Q$ are easy to calculate if we write this equation for $x_1$, $x_2$, $x_3$ and the corresponding $y_1$, $y_2$, $y_3$.
 
-The computation of the coefficients $Q$ is easy to carry out if one sets up this equation for $x_1$, $x_2$, $x_3$ and correspondingly $y_1$, $y_2$, $y_3$.
-
-We shall give a few indications of the course of the computation, which requires only the representation of symmetric functions of the roots of a cubic equation by the coefficients, according to the prescriptions of the fourth chapter (\S\,42, 45). If one first takes the sum of the three equations (9), one obtains by (6)
+We shall give a few indications of how the calculation goes. It requires only expressing symmetric functions of the roots of a cubic equation in terms of the coefficients, following the directions in the fourth chapter (\S\S~42 and 45). First, if we take the sum of the three equations (9), then by (6) we get
 \[
 3 Q_0 = \frac{2}{3} H(t_1, t_0) Q_2 - a_1 f(t_1, t_0),
 \]
-so that only $Q_1$ and $Q_2$ still need to be computed; these one finds by multiplying the equation (9) formed for $x = x_1$ by
+so that only $Q_1$ and $Q_2$ remain to be calculated. We find them by multiplying equation (9) for $x = x_1$ once by
 \[
 y_2 - y_3 = a_0 (x_2 - x_3) (t_1 - t_0 x_1)
 \]
-and by
+and once by
 \[
-y_2^2 - y_3^2 = -a_0 (x_2 - x_3) y_1 (t_1 - t_0 x_1)
+y_2^2 - y_3^2 = -a_0 (x_2 - x_3) y_1 (t_1 - t_0 x_1),
 \]
-and adding the three analogous equations formed by cyclic permutation of the indices 1, 2, 3.
+and in each case adding the three analogous equations formed by cyclic interchange of the indices 1, 2, 3.
 
-One then has only to make use of the two formulae
+We then need only the two formulas
 \[
 a_0^2 \sum x_1^2 (x_2 - x_3) = -\sqrt{D}
 \]
+and
 \[
 a_0^3 \sum x_1^3 (x_2 - x_3) = a_1 \sqrt{D},
 \]
-and thus finds
+and in this way we find
 \[
-Q_0 = \frac{-a_1}{3} f(t_1, t_0) - \frac{2}{3} t_0 H(t_1, t_0)
+Q_0 = \frac{-a_1}{3} f(t_1, t_0) - \frac{2}{9}t_0H(t_1, t_0),
 \]
 \[
-Q_1 = a_0 t_1^2 + \frac{2}{3} a_1 t_0 t_1 + \frac{1}{3} a_2 t_0^2
+Q_1 = a_0 t_1^2 + \frac{2}{3} a_1 t_0 t_1 + \frac{1}{3} a_2 t_0^2,
 \]
 \[
 Q_2 = -t_0.
 \]
 
-If for simplification we set $t_1 = t$, $t_0 = 1$, thus passing to the inhomogeneous expressions, we obtain
+If for simplicity we set $t_1 = t$, $t_0 = 1$, thus passing to inhomogeneous expressions, we get
 \weq{10}{
 (3 a_0 x + a_1) f(t) = -\frac{2}{3} H(t) + y f'(t) - 3 y^2,
 }
-while the equation for $y$ reads
+while the equation for $y$ is
 \weq{11}{
 y^3 + \frac{1}{3} H(t) y + \frac{1}{27} Q(t) = 0,
 }
-if we write $H(t)$, $Q(t)$ for $H(t, 1)$, $Q(t, 1)$.
+with $H(t)$, $Q(t)$ standing for $H(t, 1)$, $Q(t, 1)$.
 
-Now, in order to solve the cubic equation, we determine $t$ from the quadratic equation
+To solve the cubic equation, we now find $t$ from the quadratic equation
 \[
 H(t) = 0.
 \]

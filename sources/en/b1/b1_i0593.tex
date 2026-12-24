@@ -1,8 +1,6 @@
 % !PRINTED 568
 \weberpage{568}
-
-For the prime 17, 3 is a primitive root, and one finds
-the index table
+For the prime 17, 3 is a primitive root, and we find the table of indices
 \[
 \begin{array}{c|cccccccccccccccc}
 I & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 & 14 & 15\\
@@ -12,7 +10,7 @@ N & 1 & 3 & 9 & 10 & 13 & 5 & 15 & 11 & 16 & 14 & 8 & 7 & 4 & 12 & 2 & 6
 .
 \]
 
-The two-term periods are, if we set $r = e^{\frac{2\pi i}{17}}$,
+If we set $r = e^{\frac{2\pi i}{17}}$, the two-term periods are
 \weq{16}{
 \begin{aligned}
 \eta &= 2\cos\frac{2\pi}{17}, & \eta_1 &= 2\cos\frac{6\pi}{17} \\
@@ -22,8 +20,7 @@ The two-term periods are, if we set $r = e^{\frac{2\pi i}{17}}$,
 \end{aligned}
 }
 
-For the computation of the functions $\psi$ one most simply
-applies the following table:
+The easiest way to calculate the functions $\psi$ is to use the following table:
 \[
 \begin{array}{r|ccccccccccccccc}
 t & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 & 14 & 15\\
@@ -32,10 +29,9 @@ t & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 & 14 & 15\\
 \hline
 \ind(t+1) & 14 & 1 & 12 & 5 & 15 & 11 & 10 & 2 & 3 & 7 & 13 & 4 & 9 & 6 & 8
 \end{array}
-,
+.
 \]
-from which, if $\alpha$ denotes an 8th root of unity, one finds by
-formula (8):
+From it, if $\alpha$ denotes an $8^{\text{th}}$ root of unity, we find by formula (8) that
 \weq{17}{
 \begin{aligned}
 \psi_1(\alpha) &= \psi_6(\alpha) = 2\alpha + 2\alpha^2 + 3\alpha^4 + 4\alpha^5 + 2\alpha^6 + 2\alpha^7 \\
@@ -44,11 +40,11 @@ formula (8):
 \end{aligned}
 }
 
-If one takes
+If we take
 \[
 \alpha = \frac{1+i}{\sqrt{2}}, \qquad \alpha^2 = i, \qquad \alpha^4 = -1,
 \]
-there results
+we get
 \weq{18}{
 \begin{aligned}
 \psi_1(\alpha) &= \psi_6(\alpha) = -3 - i\sqrt{8} \\
@@ -57,10 +53,10 @@ there results
 \psi_1(i) &= -1 + 4i,
 \end{aligned}
 }
-hence by (15)
+so by (15)
 \weq{19}{
 (\alpha, \eta)^8 = 17\,(3 + i\sqrt{8})^4\,(1 - 4i)^2.
 }
 
-But from (13) and (14) one obtains
+From (13) and (14), however, we get
 %CONT>>

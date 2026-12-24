@@ -2571,3 +2571,9 @@ III	423	454	formula	2\sum\limits^{\partial} \frac{\partial}{e}	2\sum \frac{\part
 III	424	455	formula	2\sum\limits_{\partial>a}^{\partial} \frac	2\sum\limits_{\partial>a} \frac
 III	427	458	formula	hiernach $F_n(u,u)$	hiernach $F_k(u,u)$
 III	433	464	formula	-\gamma\,p^2 &= C\,x.	-\gamma\,p^2 &= C\,x,
+I	73	98	formula	a'',&c''	a''&c''
+I	256	281	line, paragraph or place on the page	the determinant without the dotted lines of the print	with them
+I	266	291	formula	-4A_0^3 + q_0^2	4A_0^3 + q_0^2
+III	78	99	formula	\vartheta_{10}(v) &= 0,	\vartheta_{10}(v) &= 0
+III	592	623	word	von $x$.	von $\varkappa$.
+II	221	242	formula	30 sten Grades	$30^{\text{sten}}$ Grades

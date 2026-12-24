@@ -1,47 +1,27 @@
 % !PRINTED 372
 \weberpage{372}
-
 The substitution (5) is said to be \gesperrt{composed} of (1) and (4).
 
-The need for an abbreviated notation for these substitutions
-makes itself felt. Since it is often not the variables that matter,
-but only the substitution numbers $\alpha, \beta, \gamma, \delta$,
-one denotes the whole substitution (1) by the substitution numbers,
-or also merely by a single letter
+We find that we need a shorter notation for these substitutions. Since what often matters is not the variables but only the entries $\alpha, \beta, \gamma, \delta$ of the substitution, we denote the whole substitution (1) by its entries, or even by just a single letter
 \weq{9}{S = \begin{pmatrix} \alpha, & \beta \\ \gamma, & \delta \end{pmatrix},}
-and then, when it is necessary, writes the equation (1) thus:
+and then, when necessary, write equation (1) as follows:
 \[
 y = S(x) = \begin{pmatrix} \alpha, & \beta \\ \gamma, & \delta \end{pmatrix}(x).
 \]
 
-The composition of two substitutions is denoted by setting
-the symbols side by side, in which, however, attention must be
-paid to the \gesperrt{order}; thus
+We denote the composition of two substitutions by placing their symbols side by side, though we must pay attention to their \gesperrt{order}; thus
 \weq{10}{\begin{pmatrix} \alpha, & \beta \\ \gamma, & \delta \end{pmatrix} \begin{pmatrix} \alpha', & \beta' \\ \gamma', & \delta' \end{pmatrix} = \begin{pmatrix} \alpha'', & \beta'' \\ \gamma'', & \delta'' \end{pmatrix},}
 or
 \weq{11}{S S' = S''.}
 
-The formulae (6) contain the rule according to which a
-composite substitution is to be formed. One can derive it from
-the multiplication rule for determinants, but must observe that
-in the first factor the summation is to be taken by rows, in the
-second by columns, just as the formulae (6) show.
+Formulas (6) give the rule for forming a composite substitution. We can derive it from the multiplication rule for determinants, but we must remember to sum across the rows in the first factor and down the columns in the second, just as formulas (6) show.
 
-Just as one composes two substitutions, one can also form
-the composition of several:
+Just as we compose two substitutions, we can also compose several:
 \[
-S S_1 S_2 S_3 \ldots
+S S_1 S_2 S_3 \ldots.
 \]
 
-In forming the composite substitution the components may
-not, in general at least, be interchanged; but one may at will
-combine two adjacent ones into one, then again two, and so
-on; that is, the \gesperrt{commutative} law does not hold, but the
-\gesperrt{associative} law does.
+In forming a composite substitution we must not, at least in general, interchange the components; but we may combine any two adjacent ones into one, then another two, and so on. That is, the \gesperrt{commutative} law does not hold, but the \gesperrt{associative} law does.
 
-This follows immediately from the fact that, if $x$ is expressed
-in terms of $x_1$, $x_1$ in terms of $x_2$, and $x_2$ in terms of $x_3$,
-then the expression of $x$ in terms of $x_3$ can be found either in
-this way, that one first expresses $x_1$ in $x$ by means of $x_2$ and
-then $x_2$ by means of $x_3$, or in this way, that
+This follows at once from the fact that if $x$ is expressed in terms of $x_1$, $x_1$ in terms of $x_2$, and $x_2$ in terms of $x_3$, we can find the expression for $x$ in terms of $x_3$ either by first replacing $x_1$ in the expression for $x$ by its expression in terms of $x_2$, and then expressing $x_2$ in terms of $x_3$, or by
 %CONT>>

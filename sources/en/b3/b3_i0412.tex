@@ -1,37 +1,35 @@
 % !PRINTED 391
 \weberpage{391}
 %<<CONT
-$D$ of this order and at the same time norm residues of a prime $p$ \gesperrt{with respect to this order}, i.\,e. of the numbers $a$ which satisfy the condition
+$D$ of this order and are also norm residues of a prime $p$ \gesperrt{with respect to this order}, that is, the numbers $a$ that satisfy the condition
 \weq{1}{N(\omega) \equiv a \pmod{p}}
-for a number $\omega$ of the order $O$. First of all the following theorem holds:
+for some number $\omega$ of the order $O$. We have first the theorem:
 
-1. \gesperrt{If $p$ does not divide $D$, then every number $a$ in $Z$ is a norm residue.}
+1. \gesperrt{If $p$ does not divide $D$, every number $a$ in $Z$ is a norm residue.}
 
-This needs to be proved only for the case that $a$ is a quadratic \gesperrt{non-residue}, since every quadratic residue is at the same time a norm residue.
+We need only prove this for the case where $a$ is a quadratic \gesperrt{nonresidue}, since every quadratic residue is already a norm residue.
 
-So let $\mathfrak{p}$ be a prime ideal of the field $\Omega$ dividing $p$.
+Let $\mathfrak{p}$ then be a prime ideal of the field $\Omega$ dividing $p$.
 
-If then $D$ is a quadratic residue of $p$, then $\mathfrak{p}$ is of the \gesperrt{first degree} (\S\,92), and every number is congruent to a rational number with respect to the modulus $\mathfrak{p}$.
+If $D$ is a quadratic residue modulo $p$, then $\mathfrak{p}$ is of the \gesperrt{first degree} (\S~92), and every number is congruent to a rational number modulo $\mathfrak{p}$.
 
-Since $p$ does not divide $D$, the ideal $\mathfrak{p}'$ conjugate to $\mathfrak{p}$ is different from $\mathfrak{p}$, and we can find a number $\omega$ in $O$ satisfying the congruences:
+Since $p$ does not divide $D$, the ideal $\mathfrak{p}'$ conjugate to $\mathfrak{p}$ is distinct from $\mathfrak{p}$, and we can find a number $\omega$ in $O$ that satisfies the congruences:
 \[
 \begin{aligned}
 \omega &\equiv a \pmod{\mathfrak{p}},\\
 &\equiv 1 \pmod{\mathfrak{p}'}\footnotemark{}
 \end{aligned}
 \]
-\footnotetext{If one puts $\omega = a + \xi \pi Q$, where $\pi$ is a number divisible by $\mathfrak{p}$ but not by $\mathfrak{p}'$, then the number $\xi$ can be determined from the congruence $a + \xi \pi Q \equiv 1 \pmod{\mathfrak{p}'}$, and $\omega$ belongs to the order $O$ on account of the factor $Q$.}
-(Vol.~II, \S\,166). If then $\omega'$ is conjugate to $\omega$, then
+\footnotetext{If we set $\omega = a + \xi \pi Q$, where $\pi$ is a number divisible by $\mathfrak{p}$ but not by $\mathfrak{p}'$, we can determine $\xi$ from the congruence $a + \xi \pi Q \equiv 1 \pmod{\mathfrak{p}'}$, and $\omega$ belongs to the order $O$ because of the factor $Q$.} (Vol. II, \S~166). If $\omega'$ is the conjugate of $\omega$, then
 \[ \omega \equiv a, \quad \omega' \equiv 1 \pmod{\mathfrak{p}}, \]
 and consequently
 \[ N(\omega) \equiv a \pmod{\mathfrak{p}}. \]
 
-If however $D$ is a quadratic non-residue of $p$, then $\mathfrak{p} = p$, and $D^{\frac{p-1}{2}} \equiv -1 \pmod{p}$, hence $\sqrt{D}^{\,p} \equiv -\sqrt{D}$
-and for every number in $O$
+But if $D$ is a quadratic nonresidue modulo $p$, then $\mathfrak{p} = p$ and $D^{\frac{p-1}{2}} \equiv -1 \pmod{p}$, so $\sqrt{D}^{\,p} \equiv -\sqrt{D}$, and for every number in $O$ we have
 \weq{2}{\begin{aligned} \omega^p &\equiv \omega' \pmod{p},\\ N(\omega) &\equiv \omega^{p+1} \pmod{p}. \end{aligned}}
 
-If now $\gamma$ is a primitive root of $p$ in the field $\Omega$, then $c \equiv \gamma^{p+1} \pmod{p}$ is a primitive root of $p$ in the field of rational numbers (Vol.~II, \S\,167).
+Now if $\gamma$ is a primitive root modulo $p$ in the field $\Omega$, then $c \equiv \gamma^{p+1} \pmod{p}$ is a primitive root modulo $p$ in the field of rational numbers (Vol. II, \S~167).
 
-If we therefore put
+If we therefore set
 \weq{3}{a \equiv \gamma^{(p+1)x}, \quad \omega \equiv \gamma^x \pmod{p},}
-then by (2) $N(\omega) \equiv a \pmod{p}$, and our theorem is thus proved.
+then by (2) we have $N(\omega) \equiv a \pmod{p}$, and our theorem is proved.

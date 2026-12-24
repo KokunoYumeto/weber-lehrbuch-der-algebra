@@ -2,26 +2,17 @@
 \weberpage{566}
 \weberpar{156}{Application to algebraic fields.}
 
-From the minimum for a positive quadratic form one can
-derive a minimum of linear forms, by conceiving a positive
-quadratic form as a sum of squares of linear forms. On this
-rest the following applications to the theory of algebraic
-fields, which we preface with a lemma:
+From the minimum of a positive quadratic form we can deduce a minimum for linear forms by taking a positive quadratic form as a sum of squares of linear forms. This is the basis of the following applications to the theory of algebraic fields, which we preface with a lemma:
 
-1. \gesperrt{If $a_1, a_2, \ldots, a_n$ are real positive numerical values, then}
+1. \gesperrt{If $a_1, a_2, \ldots, a_n$ are positive real numbers, then}
 \weq{1}{a_1 + a_2 + \cdots + a_n \geqq n \sqrt[n]{a_1 a_2 \ldots a_n}.}
 
-This theorem is evidently correct for $n=2$, for
-$a_1 + a_2 - 2\sqrt{a_1 a_2} = (\sqrt{a_1} - \sqrt{a_2})^2$, and thus never negative. We
-therefore apply complete induction, by assuming formula
-(1) as already proved for $n-1$ terms. If we then assume
-that $a_n$ is exceeded in magnitude by none of the remaining
-$a$, then
-\[ a_n \geqq \sqrt[n-1]{a_1 a_2 \ldots a_{n-1}} = b, \]
+This theorem is obviously true for $n=2$, since $a_1 + a_2 - 2\sqrt{a_1 a_2} = (\sqrt{a_1} - \sqrt{a_2})^2$ and so is never negative. We therefore apply complete induction, taking formula (1) for $n-1$ terms as already proved. If we then assume that $a_n$ is no smaller than any of the other $a$, we have
+\[ a_n \geqq \sqrt[n-1]{a_1 a_2 \ldots a_{n-1}} = b \]
 and
 \[ a_1 + a_2 + \cdots + a_{n-1} \geqq (n-1)\,b. \]
-Hence
+So
 \[ a_1 + a_2 + \cdots + a_n \geqq a_n + (n-1)\,b, \]
-and consequently
-\[ \frac{a_1 + a_2 + \cdots + a_n}{n} \geqq b + \frac{a_n - b}{n}, \]
+and hence
+\[ \frac{a_1 + a_2 + \cdots + a_n}{n} \geqq b + \frac{a_n - b}{n}; \]
 %CONT>>

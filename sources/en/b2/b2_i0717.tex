@@ -2,41 +2,41 @@
 \weberpage{694}
 \weberpar{191}{Theorems from the theory of series.}
 
-For the further applications of the results obtained hitherto, certain theorems from the theory of infinite series are required, and these shall first be derived here.
+To apply our results further we need a few theorems from the theory of infinite series, which we will derive here first.
 
-1. \gesperrt{If $a_1, a_2, a_3, \ldots, a_n\ldots$ is an unlimited system of real (positive, negative, or also vanishing) quantities, of which we assume that the sum}
+1. \gesperrt{Let $a_1, a_2, a_3, \ldots, a_n\ldots$ be an infinite system of real quantities (positive, negative, or even zero), and assume that the sum}
 \weq{1}{\sigma_n = a_1+a_2+\cdots+a_n}
-\gesperrt{remains, for every arbitrary $n$, in absolute value below a finite bound $C$, then the series}
+\gesperrt{stays below a finite bound $C$ in absolute value for any $n$. Then the series}
 \weq{2}{S = \frac{a_1}{1^s}+\frac{a_2}{2^s}+\frac{a_3}{3^s}+\cdots}
-\gesperrt{is, for every positive $s$, not only convergent, but also a continuous function of $s$.}
+\gesperrt{not only converges for every positive $s$, but is also a continuous function of $s$.}
 
-To prove this theorem, we decompose $S$ in the following way:
+To prove this theorem, we split $S$ up as follows:
 \[
 S = S_m+R_m,
 \]
-in which
+where
 \[
 S_m = \frac{a_1}{1^s}+\frac{a_2}{2^s}+\cdots+\frac{a_{m-1}}{(m-1)^s},
 \]
 \[
-R_m = \frac{a_m}{m^s}+\frac{a_{m+1}}{(m+1)^s}+\frac{a_{m+2}}{(m+2)^s}+\cdots
+R_m = \frac{a_m}{m^s}+\frac{a_{m+1}}{(m+1)^s}+\frac{a_{m+2}}{(m+2)^s}+\cdots.
 \]
 
-Now by (1):
+Now (1) gives
 \[
-a_m = \sigma_m-\sigma_{m-1}, \quad a_{m+1}=\sigma_{m+1}-\sigma_m, \quad a_{m+2}=\sigma_{m+2}-\sigma_{m+1}, \ldots
+a_m = \sigma_m-\sigma_{m-1}, \quad a_{m+1}=\sigma_{m+1}-\sigma_m, \quad a_{m+2}=\sigma_{m+2}-\sigma_{m+1}, \ldots,
 \]
-and therefore
+and hence
 \[
 \begin{aligned}
 R_m+\frac{\sigma_{m-1}}{m^s}
 &= \sigma_m\left(\frac{1}{m^s}-\frac{1}{(m+1)^s}\right) \\
-&\quad +\sigma_{m+1}\left(\frac{1}{(m+1)^s}-\frac{1}{(m+2)^s}\right)+\cdots
+&\quad +\sigma_{m+1}\left(\frac{1}{(m+1)^s}-\frac{1}{(m+2)^s}\right)+\cdots.
 \end{aligned}
 \]
 
-Since now, by the assumption, $\sigma_{m-1}, \sigma_m, \sigma_{m+1}, \ldots$ are enclosed between finite bounds $\pm C$, it follows from this that $R_m+\dfrac{\sigma_{m-1}}{m^s}$ is contained between the two bounds
+By assumption $\sigma_{m-1}, \sigma_m, \sigma_{m+1}, \ldots$ are confined between the finite bounds $\pm C$. So it follows that $R_m+\frac{\sigma_{m-1}}{m^s}$ lies between the two bounds
 \[
-\pm C\left(\frac{1}{m^s}-\frac{1}{(m+1)^s}+\frac{1}{(m+1)^s}-\frac{1}{(m+2)^s}+\cdots\right) = \pm\frac{C}{m^s}
+\pm C\left(\frac{1}{m^s}-\frac{1}{(m+1)^s}+\frac{1}{(m+1)^s}-\frac{1}{(m+2)^s}+\cdots\right) = \pm\frac{C}{m^s},
 \]
 %CONT>>

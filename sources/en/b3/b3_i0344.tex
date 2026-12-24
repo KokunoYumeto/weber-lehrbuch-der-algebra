@@ -1,7 +1,6 @@
 % !PRINTED 323
 \weberpage{323}
-
-If $D$ is a discriminant and $n$ a rational integer, then we define a symbol $(D,n)$ by the following stipulations:
+If $D$ is a discriminant and $n$ a rational integer, we define a symbol $(D,n)$ by the following rules:
 \weq{1}{(D,0)=0.}
 \weq{2}{(D,1)=1.}
 \weq{3}{\begin{aligned} (D,-1) &= +1, & D>0.\\ &= -1, & D<0. \end{aligned}}
@@ -11,23 +10,23 @@ if $p$ is a prime divisor of $D$.
 \weq{6}{(D,p)=\left(\dfrac{D}{p}\right),}
 if $p$ is an odd prime that does not divide $D$.
 
-If one decomposes $\pm n$ into its prime factors
+If we decompose $\pm n$ into its prime factors
 \[
-n = \pm p,\ p',\ p'',\ \dots,
+n = \pm p\,p'\,p''\cdots,
 \]
 then
-\weq{7}{(D,n) = (D,\pm 1)(D,p)(D,p')(D,p'')\dots}
+\weq{7}{(D,n) = (D,\pm 1)(D,p)(D,p')(D,p'')\dots.}
 
-By (1) to (7) the symbol $(D,n)$ is evidently defined without contradiction for all numbers $n$, and can have only one of the values $-1$, $0$, $+1$. It is always $=0$ then and only then, when $D$ and $n$ are not relatively prime to one another. From (7) there follows further:
+Clearly, (1) through (7) give a consistent definition of the symbol $(D,n)$ for all numbers $n$, and it can take only one of the values $-1$, $0$, $+1$. It is $=0$ if and only if $D$ and $n$ are not relatively prime. It further follows from (7) that
 \weq{8}{(D,n)(D,n') = (D,nn'),}
-and if $Q^2$ is a square number that has no common divisor with $n$,
+and if $Q^2$ is a square that has no common divisor with $n$, then
 \weq{9}{(Q^2D,n) = (D,n).}
 
-The formulae relating to the law of reciprocity take a particular form in this notation. We consider first the \gesperrt{prime discriminants}.
+The formulas for the law of reciprocity take on a special form in this notation. We first consider the \gesperrt{prime discriminants}.
 
-If $\pm p \equiv 1 \pmod{4}$, then by (3), (5), (6):
+If $\pm p \equiv 1 \pmod{4}$, then by (3), (5), (6) we have:
 \[
-(\pm p, -1) = (-1)^{\frac{p-1}{4}} = \left(\dfrac{-1}{p}\right),
+(\pm p, -1) = (-1)^{\frac{p-1}{2}} = \left(\dfrac{-1}{p}\right),
 \]
 \[
 (\pm p, 2) = (-1)^{\frac{p^2-1}{8}} = \left(\dfrac{2}{p}\right),

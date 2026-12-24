@@ -1,31 +1,30 @@
 % !PRINTED 143
 \weberpage{143}
-
-One can also continue the system of formulae (8) in the opposite direction, if one forms the equations
+We can also carry the system of formulas (8) in the opposite direction, by forming the equations
 \[
 S[\alpha^{-1}f(\alpha)]=0,\qquad
 S[\alpha^{-2}f(\alpha)]=0\ldots .
 \]
-In this way one obtains a means of expressing the power sums $s_\nu$ also for negative exponents $\nu$ by the fundamental functions. These sums of negative powers likewise belong to the symmetric functions, although no longer to the \gesperrt{integral} ones, but to the \gesperrt{fractional} ones. They pass into integral functions only after multiplication by powers of the product $\alpha_1\alpha_2\ldots\alpha_n$. For completeness we put down here the first two of these formulae:
+This gives us a way to express the power sums $s_\nu$ in terms of the fundamental functions for negative exponents $\nu$ as well. These sums of negative powers are also symmetric functions, though no longer \gesperrt{integral} but \gesperrt{fractional} ones. They become integral functions only after multiplication by powers of the product $\alpha_1\alpha_2\ldots\alpha_n$. For completeness we give the first two of these formulas here:
 \weq{11}{\begin{aligned}
  0&=s_{n-1}+a_1s_{n-2}+a_2s_{n-3}+\cdots+na_{n-1}+a_ns_{-1} \\
- 0&=s_{n-2}+a_1s_{n-3}+a_2s_{n-4}+\cdots+a_{n-1}s_{-1}+a_ns_{-2},
+ 0&=s_{n-2}+a_1s_{n-3}+a_2s_{n-4}+\cdots+a_{n-1}s_{-1}+a_ns_{-2}.
 \end{aligned}}
-which, by (7), can also be written as
+By (7) they can also be written as
 \[
 a_{n-1}+a_ns_{-1}=0,\qquad 2a_{n-2}+a_{n-1}s_{-1}+a_ns_{-2}=0.
 \]
 
-\weberpar{43}{Proof of the principal theorem for two variables.}
+\weberpar{43}{Proof of the fundamental theorem for two variables.}
 
-We now pass to the proof of the fundamental theorem of the theory of symmetric functions, that they are all rationally expressible by the symmetric fundamental functions. Since we use complete induction as the means of proof, we first derive the theorem under the assumption that only two independent variables $\alpha,\beta$ are given, but in a way which at the same time will bring out the guiding thought for the general proof.
+We now turn to the proof of the fundamental theorem of the theory of symmetric functions: they can all be expressed rationally in terms of the symmetric fundamental functions. Since our proof is by complete induction, we first derive the theorem on the assumption that only two independent variables $\alpha,\beta$ are given, but in a way that will also bring out the guiding idea for the general proof.
 
 We denote the symmetric fundamental functions by
 \weq{1}{a=-(\alpha+\beta),\qquad b=\alpha\beta}
-and accordingly put
+and accordingly set
 \weq{2}{f(x)=(x-\alpha)(x-\beta)=x^2+ax+b.}
 
-Let $S(\alpha,\beta)$ be any integral rational and symmetric function of $\alpha$ and $\beta$. We can substitute for $\beta$ from (1) the value $-(a+\alpha)$, and obtain, if we arrange according to powers of $\alpha$,
+Now let $S(\alpha,\beta)$ be an arbitrary symmetric integral rational function of $\alpha$ and $\beta$. We can substitute the value $-(a+\alpha)$ from (1) for $\beta$, and if we arrange the result by powers of $\alpha$, we get
 \weq{3}{\begin{aligned}
 S(\alpha,\beta)=S(\alpha,-a-\alpha)=A_0\alpha^m+A_1\alpha^{m-1}& \\
  {}+\cdots+A_{m-1}\alpha+A_m,&

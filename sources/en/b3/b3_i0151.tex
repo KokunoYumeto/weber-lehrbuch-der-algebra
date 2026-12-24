@@ -4,59 +4,55 @@ If we set
 \weq{18}{
 E\!\left(\begin{matrix}\alpha, & \beta \\ \gamma, & \delta\end{matrix}, \omega\right) = \varepsilon\sqrt{\alpha+\beta\omega},
 }
-then $\varepsilon$ is a 24th root of unity, whose product with $\sqrt{\alpha+\beta\omega}$
-is completely determined by (15), and there results the transformation
-of the $\eta$-function
+then $\varepsilon$ is a 24th root of unity whose product with $\sqrt{\alpha+\beta\omega}$ is completely determined by (15), and the transformation of the $\eta$-function is
 \weq{19}{
 \eta\!\left(\frac{\gamma+\delta\omega}{\alpha+\beta\omega}\right) = \varepsilon\sqrt{\alpha+\beta\omega}\ \eta(\omega).
 }
 
-For $\varepsilon^{12}$ one finds
+For $\varepsilon^{12}$ we find
 \weq{20}{
 \varepsilon^{12} = (-1)^{\alpha\beta+\gamma\delta+\beta\gamma}.
 }
 
 \weberpar{39}{Linear transformation of the $\vartheta$-functions.}
 
-The transformation formulae of the $\vartheta$-functions are consequences
-of the fundamental properties of the $\sigma$-function, namely that, under the substitution
+The transformation formulas for the $\vartheta$-functions follow from the fundamental property of the $\sigma$-function, that it stays unchanged under the substitution
 \[
-(\omega_1', \omega_2') = \begin{pmatrix}\alpha, & \beta \\ \gamma, & \delta\end{pmatrix}(\omega_1, \omega_2)
+(\omega_1', \omega_2') = \begin{pmatrix}\alpha, & \beta \\ \gamma, & \delta\end{pmatrix}(\omega_1, \omega_2).
 \]
-it remains unchanged. From \S\,37, (4) there follows accordingly, if
-one replaces $\omega_1, \omega_2, \eta_1$ by $\omega_1', \omega_2', \eta_1'$:
+Thus by \S~37, (4), if we replace $\omega_1, \omega_2, \eta_1$ by $\omega_1', \omega_2', \eta_1'$, we get
 \[
 \frac{\omega_1\, e^{\frac{\eta_1 u^2}{\omega_1}}\, \vartheta_{11}\!\left(\dfrac{u}{\omega_1}, \dfrac{\omega_2}{\omega_1}\right)}{\vartheta'_{11}\!\left(0, \dfrac{\omega_2}{\omega_1}\right)}
 =
-\frac{\omega_1'\, e^{\frac{\eta_1' u^2}{\omega_1'}}\, \vartheta_{11}\!\left(\dfrac{u}{\omega_1'}, \dfrac{\omega_2'}{\omega_1'}\right)}{\vartheta'_{11}\!\left(0, \dfrac{\omega_2'}{\omega_1'}\right)},
+\frac{\omega_1'\, e^{\frac{\eta_1' u^2}{\omega_1'}}\, \vartheta_{11}\!\left(\dfrac{u}{\omega_1'}, \dfrac{\omega_2'}{\omega_1'}\right)}{\vartheta'_{11}\!\left(0, \dfrac{\omega_2'}{\omega_1'}\right)}.
 \]
-or, since by \S\,35, (10), (13), (14)
+Now by \S~35, (10), (13), (14),
 \weq{1}{
 \frac{\eta_1}{\omega_1} - \frac{\eta_1'}{\omega_1'}
 = \frac{\omega_1'\eta_1 - \eta_1'\omega_1}{\omega_1\omega_1'}
 = \beta\,\frac{\omega_2\eta_1 - \omega_1\eta_2}{\omega_1\omega_1'}
-= \frac{\pi i\beta}{\omega_1\omega_1'}
+= \frac{\pi i\beta}{\omega_1\omega_1'},
 }
-holds, if we set:
+so if we set
 \weq{2}{
 \begin{aligned}
 v &= \frac{u}{\omega_1}, & \omega &= \frac{\omega_2}{\omega_1},\\
 v' &= \frac{u}{\omega_1'} = \frac{v}{\alpha+\beta\omega}, &
-\omega' &= \frac{\omega_2'}{\omega_1'} = \frac{\gamma+\delta\omega}{\alpha+\beta\omega}
+\omega' &= \frac{\omega_2'}{\omega_1'} = \frac{\gamma+\delta\omega}{\alpha+\beta\omega},
 \end{aligned}
 }
-then:
+the equation becomes
 \[
 \frac{\vartheta_{11}(v', \omega')}{\vartheta'_{11}(0, \omega')}
 = \frac{e^{\pi i\beta v v'}}{\alpha+\beta\omega}\ \frac{\vartheta_{11}(v, \omega)}{\vartheta'_{11}(0, \omega)}.
 \]
 
-Furthermore we have
+Further, we have
 \[
 \vartheta'_{11}(0, \omega) = 2\pi\,\eta(\omega)^3, \qquad
 \vartheta'_{11}(0, \omega') = 2\pi\,\eta(\omega')^3,
 \]
-from which, by \S\,38, (19):
+from which by \S~38, (19) we get
 \[
 \vartheta'_{11}(0, \omega') = \varepsilon^3\sqrt{\alpha+\beta\omega}^{\,3}\ \vartheta'_{11}(0, \omega),
 \]

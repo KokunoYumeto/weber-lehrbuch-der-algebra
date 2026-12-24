@@ -1,43 +1,28 @@
 % !PRINTED 601
 \weberpage{601}
-Let us take in a plane a rectangular coordinate system
-$X, Y$, and let us call \gesperrt{lattice points} those points
-with the coordinates
+Take a rectangular coordinate system $X, Y$ in a plane and call the points with coordinates
 \[
 X = (x_0 + Mx)\, a_{22}\, \sqrt{\dfrac{a}{t}},
 \]
 \[
 Y = (y_0 + My)\, a_{22}\, \sqrt{\dfrac{a}{t}},
 \]
-where $x_0, y_0$ are kept fixed and $x, y$ run through all rational integers; then by this lattice the plane is divided into
-squares whose area is
+\gesperrt{lattice points}, where $x_0, y_0$ are held fixed and $x, y$ run through all rational integers. This lattice divides the plane into squares of area
 \[
-\delta^2 = M^2\, \dfrac{a_{22}^2\, a}{t}
+\delta^2 = M^2\, \dfrac{a_{22}^2\, a}{t},
 \]
-and if $T_0$ is the number of lattice points that lie within
-the ellipse
+and if $T_0$ is the number of lattice points inside the ellipse
 \[
 \varphi(X, Y) = 1
 \]
-or on its boundary, then $T_0\,\delta^2$ is, for an infinite $t$,
-equal to the area of this ellipse, and hence equal to $\dfrac{\pi}{\sqrt{-\Delta}}$.
+or on its boundary, then the limit of $T_0\,\delta^2$ as $t$ increases without bound is the area of this ellipse, and thus equals $\dfrac{2\pi}{\sqrt{-\Delta}}$.
 
-If one takes account further of the elements of area $\delta^2$ that are
-cut through by the periphery of the ellipse, from which one obtains a
-measure for the error of this determination of area, then
-\weq{5}{T_0 = \dfrac{\pi t}{M^2\, a_{22}^2\, a\, \sqrt{-\Delta}} + R_0\sqrt{t},}
-where $R_0$ is a quantity that remains finite as $t$ increases
-infinitely [Vol.~II, \S\,194, (6)].
+If we also take into account the elements of area $\delta^2$ cut by the boundary of the ellipse, which give us a measure of the error in finding its area, we have
+\weq{5}{T_0 = \dfrac{2\pi t}{M^2\, a_{22}^2\, a\, \sqrt{-\Delta}} + R_0\sqrt{t},}
+where $R_0$ is a quantity that remains finite as $t$ increases without bound [Vol.~II, \S~194, (6)].
 
-We obtain such an expression for every $\alpha_0$, and if
-we add all these expressions together, we obtain, having regard
-to (3), the theorem:
+We get such an expression for each $\alpha_0$, and adding all these expressions and using (3) gives the theorem:
 
-\gesperrt{If $A$ is a congruence group with the modulus $M$
-and $\mathfrak{m}$ an ideal in $\Omega$ coprime to $M$, and further $T$
-the number of integral principal ideals contained in $\overline{E}A$
-whose norm is not greater than $t$, then}
+\gesperrt{Let $A$ be a congruence group with modulus $M$ and $\mathfrak{m}$ an ideal in $\Omega$ coprime to $M$, and let $T$ be the number of integers in $A$ that are divisible by $\mathfrak{m}$ and whose norm does not exceed $t$. Then}
 \weq{6}{T = \dfrac{g t}{N(\mathfrak{m})} + R\sqrt{t},}
-\gesperrt{where $g$ is a number independent of $\mathfrak{m}$ and $t$ and different
-from zero, and $R$ is a function of $t$ that is finite as $A$
-increases infinitely.}
+\gesperrt{where $g$ is a nonzero number independent of $\mathfrak{m}$ and $t$, and $R$, which remains finite as $t$ increases without bound, is a} \gesperrt{function of $t$.}

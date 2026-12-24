@@ -1,33 +1,31 @@
 % !PRINTED 160
 \weberpage{160}
-
-Namely, if we denote by $x_1, x_2, \dots, x_n$ a system of $n$ variables, and by $\alpha_1, \alpha_2, \dots \alpha_n$ any arrangement of the $n$ digits $1, 2, \dots n$, then the equations:
+For if we denote by $x_1, x_2, \dots, x_n$ a system of $n$ variables and by $\alpha_1, \alpha_2, \dots \alpha_n$ any arrangement of the $n$ digits $1, 2, \dots n$, then the equations
 \weq{1}{x_1 = x'_{\alpha_1}, \quad x_2 = x'_{\alpha_2}, \quad \dots \quad x_n = x'_{\alpha_n}}
-determine a linear substitution of dimension $n$:
+define a linear substitution of the $n^{\text{th}}$ dimension:
 \weq{2}{A = \begin{pmatrix} a_1^{(1)}, & \dots & a_n^{(1)} \\ \cdot & \cdot & \cdot \\ a_1^{(n)}, & \dots & a_n^{(n)} \end{pmatrix}, \quad (x) = A(x'),}
-in which in every row and in every column only one coefficient is different from zero, and this one has the value 1.
+in which just one coefficient in each row and in each column is nonzero, and that one has the value 1.
 
-The determinant $|A|$ of the substitution is therefore $= \pm 1$. But if, after carrying out the substitution, one puts $x_i$ again for $x'_i$, the result is nothing other than the permutation
+The determinant $|A|$ of the substitution is therefore $= \pm 1$. But if, after carrying out the substitution, we put $x_i$ in place of $x'_i$ again, the result is nothing but the permutation
 \[
 \begin{pmatrix} 1, & 2, & \dots & n \\ \alpha_1, & \alpha_2, & \dots & \alpha_n \end{pmatrix}
 \]
 of the indices of $x$.
 
-If $B$ is a second substitution formed in the same way
+If $B$ is a second substitution formed in the same way,
 \weq{3}{(x') = B(x''),}
-or more explicitly:
+or in full:
 \weq{4}{x'_1 = x''_{\beta_1}, \quad x'_2 = x''_{\beta_2}, \quad \dots, \quad x'_n = x''_{\beta_n},}
-then the composition, by the rules of \S\,37, yields:
+composition according to the rules of \S~37 gives:
 \weq{5}{x_1 = x''_{\beta_{\alpha_1}}, \quad x_2 = x''_{\beta_{\alpha_2}}, \quad \dots \quad x_n = x''_{\beta_{\alpha_n}},}
-for which the abbreviated notation
-\weq{6}{(x) = AB(x'')}
-is to be used.
+which we write for short as
+\weq{6}{(x) = AB(x'').}
 
-But by Vol.~I, \S\,148 (by the composition of the permutations):
+But by Vol. I, \S~148, we have (by the composition of permutations):
 \weq{7}{\begin{pmatrix} 1, & 2, & \dots & n \\ \alpha_1, & \alpha_2 & \dots & \alpha_n \end{pmatrix} \begin{pmatrix} 1, & 2, & \dots & n \\ \beta_1, & \beta_2 & \dots & \beta_n \end{pmatrix} = \begin{pmatrix} 1, & 2, & \dots & n \\ \beta_{\alpha_1}, & \beta_{\alpha_2} & \dots & \beta_{\alpha_n} \end{pmatrix}.}
 
-If, then, we regard the substitutions $A, B$ as permutations of the indices, the substitution $AB$ has the same meaning as the composed permutation $AB$.
+So if we view the substitutions $A, B$ as permutations of the indices, the substitution $AB$ is equivalent to the composite permutation $AB$.
 
-The permutation groups of $n$ digits are accordingly nothing other than a special case of \gesperrt{finite groups} of linear substitutions of dimension $n$.
+The permutation groups on $n$ digits are thus nothing but a special case of \gesperrt{finite groups} of linear substitutions of the $n^{\text{th}}$ dimension.
 
-The permutations of the first kind correspond to substitutions with the determinant $+1$, and the permutations of the second kind to substitutions with the determinant $-1$.
+Permutations of the first kind correspond to substitutions with determinant $+1$, and permutations of the second kind to substitutions with determinant $-1$.

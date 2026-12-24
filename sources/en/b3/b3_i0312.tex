@@ -1,47 +1,39 @@
 % !PRINTED 291
 \weberpage{291}
 %<<CONT
-in which
-\weq{4}{\alpha\delta - \beta\gamma \equiv 1 \pmod{p},}
-and if by $\sqrt{\Delta} \pmod{p}$ we understand an integer
-whose square is congruent with $\Delta$ with respect to the modulus
-$p$, we have only to set:
+where
+\weq{4}{\alpha\delta - \beta\gamma \equiv 1 \pmod{p};}
+if by $\sqrt{\Delta} \pmod{p}$ we mean an integer whose square is congruent to $\Delta$ modulo $p$, we need only set
 \[
 \begin{aligned}
 a &\equiv \alpha\sqrt{\Delta}, & b &\equiv \beta\sqrt{\Delta}\\
 c &\equiv \gamma\sqrt{\Delta}, & \partial &\equiv \delta\sqrt{\Delta}
 \end{aligned} \pmod{p}.
 \]
-In the form (3) the signs of $\alpha$, $\beta$, $\gamma$, $\delta$ can
-still be changed simultaneously.
+In form (3), the signs of $\alpha$, $\beta$, $\gamma$, $\delta$ can still all be changed together.
 
-We ask for those elements $z$ which remain unchanged under a substitution
-of the form (3). These are determined by the congruence
+We ask which elements $z$ are left unchanged by a substitution of the form (3). They are determined by the congruence
 \[
 z \equiv \frac{\gamma+\delta z}{\alpha+\beta z} \pmod{p},
 \]
 or
 \weq{5}{\beta z^2 + (\alpha-\delta) z - \gamma \equiv 0 \pmod{p},}
-a congruence which, if it is not identical, has at most two incongruent
-roots. To obtain these we write the congruence (5), first under the
-assumption that $\beta$ is not divisible by $p$, thus:
+a congruence that has at most two incongruent roots unless it holds identically. To find these roots, we write congruence (5), assuming first that $\beta$ is not divisible by $p$, as
 \[
 \left(\beta z + \frac{\alpha-\delta}{2}\right)^2 \equiv \left(\frac{\alpha-\delta}{2}\right)^2 + \beta\gamma \pmod{p},
 \]
-or with the help of (4):
+or, with the help of (4), as
 \weq{6}{\left(\beta z + \frac{\alpha-\delta}{2}\right)^2 \equiv \left(\frac{\alpha+\delta}{2}\right)^2 - 1 \pmod{p}.}
-Accordingly three different cases are to be distinguished:
+We must therefore distinguish three cases:
 \[
-\mathrm{I.} \qquad \left(\frac{\alpha+\delta}{2}\right)^2 - 1 \equiv 0 \pmod{p};
+\mathrm{I.} \qquad \left(\frac{\alpha+\delta}{2}\right)^2 - 1 \equiv 0 \pmod{p}
 \]
-then the congruence (5) has one root; \gesperrt{there is one and only one element $z$ that remains unchanged}.
+then congruence (5) has one root; \gesperrt{there is one and only one element $z$ that remains unchanged}.
 \[
-\mathrm{II.} \qquad \left(\frac{\alpha+\delta}{2}\right)^2 - 1 \ \text{quadratic residue of $p$};
+\mathrm{II.} \qquad \left(\frac{\alpha+\delta}{2}\right)^2 - 1 \ \text{a quadratic residue of $p$};
 \]
-the congruence (5) has two different roots; there are two
-elements $z$ that remain unchanged.
+congruence (5) has two distinct roots, and there are two elements $z$ that remain unchanged.
 \[
-\mathrm{III.} \qquad \left(\frac{\alpha+\delta}{2}\right)^2 - 1 \ \text{quadratic non-residue of $p$};
+\mathrm{III.} \qquad \left(\frac{\alpha+\delta}{2}\right)^2 - 1 \ \text{a quadratic nonresidue of $p$};
 \]
-the congruence (5) has no root at all, \gesperrt{and all elements $z$
-are displaced}.
+congruence (5) has no root at all, \gesperrt{and every element $z$ is moved}.

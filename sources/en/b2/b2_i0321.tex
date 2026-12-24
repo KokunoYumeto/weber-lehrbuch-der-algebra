@@ -1,23 +1,23 @@
 % !PRINTED 300
 \weberpage{300}
 %<<CONT
-that these congruences are independent of one another. Here we can consider each of the functions $\varphi$ by itself. If we therefore set
-\weq{2}{z' \equiv \varphi(z_1, z_2, \ldots, z_k) \pmod{p},}
-then, if we know for each combination of the $z_i$ the corresponding value of $z'$, we have $p^k$ linear congruences for the determination of the coefficients of $\varphi$. It is to be proved that these congruences are always solvable, where we may assume that this possibility has already been established for functions of fewer variables.
+that these congruences are independent of one another. We can consider each of the functions $\varphi$ separately. So let
+\weq{2}{z' \equiv \varphi(z_1, z_2, \ldots, z_k) \pmod{p}.}
+Then, if we know the corresponding value of $z'$ for every combination of the $z_i$, we have $p^k$ linear congruences to determine the coefficients of $\varphi$. We must show that these congruences can always be solved, and we may assume that this has already been shown possible for functions of fewer variables.
 
-If we now order $\varphi$ according to powers of the variable $z_1$, we obtain
+Now if we arrange $\varphi$ by powers of the variable $z_1$, we get
 \weq{3}{z' \equiv \chi_0 z_1^{p-1} + \chi_1 z_1^{p-2} + \cdots + \chi_{p-1} \pmod{p},}
-in which the coefficients $\chi_0, \chi_1, \ldots, \chi_{p-1}$ are functions of the same kind as $\varphi$, except that they depend on one variable fewer.
+with the coefficients $\chi_0, \chi_1, \ldots, \chi_{p-1}$ functions of the same kind as $\varphi$ except that they depend on one fewer variable.
 
-If we hold fixed any one of the combinations of the $z_2, \ldots, z_k$, and set $z_1 = 0, 1, \ldots, p - 1$, we obtain from (3) a system of $p$ linear congruences whose determinant is not divisible by $p$, and from it we can, as in \S\,180 of the first volume, determine the values of $\chi_0, \chi_1, \ldots, \chi_{p-1}$ for this combination of the $z_2, \ldots, z_k$; and hence for every combination of the variables the values of the function $\chi_i$ (with respect to the modulus $p$) are known. By hypothesis, however, we can determine from these the coefficients of the functions $\chi_i$, which indeed depend on only $k - 1$ variables, and with this the lemma is proved.
+Fix any one of the combinations of $z_2, \ldots, z_k$ and set $z_1 = 0, 1, \ldots, p - 1$. Then (3) gives a system of $p$ linear congruences whose determinant is not divisible by $p$, and from it we can determine, as in \S~180 of Vol. I, the values of $\chi_0, \chi_1, \ldots, \chi_{p-1}$ for this combination of the $z_2, \ldots, z_k$. Thus the values of the functions $\chi_i$ for every combination of the variables are known (modulo $p$). By assumption, though, we can use them to determine the coefficients of the functions $\chi_i$, since these depend on only $k - 1$ variables, and this proves the lemma.
 
-Accordingly we can represent every permutation of the roots $[z_1, \ldots, z_k]$ thus:
+We can therefore represent any permutation of the roots $[z_1, \ldots, z_k]$ as follows:
 \weq{4}{\begin{pmatrix} z_1, & z_2, & \ldots \\ \varphi_1(z_1, z_2, \ldots), & \varphi_2(z_1, z_2, \ldots), & \ldots \end{pmatrix},}
-or in a still more abbreviated notation:
+or, in still shorter notation:
 \weq{5}{\begin{pmatrix} z \\ \varphi(z) \end{pmatrix}.}
 
-In the symbol (4) we can, without changing its meaning, replace $z_1, z_2, \ldots$ by any other combination $z_1', z_2', \ldots$, and if therefore, by the lemma,
+In symbol (4) we can replace $z_1, z_2, \ldots$ by any other combination $z_1', z_2', \ldots$ without changing its meaning. So if, by the lemma,
 \[
-z_i' = \psi_i(z_1, z_2, \ldots)
+z_i' = \psi_i(z_1, z_2, \ldots),
 \]
 %CONT>>

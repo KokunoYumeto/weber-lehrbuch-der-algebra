@@ -1,23 +1,22 @@
 % !PRINTED 387
 \weberpage{387}
-
 %<<CONT
-so $b$ has one of the values 1, 2, 3 \ldots $\lambda$, but with the restriction that for even $D$ only the even, and for odd $D$ only the odd among these numbers are to be taken for $b$. Then $a$ and $c$ are to be determined so that
+then $b$ has one of the values 1, 2, 3 \ldots{} $\lambda$, with the restriction, however, that only the even ones are to be taken for $b$ when $D$ is even and only the odd ones when $D$ is odd. We must then find $a$ and $c$ so that
 \weq{6}{\frac{D-b^2}{4} = ac,}
-and so that
+and
 \weq{7}{\frac{\lambda-b+1}{2} \leqq c \leqq \frac{\lambda+b}{2},}
-and $a$ must lie between the same limits. Only one of these two limiting values is an integer; the other may be replaced, for the lower limit, by the next greater integer, and for the upper limit, by the next smaller. Thus for $b$ only a finite number of values is admissible; then $(D-b^2):4$ is decomposable into two factors in only a finite number of ways, and of these decompositions only those are to be retained in which both factors satisfy the condition (7). Moreover, such combinations are also to be discarded in which $a$, $b$, $c$ acquire a common divisor. Herein lies the means of actually determining all reduced numbers for a given $D$.
+and $a$ must lie between the same bounds. Only one of these two bounds is an integer; the other can be replaced by the next higher integer if it is the lower bound, or by the next lower integer if it is the upper bound. Thus there are only finitely many allowable values for $b$; then $(D-b^2):4$ can be decomposed into two factors in only finitely many ways, and of these decompositions we keep only those in which both factors satisfy condition (7). We must also leave out any combinations in which $a$, $b$, $c$ end up with a common divisor. This gives us a way to find all the reduced numbers for a given $D$ in practice.
 
-In what follows we shall denote the numbers $\omega$ so determined by the symbol
+In what follows we shall denote the numbers $\omega$ determined in this way by the symbol
 \weq{8}{\omega = \frac{\sqrt{D}+b}{2c} = \frac{2a}{\sqrt{D}-b} = \{a, b, c\}.}
 
-From 3. \S\,124 and 4. \S\,125 there now results the following important theorem:
+From 3 in \S~124 and 4 in \S~125 we get the following important theorem:
 
-5. \gesperrt{The continued-fraction expansion of a reduced number $\omega$ is periodic,}
+5. \gesperrt{The continued fraction expansion of a reduced number $\omega$ is periodic,}
 
-\noindent that is, if $\omega$ is expanded in a continued fraction
-\weq{9}{\omega = (\alpha_0, \alpha_1, \alpha_2 \ldots)}
-then after a certain number of partial denominators the same partial denominators always recur in the same order; thus, if the period consists of $\nu$ terms, then
+\noindent that is, if $\omega$ is expanded as a continued fraction
+\weq{9}{\omega = (\alpha_0, \alpha_1, \alpha_2 \ldots),}
+then after a certain number of partial denominators the same partial denominators recur in the same order. Thus if the period consists of $\nu$ terms, then
 \[
 \begin{array}{ccccc}
 \alpha_0 &=& \alpha_\nu &=& \alpha_{2\nu} \ldots\\

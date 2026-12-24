@@ -1,44 +1,24 @@
 % !PRINTED 26
 \weberpage{26}
-
-Suppose now that $p$ divides
+Now suppose $p$ divides
 \[
 a_0,a_1\ldots a_{r-1},\quad \text{but not }a_r,
 \]
-and divides
+and that it divides
 \[
 b_0,b_1\ldots b_{s-1},\quad \text{but not }b_s.
 \]
-Then, by assumption, $r\leqq m$, and may also be zero if $p$ already
-does not divide $a_0$. Likewise $s\leqq n$.
+Then by assumption $r\leqq m$, and it can also be zero if $p$ fails to divide $a_0$ at the outset. Likewise $s\leqq n$.
 
-If now, by (4), we form $c_{r+s}$ and arrange it in the following way,
+Now form $c_{r+s}$ according to (4) and arrange it as follows:
 \weq{1}{\begin{aligned}
 c_{r+s}={}&a_rb_s+a_{r-1}b_{s+1}+a_{r-2}b_{s+2}+\cdots\\
-            &+a_{r+1}b_{s-1}+a_{r+2}b_{s-2}+\cdots
+            &+a_{r+1}b_{s-1}+a_{r+2}b_{s-2}+\cdots.
 \end{aligned}}
-one sees at once that $c_{r+s}$ cannot be divisible by $p$, as had
-been assumed; for the first term $a_rb_s$ is not divisible by $p$,
-while all other terms, since they are multiplied by one of the
-coefficients $a_0,a_1\ldots a_{r-1},b_0,b_1\ldots b_{s-1}$, are
-divisible by $p$. Thus the assumption that $C(x)$ is not primitive
-while $A(x)$ and $B(x)$ are primitive leads to a contradiction.
+We see at once that $c_{r+s}$ cannot be divisible by $p$, as we assumed it was. For the first term $a_rb_s$ is not divisible by $p$, while all the other terms, which have one of the coefficients $a_0,a_1\ldots a_{r-1},b_0,b_1\ldots b_{s-1}$ as a factor, are divisible by $p$. Thus the assumption that $C(x)$ is not primitive while $A(x)$ and $B(x)$ are leads to a contradiction.
 
-This theorem can be transferred to functions of several variables. We
-call an integral rational function of $m$ variables with integral
-coefficients \gesperrt{original} or \gesperrt{primitive} if the coefficients have
-no common divisor, and we state the theorem that \gesperrt{the product
-of two primitive functions is again a primitive function}.
+This theorem can be extended to functions of several variables. We call an integral rational function of $m$ variables with integer coefficients \gesperrt{original} or \gesperrt{primitive} if the coefficients have no common divisor, and we state the theorem that \gesperrt{the product of two primitive functions is again a primitive function}.
 
-To see its truth, we need only take, in the argument carried out above,
-the coefficients $a_0,a_1,a_2\ldots$ $b_0,b_1,b_2\ldots$ not as integers but as integral rational functions of $m-1$ variables
-$y,z\ldots$, and call such a function divisible by a prime number $p$
-when all its coefficients are divisible by $p$. If we then suppose
-that the theorem to be proved has already been proved for functions of
-$m-1$ variables, formula (1) gives its correctness for functions of
-$m$ variables, hence its general validity by complete induction, or by
-the conclusion from $m-1$ to $m$.
+To see that this is true, we need only take the coefficients $a_0,a_1,a_2\ldots$ and $b_0,b_1,b_2\ldots$ in the argument above to be not integers but integral rational functions of $m-1$ variables $y,z\ldots$, and call such a function divisible by a prime $p$ if all its coefficients are divisible by $p$. If we then assume that the theorem to be proved has already been proved for functions of $m-1$ variables, formula (1) establishes it for functions of $m$ variables, and so complete induction, or the inference from $m-1$ to $m$, gives its general validity.
 
-An imprimitive function is one whose integral coefficients all have a
-common divisor. We call this divisor the \gesperrt{divisor of the
-function}. Then we can also express the theorem just proved as follows:
+An imprimitive function is one whose integer coefficients all have a common divisor. We call this divisor the \gesperrt{divisor of the function}. We can then also state the theorem we have proved as follows:

@@ -1,14 +1,14 @@
 % !PRINTED 352
 \weberpage{352}
-\weberpar{113}{Gauss's method for the solution of trinomial equations.}
+\weberpar{113}{Gauss's method of solving trinomial equations.}
 
-\gesperrt{Gauss} has given a method for solving numerically, in a simple way, the roots of an equation that contains only three terms. Such equations occur frequently and include as special cases all quadratic equations and the reduced cubic equations.
+\gesperrt{Gauss} gave a simple way to find numerical values for the roots of an equation with only three terms. Such equations occur frequently and include all quadratic equations and all reduced cubic equations as special cases.
 
-Of such an equation, whose general form is
-\weq{1}{x^{m+n} + a x^m + b = 0}
-only the positive root, if it exists, is sought at first. Any negative root is obtained by replacing $x$ by $-x$.
+To begin with, we seek only the positive root, if there is one, of an equation of this kind, whose general form is
+\weq{1}{x^{m+n} + a x^m + b = 0.}
+A negative root, if there is one, can be found by replacing $x$ with $-x$.
 
-According to the signs of $a$, $b$ one has three cases to distinguish, since, when both signs are positive, no positive root is present. Denoting by $e$ and $g$ positive numbers, we therefore consider the three cases:
+We have to distinguish three cases according to the signs of $a$, $b$, since if both signs are positive there is no positive root. So, denoting positive numbers by $e$ and $g$, we consider the three cases:
 \[
 \begin{aligned}
 &\text{a)}\quad x^{m+n} + e x^m - g = 0,\\
@@ -17,17 +17,17 @@ According to the signs of $a$, $b$ one has three cases to distinguish, since, wh
 \end{aligned}
 \]
 
-In the first two cases we have, by the \gesperrt{Cartesian} theorem, one positive root each; in the third, two positive roots or none may be present.
+In the first two cases we have one positive root each by \gesperrt{Descartes}'s theorem, and in the third there can be two positive roots or none.
 
-Following \gesperrt{Gauss}, we now set
+Now, with \gesperrt{Gauss}, we set
 \[
-\lambda = \frac{g^n}{e^{m+n}},
+\lambda = \frac{g^n}{e^{m+n}}
 \]
-and seek to reduce the three equations a), b), c) by suitable substitutions to the form:
+and look for suitable substitutions to reduce the three equations a), b), c) to the form
 \[
 \sin^2\Theta + \cos^2\Theta = 1.
 \]
-We set:
+We set
 \weq{2}{
 \begin{aligned}
 &\text{a)}\quad \frac{x^{m+n}}{g} = \sin\Theta^2, \quad \frac{e x^m}{g} = \cos\Theta^2, \quad \lambda = \frac{\sin\Theta^{2m}}{\cos\Theta^{2m+2n}},\\

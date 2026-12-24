@@ -1,46 +1,30 @@
 % !PRINTED 100
 \weberpage{100}
 %<<CONT
-of the numbers 0, 1, 2 \dots $a - 1$, and thereby the substitution
-$S_0$ is then \gesperrt{completely determined}.
+0, 1, 2 \dots{} $a - 1$, and this \gesperrt{completely determines} the substitution $S_0$.
 
-If the four transformation numbers have a common factor, then
-this factor can be separated off by means of the formula
+If the four transformation numbers have a common factor, we can separate it off by composing with a multiplication, using the formula
 \[
-\begin{pmatrix}m, & 0\\0, & m\end{pmatrix}\begin{pmatrix}a, & b\\c, & \partial\end{pmatrix} = \begin{pmatrix}ma, & mb\\mc, & m\partial\end{pmatrix}
+\begin{pmatrix}m, & 0\\0, & m\end{pmatrix}\begin{pmatrix}a, & b\\c, & \partial\end{pmatrix} = \begin{pmatrix}ma, & mb\\mc, & m\partial\end{pmatrix},
 \]
-through composition with the multiplication, and we accordingly
-now assume that $a, b, c, \partial$ \gesperrt{have no common
-divisor}. One can then always determine the two
-integers $\xi, \eta$ in such a way that
+and we therefore assume from now on that $a, b, c, \partial$ \gesperrt{have no common divisor}. We can then always choose the two integers $\xi, \eta$ so that
 \weq{3}{\begin{gathered} a\eta - c\xi = \alpha\\ b\eta - \partial\xi = \beta \end{gathered}}
-are without a common divisor.
+have no common divisor.
 
-To see this, we first assume $\xi, \eta$ to be relatively prime.
-Then every common divisor of $\alpha, \beta$ is necessarily a
-divisor of $n$, as the solutions of (3)
-\weq{4}{\begin{gathered} n\xi = b\alpha - a\beta\\ n\eta = \partial\alpha - c\beta \end{gathered}}
-show. If one therefore takes $\xi$ \gesperrt{not divisible} by all the primes
-that divide $a$ and $b$ at once, but $\xi$ \gesperrt{divisible} and
-$\eta$ \gesperrt{indivisible} by all the other primes that divide $n$,
-and moreover $\xi, \eta$ relatively prime, which is always possible, then
-$\alpha$ and $\beta$ have no common divisor. Thereupon one determines $\gamma, \delta$
-so that
+To see this, let us first assume that $\xi, \eta$ are relatively prime. Then every common divisor of $\alpha, \beta$ necessarily divides $n$, as we see by solving (3):
+\weq{4}{\begin{gathered} n\xi = b\alpha - a\beta\\ n\eta = \partial\alpha - c\beta. \end{gathered}}
+So we choose $\xi$ \gesperrt{not divisible} by any of the primes that divide both $a$ and $b$; for every other prime dividing $n$, we choose $\xi$ \gesperrt{divisible} and $\eta$ \gesperrt{not divisible} by it. If we also choose $\xi, \eta$ relatively prime, which is always possible, then $\alpha$ and $\beta$ have no common divisor. We then determine $\gamma, \delta$ so that
 \[
 \alpha\delta - \beta\gamma = 1.
 \]
 
-By (3) it is then also the case that
+Then (3) also gives
 \[
 (a\delta - b\gamma)\eta - (c\delta - \partial\gamma)\xi = 1,
 \]
-and the following composition results, as is easily recognised by
-use of (4):
+and we get the following composition, as is easy to see using (4):
 \weq{5}{\begin{pmatrix}a, & b\\c, & \partial\end{pmatrix} = \begin{pmatrix}a\delta - b\gamma, & \xi\\c\delta - \partial\gamma, & \eta\end{pmatrix}\begin{pmatrix}1, & 0\\0, & n\end{pmatrix}\begin{pmatrix}\alpha, & \beta\\\gamma, & \delta\end{pmatrix}.}
 
-If we therefore call
+So if we call
 \weq{6}{\begin{pmatrix}1, & 0\\0, & n\end{pmatrix}}
-the \gesperrt{principal transformation} of degree $n$, then it is thereby proved
-\gesperrt{that all transformations of degree $n$ can be composed of a
-multiplication, a principal transformation and linear
-transformations.}
+the \gesperrt{principal transformation} of degree $n$, we have proved \gesperrt{that all transformations of degree $n$ can be formed by composing a multiplication, a principal transformation, and linear transformations.}

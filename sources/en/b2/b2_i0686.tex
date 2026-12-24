@@ -1,45 +1,36 @@
 % !PRINTED 665
 \weberpage{665}
-
-In order to form $S_n$, we multiply this equation by $t_1'$ and sum.
-This gives
+To form $S_n$ we multiply this equation by $t_1'$ and sum. This gives
 \[
-S_n \equiv \sum\limits^{t_1'} t_1' \sum\limits^{t_2} E\left(\frac{n t_2}{m}\right)
+S_n \equiv \sum\limits^{t_1'} t_1' \sum\limits^{t_2} E\left(\frac{n t_2}{m'}\right)
 + \sum\limits^{t_1} t_1' E\left(\frac{n t_1}{q}\right) \pmod{q}.
 \]
 
-Now here $\sum t_1' = \sum t_1 \equiv 0 \pmod{q}$, because the $t_1$
-yield in pairs the sum $q$, and it follows:
+Now $\sum t_1' = \sum t_1 \equiv 0 \pmod{q}$, since the $t_1$ can be paired off to give sums of $q$, and it follows that
 \weq{15}{S_n \equiv \sum\limits^{t_1} t_1' E\left(\frac{n t_1}{q}\right) \pmod{q}.}
 
-The sum that stands here on the right side is formed in just the same
-way as $S_n$ itself in the case where $m$ is a prime. For this case,
-however, we obtain
+The sum on the right is formed in just the same way as $S_n$ itself when $m$ is a prime number. But in this case we have
 \[
 \frac{n t_1}{q} = E\left(\frac{n t_1}{q}\right) + \left(\frac{n t_1}{q}\right)
 \]
 \[
 \frac{(q-n) t_1}{q} = E\left(\frac{(q-n) t_1}{q}\right) + \left(\frac{(q-n) t_1}{q}\right),
 \]
-and from this, by addition,
+and adding gives
 \[
 t_1 = E\left(\frac{n t_1}{q}\right) + E\left(\frac{(q-n) t_1}{q}\right)
-+ \left(\frac{n t_1}{q}\right) + \left(\frac{(q-n) t_1}{q}\right),
++ \left(\frac{n t_1}{q}\right) + \left(\frac{(q-n) t_1}{q}\right).
 \]
-and here the sum of the two positive proper fractions, which must after
-all be an integer, can only have the value 1. Hence it follows
+The sum of the two positive proper fractions has to be an integer, so its only possible value is 1. It follows that
 \[
 E\left(\frac{n t_1}{q}\right) + E\left(\frac{(q-n) t_1}{q}\right) = t_1 - 1,
 \]
-and from this, by multiplication by $t_1'$ and summation over all
-values of $t_1$ from 1 to $q - 1$,
+and multiplying by $t_1'$ and summing over all values of $t_1$ from 1 to $q - 1$ gives
 \[
 \sum\limits^{t_1} t_1' E\left(\frac{n t_1}{q}\right)
 + \sum\limits^{t_1} t_1' E\left(\frac{(q-n) t_1}{q}\right) \equiv -1 \pmod{q}.
 \]
 
-Consequently the two sums on the left side can certainly not both be
-divisible by $q$. The expression (15) then shows that of the two sums
-$S_n$ and $S_{q-n}$ one is certainly not divisible by $q$.
+So the two sums on the left certainly cannot both be divisible by $q$. Expression (15) then shows that of the two sums $S_n$ and $S_{q-n}$ at least one is certainly not divisible by $q$.
 
-But this was what was to be proved.
+And that is what we had to prove.

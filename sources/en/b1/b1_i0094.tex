@@ -1,25 +1,26 @@
 % !PRINTED 69
 \weberpage{69}
 %<<CONT
-\gesperrt{is to be $\Delta$}. The quantity $\Delta$ is called the \gesperrt{determinant} of the $n^2$ elements $a_i^{(k)}$, more precisely, when the distinction is necessary, an $n$-\gesperrt{rowed determinant} (also a determinant of the $n$th degree or $n$th order). The term $M$ of this sum, that is, the product of all elements standing in the diagonal of the square, is called the \gesperrt{principal term}.
+\gesperrt{is to be $\Delta$}. We call $\Delta$ the \gesperrt{determinant} of the $n^2$ elements $a_i^{(k)}$, and, when the distinction is needed, an $n$-\gesperrt{row determinant} (also a determinant of degree $n$ or order $n$). The term $M$ in this sum, that is, the product of all the elements on the diagonal of the square, is called the \gesperrt{principal term}.
 
-For example, if $n=2$, we obtain
+If we take, for example, $n=2$, we get
 \weq{4}{\Delta=a_1^{(1)}a_2^{(2)}-a_2^{(1)}a_1^{(2)},}
-and for $n=3$ [according to (3) of the preceding section]:
+and for $n=3$ [by (3) of the preceding section] we get
 \weq{5}{\begin{aligned}
 \Delta={}&a_1^{(1)}a_2^{(2)}a_3^{(3)}
 +a_2^{(1)}a_3^{(2)}a_1^{(3)}
 +a_3^{(1)}a_1^{(2)}a_2^{(3)}\\
 &-a_3^{(1)}a_2^{(2)}a_1^{(3)}
  -a_2^{(1)}a_1^{(2)}a_3^{(3)}
- -a_1^{(1)}a_3^{(2)}a_2^{(3)},
+ -a_1^{(1)}a_3^{(2)}a_2^{(3)}.
 \end{aligned}}
-or in another notation:
+In a different notation these are
 \weq{6}{\begin{vmatrix}
 a,&b\\
 c,&d
 \end{vmatrix}
  =ad-bc.}
+and
 \weq{7}{\begin{aligned}
 \begin{vmatrix}
 a,&b,&c\\
@@ -29,20 +30,20 @@ a'',&b'',&c''
  &\quad-ac'b''-ba'c''-cb'a''.
 \end{aligned}}
 
-The reader is advised to practise the calculation of such determinants on numerical examples.
+The reader is advised to practice calculating such determinants with numerical examples.
 
-The notation (1) is in many cases too cumbersome; other, shorter symbols are therefore also in use. Thus \gesperrt{Jacobi}, writing out only the principal term of the expanded determinant, puts
+Notation (1) is too cumbersome in many cases, so other, shorter symbols are also in use. Thus \gesperrt{Jacobi}, writing out only the principal term of the expanded determinant, sets
 \weq{8}{\Delta=\sum \pm a_1^{(1)}a_2^{(2)}\ldots a_n^{(n)},}
-and \gesperrt{Kronecker}, still more briefly,
+and \gesperrt{Kronecker} writes more briefly still:
 \weq{9}{\Delta=\left|a_i^{(k)}\right|.}
 
-Both notations are entirely clear only when the elements are denoted by two indices in the manner presupposed here, and are wholly inapplicable when, for example, the elements are given numerically.
+But these two notations are quite clear only when the elements are denoted by two indices in the way assumed here, and they cannot be used at all if, for example, the elements are given numerically.
 
 Determinants sometimes occur for which
 \[
 a_i^{(k)}=a_k^{(i)},
 \]
-so that in (1) the elements standing symmetrically with respect to the diagonal of the square are equal to one another. In these cases we shall ordinarily place both indices below (to indicate their equivalence), and therefore put
+so that in (1) the elements in symmetric positions relative to the diagonal of the square are equal. In these cases we will usually write both indices below (to indicate that they are on an equal footing), thus setting
 \[
 a_{i,k}=a_{k,i}.
 \]

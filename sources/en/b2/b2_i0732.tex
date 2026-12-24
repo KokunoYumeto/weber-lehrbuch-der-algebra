@@ -1,44 +1,38 @@
 % !PRINTED 709
 \weberpage{709}
 %<<CONT
-on which the determination of the class number still depends, can be
-represented by finite expressions. For we have
+on which finding the class number thus still depends, can be written as finite expressions. Indeed,
 \[
 \frac{1}{n} = \int_0^1 x^{n-1}\,dx,
 \]
-and accordingly
+so
 \[
 X = \int_0^1 \sum \chi(n)\,x^{n-1}\,dx.
 \]
 
-Now $\chi(n)$ remains unchanged when $n$ increases by a multiple of $m$.
-But if by $t$ we understand the least positive residue of $n$ and set
+Now $\chi(n)$ stays the same when $n$ is increased by a multiple of $m$. If we let $t$ denote the least positive residue of $n$ and put
 \[
 n = t + ml,
 \]
-then $\chi(n) = \chi(t)$, and it follows that:
+then $\chi(n) = \chi(t)$, and it follows that
 \[
 X = \int_0^1 \sum\limits^{t} \chi(t)\,x^{t-1} \sum\limits_{0,\,\infty}^{l} x^{ml}\,dx.
 \]
 
-If we now set
+If we now put
 \weq{2}{f(x) = \sum\limits^{t} \chi(t)\,x^t,}
-then $f(x)$ is an integral function of $x$ of degree $m-1$, and at the same
-time, in consequence of the relation $\sum \chi(t) = 0$:
+then $f(x)$ is an integral function of $x$ of degree $m-1$, and by the relation $\sum \chi(t) = 0$ we also have
 \weq{3}{f(0) = 0,\quad f(1) = 0,}
-and therefore $f(x)$ is divisible by $x(1-x)$. For $X$ there then results,
-by the summation formula for the geometric series $\sum x^{ml}$:
+so $f(x)$ is divisible by $x(1-x)$. Summing the geometric series $\sum x^{ml}$ then gives for $X$ the expression
 \weq{4}{X = \int_0^1 \frac{f(x)\,dx}{x(1-x^m)}.}
 
-To find such an integral, the integral calculus prescribes that the
-rational fraction under the integral sign be decomposed into partial fractions.
-This decomposition into partial fractions gives, however, in consequence of (3), when
+To find such an integral, integral calculus directs us to decompose the rational fraction under the integral sign into partial fractions. Now by (3), if we put
 \[
-r = e^{\frac{2\pi i}{m}}
+r = e^{\frac{2\pi i}{m}},
 \]
-is set:
+this partial fraction decomposition gives
 \[
 \frac{f(x)}{x(1-x^m)} = -\frac{1}{m} \sum\limits_{1,\,m-1}^{s} \frac{f(r^s)}{x-r^s}
 \]
-[Vol.~I, \S\,29, (11)], and now we have further, by known
+[Vol. I, \S~29, (11)], and then, by familiar
 %CONT>>

@@ -1,35 +1,34 @@
 % !PRINTED 172
 \weberpage{172}
-
 %<<CONT
-is completely solved, then the equation (1) is thereby also completely solved [if (11) has $n$ distinct roots], or at least reduced to the solution of an equation of lower degree [if (11) has equal roots].
+has been solved completely, equation (1) has also been solved completely [if (11) has $n$ distinct roots], or at least reduced to solving an equation of lower degree [if (11) has equal roots].
 
-Accordingly we regard (11) as a transformation of the equation (1), and the formation of (11) from (1) is called the \gesperrt{Tschirnhausen transformation} of the equation (1).
+We accordingly regard (11) as a transformation of equation (1), and forming (11) from (1) is called the \gesperrt{Tschirnhausen transformation} of equation (1).
 
-The purpose of such a transformation is to determine the coefficients $\alpha_i$ in such a way that $\Phi(y)$ takes a simpler form than $f(x)$.
+The purpose of such a transformation is to choose the coefficients $\alpha_i$ so that $\Phi(y)$ takes a simpler form than $f(x)$.
 
-One can form the coefficients $b_\nu$ if one knows the power sums of the $y_i$ (\S\,42).
+We can find the coefficients $b_\nu$ if we know the power sums of the $y_i$ (\S~42).
 
-If we denote the sums of the $m$th powers of the $x_i$ by $s_m$, and those of the $y_i$ by $\sigma_m$, that is
+Let us denote the sums of the $m^{\text{th}}$ powers of the $x_i$ by $s_m$ and those of the $y_i$ by $\sigma_m$, so that
 \[
-s_m = S x_i^m, \qquad \sigma_m = S y_i^m,
+s_m = S x_i^m, \qquad \sigma_m = S y_i^m.
 \]
-then we can form $\sigma_m$ from the $s_m$ in the following way.
+We can then find $\sigma_m$ in terms of the $s_m$ as follows.
 
-We first expand $y^m$ by the multinomial theorem (\S\,12), that is, we set
+We first expand $y^m$ by the multinomial theorem (\S~12), writing
 \weq{12}{
-y^m = \sum\limits^{\nu} \frac{\Pi(m)}{\Pi(\nu_0)\,\Pi(\nu_1)\,\dots\,\Pi(\nu_{n-1})}\, \alpha_0^{\nu_0}\alpha_1^{\nu_1}\dots\alpha_{n-1}^{\nu_{n-1}}\, x^{\nu_1+2\nu_2\cdots+(n-1)\nu_{n-1}},
+y^m = \sum\limits^{\nu} \frac{\Pi(m)}{\Pi(\nu_0)\,\Pi(\nu_1)\,\dots\,\Pi(\nu_{n-1})}\, \alpha_0^{\nu_0}\alpha_1^{\nu_1}\dots\alpha_{n-1}^{\nu_{n-1}}\, x^{\nu_1+2\nu_2+\cdots+(n-1)\nu_{n-1}},
 }
-where the sum extends over all \gesperrt{non-negative} integral values of $\nu_0, \nu_1 \dots \nu_{n-1}$ that satisfy the condition
+where the sum extends over all \gesperrt{nonnegative} integer values of $\nu_0, \nu_1 \dots \nu_{n-1}$ that satisfy the condition
 \weq{13}{
 \nu_0 + \nu_1 + \cdots + \nu_{n-1} = m.
 }
-If we then substitute $x_1, x_2 \dots x_n$ for $x$ in (12) and form the sum of the values of $y_1^m, y_2^m \dots y_n^m$ so obtained, it follows that
+Then if we substitute $x_1, x_2 \dots x_n$ for $x$ in (12) and take the sum of the resulting values of $y_1^m, y_2^m \dots y_n^m$, it follows that
 \weq{14}{
-\sigma_m = \sum\limits^{\nu} \frac{\Pi(m)}{\Pi(\nu_0)\,\Pi(\nu_1)\,\dots\,\Pi(\nu_{n-1})}\, s_{\nu_1+2\nu_2+\cdots+(n+1)\nu_{n-1}}\, \alpha_0^{\nu_0}\alpha_1^{\nu_1}\dots\alpha_{n-1}^{\nu_{n-1}}.
+\sigma_m = \sum\limits^{\nu} \frac{\Pi(m)}{\Pi(\nu_0)\,\Pi(\nu_1)\,\dots\,\Pi(\nu_{n-1})}\, s_{\nu_1+2\nu_2+\cdots+(n-1)\nu_{n-1}}\, \alpha_0^{\nu_0}\alpha_1^{\nu_1}\dots\alpha_{n-1}^{\nu_{n-1}}.
 }
 
-In this way $\sigma_m$ is represented as an integral homogeneous function of order $m$ of the $\alpha_0, \alpha_1 \dots \alpha_{n-1}$. A somewhat simplified notation is obtained by the second representation of forms (\S\,15). If we let $\mu_1, \mu_2 \dots \mu_m$ run independently of one another through the sequence of numbers $0, 1 \dots n-1$, then, if in a combination the index 0 occurs $\nu_0$ times, the index 1 occurs $\nu_1$ times, the index 2 occurs $\nu_2$ times, \dots the index $n-1$ occurs $\nu_{n-1}$ times, we have
+This represents $\sigma_m$ as an integral homogeneous function of the $m^{\text{th}}$ order in the $\alpha_0, \alpha_1 \dots \alpha_{n-1}$. We get a slightly simpler notation from the second representation of forms (\S~15). If we let $\mu_1, \mu_2 \dots \mu_m$ run through the sequence of numbers $0, 1 \dots n-1$ independently of one another, then in a combination in which the index 0 occurs $\nu_0$ times, the index 1 $\nu_1$ times, the index 2 $\nu_2$ times, \dots, and the index $n-1$ $\nu_{n-1}$ times, we have
 \[
 \nu_0 + \nu_1 + \nu_2 + \cdots + \nu_{n-1} = m
 \]

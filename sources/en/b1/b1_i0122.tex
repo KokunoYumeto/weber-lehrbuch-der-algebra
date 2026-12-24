@@ -1,6 +1,5 @@
 % !PRINTED 97
 \weberpage{97}
-
 \weq{5}{\Delta_\nu=\begin{vmatrix}
 A_1^{(1)},&A_2^{(1)}&\ldots&A_\nu^{(1)},&A_{\nu+1}^{(1)}&\ldots&A_n^{(1)}\\
 \cdot&\cdot&\cdot&\cdot&\cdot&\cdot&\cdot\\
@@ -9,9 +8,9 @@ A_1^{(\nu)},&A_2^{(\nu)}&\ldots&A_\nu^{(\nu)},&A_{\nu+1}^{(\nu)}&\ldots&A_n^{(\n
 \cdot&\cdot&\cdot&\cdot&\cdot&\cdot&\cdot\\
  0,&0&\ldots&0,&0&\ldots&1
 \end{vmatrix},}
-where $n-\nu$ rows and columns have been adjoined, the former containing only zeros except in the diagonal terms.
+where $n-\nu$ rows and columns have been added, the added rows having only zeros except at their diagonal entries.
 
-If one now forms the product $A\Delta_\nu$, it follows that
+Now if we form the product $A\Delta_\nu$, we get
 \weq{6}{A\Delta_\nu=
 \begin{vmatrix}
 A,&0&\ldots&0,&a_{\nu+1}^{(1)}&\ldots&a_n^{(1)}\\
@@ -21,7 +20,7 @@ A,&0&\ldots&0,&a_{\nu+1}^{(1)}&\ldots&a_n^{(1)}\\
 \cdot&\cdot&\cdot&\cdot&\cdot&\cdot&\cdot\\
  0,&0&\ldots&0,&a_{\nu+1}^{(n)}&\ldots&a_n^{(n)}
 \end{vmatrix},}
-and by Theorem IX, \S\,22, this is
+and by theorem IX, \S~22, this is
 \[
  =A^\nu
 \begin{vmatrix}
@@ -31,18 +30,18 @@ a_{\nu+1}^{(n)}&\ldots&a_n^{(n)}
 \end{vmatrix}.
 \]
 
-Dividing here by $A$ and applying the notation of \S\,23, one obtains
+Dividing by $A$ and using the notation of \S~23, we get
 \weq{7}{\Delta_\nu=A^{\nu-1}A_{1,2\ldots\nu}^{1,2\ldots\nu}.}
 
-For $\nu=2$ this gives the special result
+For $\nu=2$ we get the special result
 \weq{8}{A_1^{(1)}A_2^{(2)}-A_1^{(2)}A_2^{(1)}=A A_{1,2}^{1,2}.}
 
-We shall use formula (8) often later. In the notation by differential quotients it can be represented as
+We shall often use formula (8) later. In the notation with differential quotients it can be written as follows:
 \weq{9}{A\frac{\partial^2A}{\partial a_1^{(1)}\partial a_2^{(2)}}
  =\frac{\partial A}{\partial a_1^{(1)}}\frac{\partial A}{\partial a_2^{(2)}}
  -\frac{\partial A}{\partial a_1^{(2)}}\frac{\partial A}{\partial a_2^{(1)}}.}
 
-It is especially important in the case where $A$ is a \gesperrt{symmetric determinant}, so that $a_i^{(k)}=a_k^{(i)}$; then also
+It is especially important when $A$ is a \gesperrt{symmetric determinant}, that is, when $a_i^{(k)}=a_k^{(i)}$. In that case we also have
 \[
 \frac{\partial A}{\partial a_1^{(2)}}=\frac{\partial A}{\partial a_2^{(1)}},
 \]
