@@ -4,6 +4,8 @@ Heinrich Weber's *Lehrbuch der Algebra* in three volumes (Braunschweig: Friedric
 
 **Reader in German and English, 24 December 2026:** [PDF](reader_german_english/Weber_Lehrbuch_der_Algebra_I-III_German_English_Reader.pdf) (all three volumes, 2,871 pages) · [LaTeX source](reader_german_english/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Weber_Algebra_original_and_English.epub) (EPUB, 5.5 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Weber_Algebra_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 Single volumes, each in German and English with its own glossary: [Volume I](reader_german_english/Weber_Lehrbuch_der_Algebra_I_German_English.pdf) (841 pages) · [Volume II](reader_german_english/Weber_Lehrbuch_der_Algebra_II_German_English.pdf) (1,012 pages) · [Volume III](reader_german_english/Weber_Lehrbuch_der_Algebra_III_German_English.pdf) (1,048 pages)
 
 **The words, side by side.** The glossary of this book is not a list for it alone: [the German words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/german.md) shows where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 that table is also the common list from which our translations start: one English word for one meaning, and the authors' own words kept with a note. Where this book has another English word for the same meaning, its next version takes the common one: 8 words (Differentialquotient: derivative; Doppeltangente: bitangent; Functionaldeterminante: Jacobian, and others).
