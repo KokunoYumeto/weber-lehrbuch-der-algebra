@@ -4,6 +4,8 @@ Heinrich Weber's *Lehrbuch der Algebra* in three volumes (Braunschweig: Friedric
 
 **Reader in German and English, 24 December 2026:** [PDF](reader_german_english/Weber_Lehrbuch_der_Algebra_I-III_German_English_Reader.pdf) (all three volumes, 2,871 pages) · [LaTeX source](reader_german_english/source/)
 
+**Earlier work:** a French translation of Volume I by J. Griess (Paris 1898, from the second German edition), James Pierpont's English reviews of 1898 and 1899, and Christopher Hollings's translation of the definition of a group (2017); no earlier English translation of the book was found on 29 and 30 December 2026.
+
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Weber_Algebra_original_and_English.epub) (EPUB, 5.5 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Weber_Algebra_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
 Single volumes, each in German and English with its own glossary: [Volume I](reader_german_english/Weber_Lehrbuch_der_Algebra_I_German_English.pdf) (841 pages) · [Volume II](reader_german_english/Weber_Lehrbuch_der_Algebra_II_German_English.pdf) (1,012 pages) · [Volume III](reader_german_english/Weber_Lehrbuch_der_Algebra_III_German_English.pdf) (1,048 pages)

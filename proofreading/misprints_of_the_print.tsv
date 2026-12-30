@@ -147,10 +147,10 @@ I	612	$a^{\alpha_0}=a_0$	$g^{\alpha_0}=a_0$		both
 I	613	$\frac{b_0}{a_0-1}$	$\frac{b_0}{1-a_0}$	the element that stays is $\frac{b_0}{1-a_0}$ (p.~612)	both
 I	618	$\pi^h=c_1\ldots$	$\pi^h=c_1^h\ldots$	corrected by Weber, II, p.~796	both
 I	623	$\alpha_6$	$a_6$	corrected by Weber, II, p.~796	both
-I	625	$v^2+6\alpha v+25\alpha^2$	$v^2-6\alpha v+25\alpha^2$	here and in (22): $(v+5\alpha)^2-16\alpha v$; (21) also has no other term in $v^5$ than $-10\alpha v^5$	both
+I	625	$v^2+6\alpha v+25\alpha^2$	$v^2-6\alpha v+25\alpha^2$	here and in (22): $(v+5\alpha)^2-16\alpha v$; (21) also has no other term in $v^5$ than $-10\alpha v^5$. Noted by McClintock and Pierpont (1898, p. 212), corrected by Weber in the second edition, § 189	both
 I	626	$\lambda^2+6\lambda+25$	$\lambda^2-6\lambda+25$	in (23), a consequence of the wrong sign in (22)	both
 I	627	$64\alpha=-5^4$, $64\beta=-5^4$	$512\alpha=-5^5$, $512\beta=-5^5$	in (23) with the right sign	both
-I	627	$\xi^5+5\xi^4-5\cdot64=0$	$\xi^5+5\xi^4-512=0$	The printed equation is irreducible, but its group is the alternating group, and it cannot be solved by radicals. The right one is solvable; it has no factor modulo 3 and is therefore irreducible	both
+I	627	$\xi^5+5\xi^4-5\cdot64=0$	$\xi^5+5\xi^4-512=0$	The printed equation is irreducible, but its group is the alternating group, and it cannot be solved by radicals. The right one is solvable; it has no factor modulo 3 and is therefore irreducible. In the second edition Weber took $\xi^5+15\xi+12=0$	both
 I	627	nach dem vorhin erwähnten Satze \gesperrt{irreducibel}	\gesperrt{irreducibel}	theorem 3 of \S~178 holds for the printed equation, not for the right one	both
 I	628	$F(z)$	$F(v)$		both
 I	632	ganze Functionen von $\varepsilon$; in Bezug auf $\varepsilon$	ganze Functionen von $\xi$; in Bezug auf $\xi$	$X$ is a function of the variable $\xi$ by (2)	both
